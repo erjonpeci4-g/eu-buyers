@@ -1,0 +1,454 @@
+{
+ "backtest": {
+  "prior": 3,
+  "all_2026_tenders": {
+   "abroad": 11780,
+   "tenders": 325772,
+   "share": 0.03616025932247093
+  },
+  "any buyer in the trade": {
+   "buyers": 882,
+   "abroad": 236,
+   "tenders": 4228,
+   "share": 0.0558,
+   "range": [
+    0.0434,
+    0.0693
+   ]
+  },
+  "biggest buyers in the trade": {
+   "buyers": 882,
+   "abroad": 1142,
+   "tenders": 32540,
+   "share": 0.0351,
+   "range": [
+    0.0269,
+    0.0448
+   ]
+  },
+  "best country in the trade": {
+   "buyers": 882,
+   "abroad": 1064,
+   "tenders": 4864,
+   "share": 0.2188,
+   "range": [
+    0.1855,
+    0.2561
+   ]
+  },
+  "raw share abroad": {
+   "buyers": 882,
+   "abroad": 1191,
+   "tenders": 4388,
+   "share": 0.2714,
+   "range": [
+    0.2249,
+    0.3199
+   ]
+  },
+  "our ranking": {
+   "buyers": 882,
+   "abroad": 1405,
+   "tenders": 3881,
+   "share": 0.362,
+   "range": [
+    0.325,
+    0.3995
+   ]
+  }
+ },
+ "matching": {
+  "buyers": {
+   "pairs": 150,
+   "not_found": 0,
+   "same spelling": {
+    "precision": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "recall": [
+     0.291,
+     0.153,
+     0.425
+    ],
+    "f1": [
+     0.45,
+     0.265,
+     0.597
+    ]
+   },
+   "same spelling or number": {
+    "precision": [
+     0.929,
+     0.848,
+     0.985
+    ],
+    "recall": [
+     0.473,
+     0.339,
+     0.596
+    ],
+    "f1": [
+     0.627,
+     0.491,
+     0.733
+    ]
+   },
+   "ours": {
+    "precision": [
+     0.903,
+     0.817,
+     0.97
+    ],
+    "recall": [
+     0.749,
+     0.633,
+     0.86
+    ],
+    "f1": [
+     0.819,
+     0.732,
+     0.89
+    ]
+   }
+  },
+  "wins": {
+   "pairs": 150,
+   "not_found": 0,
+   "same spelling": {
+    "precision": [
+     0.8,
+     0.5,
+     1.0
+    ],
+    "recall": [
+     0.352,
+     0.167,
+     0.503
+    ],
+    "f1": [
+     0.489,
+     0.255,
+     0.646
+    ]
+   },
+   "same spelling or number": {
+    "precision": [
+     0.733,
+     0.505,
+     0.897
+    ],
+    "recall": [
+     0.436,
+     0.261,
+     0.58
+    ],
+    "f1": [
+     0.547,
+     0.351,
+     0.682
+    ]
+   },
+   "ours": {
+    "precision": [
+     0.899,
+     0.818,
+     0.955
+    ],
+    "recall": [
+     0.644,
+     0.497,
+     0.794
+    ],
+    "f1": [
+     0.751,
+     0.629,
+     0.849
+    ]
+   }
+  }
+ },
+ "lists": {
+  "2023": {
+   "checked": 255,
+   "countries_right": 255,
+   "wrong": 0,
+   "unclear": 45
+  },
+  "2024": {
+   "checked": 297,
+   "countries_right": 297,
+   "wrong": 0,
+   "unclear": 3
+  },
+  "2025": {
+   "checked": 300,
+   "countries_right": 300,
+   "wrong": 0,
+   "unclear": 0
+  },
+  "2026": {
+   "checked": 300,
+   "countries_right": 300,
+   "wrong": 0,
+   "unclear": 0
+  }
+ },
+ "coverage": [
+  {
+   "month": "2023-07",
+   "ted": 30008,
+   "ted_new_format": 329,
+   "ours": 29542
+  },
+  {
+   "month": "2023-08",
+   "ted": 25964,
+   "ted_new_format": 325,
+   "ours": 25994
+  },
+  {
+   "month": "2023-09",
+   "ted": 26762,
+   "ted_new_format": 608,
+   "ours": 24584
+  },
+  {
+   "month": "2023-10",
+   "ted": 31058,
+   "ted_new_format": 1717,
+   "ours": 29361
+  },
+  {
+   "month": "2023-11",
+   "ted": 24679,
+   "ted_new_format": 6800,
+   "ours": 25872
+  },
+  {
+   "month": "2023-12",
+   "ted": 29053,
+   "ted_new_format": 10453,
+   "ours": 25228
+  },
+  {
+   "month": "2024-01",
+   "ted": 31974,
+   "ted_new_format": 16368,
+   "ours": 16368
+  },
+  {
+   "month": "2024-02",
+   "ted": 22050,
+   "ted_new_format": 20383,
+   "ours": 20383
+  },
+  {
+   "month": "2024-03",
+   "ted": 22979,
+   "ted_new_format": 22848,
+   "ours": 22848
+  },
+  {
+   "month": "2024-04",
+   "ted": 25424,
+   "ted_new_format": 25309,
+   "ours": 25309
+  },
+  {
+   "month": "2024-05",
+   "ted": 23911,
+   "ted_new_format": 23787,
+   "ours": 23787
+  },
+  {
+   "month": "2024-06",
+   "ted": 24231,
+   "ted_new_format": 24112,
+   "ours": 24112
+  },
+  {
+   "month": "2024-07",
+   "ted": 30430,
+   "ted_new_format": 30430,
+   "ours": 30430
+  },
+  {
+   "month": "2024-08",
+   "ted": 24362,
+   "ted_new_format": 24362,
+   "ours": 24362
+  },
+  {
+   "month": "2024-09",
+   "ted": 24694,
+   "ted_new_format": 24694,
+   "ours": 24694
+  },
+  {
+   "month": "2024-10",
+   "ted": 31625,
+   "ted_new_format": 31625,
+   "ours": 31625
+  },
+  {
+   "month": "2024-11",
+   "ted": 27864,
+   "ted_new_format": 27864,
+   "ours": 27864
+  },
+  {
+   "month": "2024-12",
+   "ted": 30592,
+   "ted_new_format": 30592,
+   "ours": 30592
+  },
+  {
+   "month": "2025-01",
+   "ted": 34090,
+   "ted_new_format": 34090,
+   "ours": 34090
+  },
+  {
+   "month": "2025-02",
+   "ted": 26763,
+   "ted_new_format": 26763,
+   "ours": 26763
+  },
+  {
+   "month": "2025-03",
+   "ted": 26409,
+   "ted_new_format": 26409,
+   "ours": 26409
+  },
+  {
+   "month": "2025-04",
+   "ted": 29792,
+   "ted_new_format": 29792,
+   "ours": 29792
+  },
+  {
+   "month": "2025-05",
+   "ted": 26328,
+   "ted_new_format": 26328,
+   "ours": 26328
+  },
+  {
+   "month": "2025-06",
+   "ted": 28121,
+   "ted_new_format": 28121,
+   "ours": 28121
+  },
+  {
+   "month": "2025-07",
+   "ted": 34877,
+   "ted_new_format": 34877,
+   "ours": 34877
+  },
+  {
+   "month": "2025-08",
+   "ted": 26417,
+   "ted_new_format": 26417,
+   "ours": 26417
+  },
+  {
+   "month": "2025-09",
+   "ted": 28580,
+   "ted_new_format": 28580,
+   "ours": 28580
+  },
+  {
+   "month": "2025-10",
+   "ted": 34108,
+   "ted_new_format": 34108,
+   "ours": 34108
+  },
+  {
+   "month": "2025-11",
+   "ted": 28358,
+   "ted_new_format": 28358,
+   "ours": 28358
+  },
+  {
+   "month": "2025-12",
+   "ted": 34531,
+   "ted_new_format": 34531,
+   "ours": 34531
+  },
+  {
+   "month": "2026-01",
+   "ted": 34935,
+   "ted_new_format": 34935,
+   "ours": 34935
+  },
+  {
+   "month": "2026-02",
+   "ted": 28240,
+   "ted_new_format": 28240,
+   "ours": 28240
+  },
+  {
+   "month": "2026-03",
+   "ted": 31860,
+   "ted_new_format": 31860,
+   "ours": 31860
+  },
+  {
+   "month": "2026-04",
+   "ted": 31474,
+   "ted_new_format": 31474,
+   "ours": 31474
+  },
+  {
+   "month": "2026-05",
+   "ted": 27815,
+   "ted_new_format": 27815,
+   "ours": 27815
+  },
+  {
+   "month": "2026-06",
+   "ted": 31581,
+   "ted_new_format": 31581,
+   "ours": 31581
+  },
+  {
+   "month": "2026-07",
+   "ted": 36544,
+   "ted_new_format": 36544,
+   "ours": 36544
+  },
+  {
+   "month": "2026-08",
+   "ted": 27511,
+   "ted_new_format": 27511,
+   "ours": 27511
+  },
+  {
+   "month": "2026-09",
+   "ted": 29743,
+   "ted_new_format": 29743,
+   "ours": 29743
+  },
+  {
+   "month": "2026-10",
+   "ted": 33293,
+   "ted_new_format": 33293,
+   "ours": 33293
+  },
+  {
+   "month": "2026-11",
+   "ted": 30764,
+   "ted_new_format": 30764,
+   "ours": 30764
+  }
+ ],
+ "limits": [
+  "Only winners with a foreign address count as foreign. A foreign company that bids through its local branch looks like a home company.",
+  "About half of the notices of January 2024 have no winner in our data. TED was changing formats, and neither of its two open sources says who won those.",
+  "Tenders below the EU size limits are often not in TED at all. The limits start at roughly €140,000 for goods and services and €5.4 million for works.",
+  "Many buyers do not say how big the winner is, so contracts to small companies are undercounted.",
+  "Values are what the buyer typed. We leave out ceilings of framework agreements, amounts under €500, fillers such as 9,999,999 and amounts that cannot be true. Some errors will remain.",
+  "We see who won, not who tried. A buyer with nothing abroad may never have had a foreign bid."
+ ]
+}

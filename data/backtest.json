@@ -1,0 +1,58 @@
+{
+ "prior": 3,
+ "all_2026_tenders": {
+  "abroad": 11780,
+  "tenders": 325772,
+  "share": 0.03616025932247093
+ },
+ "any buyer in the trade": {
+  "buyers": 882,
+  "abroad": 236,
+  "tenders": 4228,
+  "share": 0.0558,
+  "range": [
+   0.0434,
+   0.0693
+  ]
+ },
+ "biggest buyers in the trade": {
+  "buyers": 882,
+  "abroad": 1142,
+  "tenders": 32540,
+  "share": 0.0351,
+  "range": [
+   0.0269,
+   0.0448
+  ]
+ },
+ "best country in the trade": {
+  "buyers": 882,
+  "abroad": 1064,
+  "tenders": 4864,
+  "share": 0.2188,
+  "range": [
+   0.1855,
+   0.2561
+  ]
+ },
+ "raw share abroad": {
+  "buyers": 882,
+  "abroad": 1191,
+  "tenders": 4388,
+  "share": 0.2714,
+  "range": [
+   0.2249,
+   0.3199
+  ]
+ },
+ "our ranking": {
+  "buyers": 882,
+  "abroad": 1405,
+  "tenders": 3881,
+  "share": 0.362,
+  "range": [
+   0.325,
+   0.3995
+  ]
+ }
+}

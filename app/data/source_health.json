@@ -1,0 +1,34 @@
+[
+ {
+  "source": "Old format, TED CSV 2018-2023",
+  "newest": "2023-12-27",
+  "notices": 1653306,
+  "has_winner": 0.8837250938422773,
+  "winner_country_known": 0.9973559960433408,
+  "link": "data.europa.eu/data/datasets/ted-csv"
+ },
+ {
+  "source": "New format (eForms), TED search API",
+  "newest": "2026-12-24",
+  "notices": 1054947,
+  "has_winner": 0.9069138070443349,
+  "winner_country_known": 0.9430030060779825,
+  "link": "api.ted.europa.eu"
+ },
+ {
+  "source": "Open tenders, TED search API",
+  "newest": "2026-12-25",
+  "notices": 37380,
+  "has_winner": null,
+  "winner_country_known": null,
+  "link": "api.ted.europa.eu"
+ },
+ {
+  "source": "Exchange rates, European Central Bank",
+  "newest": "2026-12-24",
+  "notices": 222833,
+  "has_winner": null,
+  "winner_country_known": null,
+  "link": "ecb.europa.eu"
+ }
+]

@@ -1,0 +1,19 @@
+[
+ {
+  "notices_all_years": 2708253,
+  "tenders": 1914378,
+  "tenders_abroad": 71888,
+  "buyers": 94138,
+  "buyers_abroad": 13670,
+  "wins_abroad": 93778,
+  "open_tenders": 37380,
+  "first_day": "2020-01-01",
+  "last_day": "2026-12-24",
+  "open_as_of": "2026-12-25",
+  "wins": 3799083,
+  "wins_value_ok": 2071274,
+  "wins_framework": 607895,
+  "wins_placeholder": 195136,
+  "wins_too_large": 2507
+ }
+]

@@ -3,6 +3,7 @@
 python -m eubuyers.export
 """
 import json
+import re
 
 import duckdb
 
@@ -19,8 +20,11 @@ LIMITS = [
     'About half of the notices of January 2024 have no winner in our data. TED was changing formats, and neither of its two open sources says who won those.',
     'Tenders below the EU size limits are often not in TED at all. The limits start at roughly €140,000 for goods and services and €5.4 million for works.',
     'Many buyers do not say how big the winner is, so contracts to small companies are undercounted.',
-    'Values are what the buyer typed. We leave out ceilings of framework agreements, 0, 1 and 9,999,999, and amounts that cannot be true. Some errors will remain.',
+    'Values are what the buyer typed. We leave out ceilings of framework agreements, amounts under €500, fillers such as 9,999,999 and amounts that cannot be true. Some errors will remain.',
     'We see who won, not who tried. A buyer with nothing abroad may never have had a foreign bid.']
+
+
+FIRM = re.compile('compan|kompan|group|consult|institut|universit|agenc|cent(er|re|ar|rum)|servi|studio|syst|tech|media|solution|associa|hotel')
 
 
 def people(db):
@@ -32,7 +36,7 @@ def people(db):
             for w in set(flat(n).split()):
                 seen[w] = seen.get(w, 0) + 1
     return [n for n in names if not split_name(n)[1] and 2 <= len(flat(n).split()) <= 4 and not any(c.isdigit() for c in n)
-            and all(seen.get(w, 0) < 40 for w in flat(n).split())]
+            and not FIRM.search(flat(n)) and all(seen.get(w, 0) < 40 for w in flat(n).split())]
 
 
 def checks():
@@ -49,7 +53,9 @@ def run():
     db.executemany('insert into hidden values (?)', [[n] for n in hidden])
     db.execute("""create temp view shown as select * replace (case when company_name in (select name from hidden) then null else company_name end
         as company_name) from p_wins_abroad""")
-    view = {'p_wins_abroad': 'shown'}
+    # Irish and other portals add their own account number to the name: "University of Limerick_1124"
+    db.execute(r"create temp view tidy as select * replace (regexp_replace(name, '(_\d+| \(ID \d+\))$', '') as name) from p_buyers")
+    view = {'p_wins_abroad': 'shown', 'p_buyers': 'tidy'}
     APP.mkdir(parents=True, exist_ok=True)
     sizes = {}
     for t in TABLES:

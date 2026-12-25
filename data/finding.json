@@ -1,0 +1,13 @@
+{
+ "buyers": 85061,
+ "tenders": 1827375,
+ "abroad": 62487,
+ "share_abroad": 0.03419495177508722,
+ "never": 73067,
+ "never_share": 0.8589953092486569,
+ "half_comes_from": 649,
+ "half_share_of_buyers": 0.00762981860076886,
+ "those_buyers_share_of_all_tenders": 0.17390245570832477,
+ "buyers_with_100_tenders": 3623,
+ "of_those_never": 1031
+}

@@ -92,6 +92,7 @@ RANKED = f'''with x as (select t.*, b.country, b.eu_body from p_tenders t join p
 
 def buyers(q):
     stem, eu, where = q['stem'], q.get('eu') == '1', q.get('in', '')
+    line = S.line(stem)
     args = {'stem': stem, 'prior': S.prior}
     keep = f"n >= {NEED} and f > 0 and last >= $since and ($eu or not eu_body) and ($where = '' or country = $where)"
     args |= {'since': str(int(S.about['facts'][0]['last_day'][:4]) - 2) + '-01-01', 'eu': eu, 'where': where}
@@ -102,12 +103,13 @@ def buyers(q):
       select k.*, b.name, b.town, w.countries, coalesce(o.open, 0) as open, count(*) over () as total
       from k join p_buyers b on b.id = k.buyer left join w on w.buyer = k.buyer left join o on o.buyer = k.buyer
       order by score desc, n desc limit {SHOW}''', args)
-    all_ = S.ask(f'''select count(*) as tenders, coalesce(sum(abroad::int), 0)::int as abroad, count(distinct buyer) as buyers
+    all_ = S.ask(f'''select count(*) as tenders, coalesce(sum(abroad::int), 0)::int as abroad, count(distinct t.buyer) as buyers
       from p_tenders t join p_buyers b on b.id = t.buyer where {RANGE} and ($eu or not eu_body)''', {'stem': stem, 'eu': eu})[0]
     places = S.ask(f'''{RANKED} select country, count(*) as n from r where {keep.replace("$where = ''", "true or $where = ''")} group by 1 order by 1''', args)
     home = S.ask(f'''select count(distinct notice_id) as n, count(distinct buyer) as buyers from p_wins_abroad where {RANGE}
       and company_country = $home''', {'stem': stem, 'home': q.get('from', '')})[0]
-    return {'line': S.line(stem), 'rows': rows, 'all': all_, 'places': places, 'home': home,
+    home['ever'] = S.ask('select count(distinct notice_id) as n from p_wins_abroad where company_country = $home', {'home': q.get('from', '')})[0]['n']
+    return {'line': line, 'rows': rows, 'all': all_, 'places': places, 'home': home,
             'open': S.ask(f'select count(*) as n from p_open where {RANGE} and deadline >= current_date', {'stem': stem})[0]['n']}
 
 
@@ -125,7 +127,7 @@ def buyer(q):
             'abroad': S.ask(f'''select notice_id, day, title, cpv, company_name, company_country, size, eur, value_check, bids, url
                 from p_wins_abroad where buyer = $id and {r} order by day desc, notice_id limit 200''', a),
             'home': S.ask(f'''select notice_id, day, t.cpv, c.label, bids, eur from p_tenders t left join p_cpv c on c.cpv = t.cpv
-                where buyer = $id and not abroad and {r.replace('cpv between', 't.cpv between')} order by day desc, notice_id limit 200''', a),
+                where buyer = $id and not t.abroad and {r.replace('cpv between', 't.cpv between')} order by day desc, notice_id limit 200''', a),
             'open': S.ask('''select notice_id, title, headline, deadline, languages, eur, url, cpv from p_open where buyer = $id
                 and deadline >= current_date order by deadline limit 50''', {'id': who})}
 
@@ -136,7 +138,13 @@ def open_now(q):
         r.n, r.f, r.score, count(*) over () as total from p_open o left join r on r.buyer = o.buyer
         where o.{RANGE} and o.deadline >= current_date
         order by coalesce(r.f, 0) > 0 desc, r.score desc nulls last, o.deadline limit 100''', {'stem': stem, 'prior': S.prior})
-    return {'line': S.line(stem), 'rows': rows}
+    return {'line': S.line(stem), 'rows': rows, 'as_of': S.about['facts'][0]['open_as_of']}
+
+
+def won(q):
+    rows = S.ask('''select w.*, b.name as buyer_name, b.country, b.town, count(*) over () as total from p_wins_abroad w join p_buyers b on b.id = w.buyer
+        where company_country = $home order by day desc, notice_id limit 300''', {'home': q['from']})
+    return {'rows': rows}
 
 
 def find(q):
@@ -148,7 +156,7 @@ def find(q):
         where {where} group by all order by n desc limit 12''', {f'w{i}': w for i, w in enumerate(words)})
 
 
-API = {'lines': lambda q: S.lines_like(q.get('q', '')), 'buyers': buyers, 'buyer': buyer, 'open': open_now, 'find': find, 'about': lambda q: S.about,
+API = {'lines': lambda q: S.lines_like(q.get('q', '')), 'buyers': buyers, 'buyer': buyer, 'open': open_now, 'won': won, 'find': find, 'about': lambda q: S.about,
        'state': lambda q: {'ready': S is not None}}
 
 

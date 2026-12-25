@@ -1,6 +1,9 @@
--- Each win with its company. The same result published again (a correction) counts once: the newest stays.
+-- Each win with its company.
+-- Old notices write Kosovo as 1A, but buyers in the UK and Estonia also used 1A for "other": Istanbul, Beijing, New York.
+-- So 1A counts as Kosovo only when the town or the company name says so. Otherwise the country is unknown.
+-- The same result published again (a correction) counts once: the newest stays.
 with named as (
-  select w.notice_id, w.country, w.size, w.value, w.currency, w.bids, w.linked, n.day, n.cpv, n.framework, n.procedure_id,
+  select w.notice_id, case when w.country = 'XK' and n.source = 'csv' and not {{ in_kosovo('w.town', 'w.name') }} then null else w.country end as country, w.size, w.value, w.currency, w.bids, w.linked, n.day, n.cpv, n.framework, n.procedure_id,
     hash(n.procedure_id, m.entity, w.lots, w.value) as result,
     m.entity as company, m.entity_name as company_name
   from {{ ref('stg_wins') }} w

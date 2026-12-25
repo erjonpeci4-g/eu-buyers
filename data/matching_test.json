@@ -1,0 +1,176 @@
+{
+ "buyers": {
+  "pairs": 150,
+  "not_found": 0,
+  "same spelling": {
+   "precision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "recall": [
+    0.291,
+    0.153,
+    0.425
+   ],
+   "f1": [
+    0.45,
+    0.265,
+    0.597
+   ]
+  },
+  "same spelling or number": {
+   "precision": [
+    0.929,
+    0.848,
+    0.985
+   ],
+   "recall": [
+    0.473,
+    0.339,
+    0.596
+   ],
+   "f1": [
+    0.627,
+    0.491,
+    0.733
+   ]
+  },
+  "ours": {
+   "precision": [
+    0.903,
+    0.817,
+    0.97
+   ],
+   "recall": [
+    0.749,
+    0.633,
+    0.86
+   ],
+   "f1": [
+    0.819,
+    0.732,
+    0.89
+   ]
+  },
+  "mistakes": [
+   "missed: High Speed Two (HS2) Ltd [birmingham] / High Speed Two (HS2) Limited (and in addition the Contracting Bodies listed in VI.3 below) [birmingham]",
+   "joined wrongly: KYSTERI [kuopio] / Pohjois-Savon sairaanhoitopiirin kuntayhtymä [kuopio]",
+   "joined wrongly: Azienda Ospedaliero Universitaria di Parma in qualità di Azienda Capofila dell’Unione d’Acquisto fra le Aziende dell’Area Vasta Emilia Nord e Area Vasta Emilia Centro [parma] / Azienda USL di Parma in qualità di Azienda Capofila dell’Unione d’Acquisto fra le Aziende dell’Area Vasta Emilia Nord [parma]",
+   "joined wrongly: Stadtwerke Bad Oldesloe, Eigenbetrieb der Stadt Bad Oldesloe [bad oldesloe] / Stadtwerke Bad Oldesloe Grundstücks-GmbH & Co.KG [bad oldesloe]",
+   "missed: La Région de Bruxelles-Capitale [bruxelles] / Région de Bruxelles-Capitale, Service public régional de Bruxelles, Bruxelles Mobilité, direction stratégie [bruxelles]",
+   "joined wrongly: Centrum Informatyki Statystycznej [warszawa] / Główny Urząd Statystyczny, al. Niepodległości 208, 00-925 Warszawa, w imieniu i na rzecz którego działa: Centrum Informatyki Statystycznej [warszawa]",
+   "missed: MRMP-I/A - Algemene Directie Material Resources - Divisie Overheidsopdrachten - Sectie Infrastructuur - Ondersectie Verwerving [evere] / MRMP-C/A - Algemene Directie Material Resources - Divisie Overheidsopdrachten - Sectie CIS - Ondersectie Verwerving [evere]",
+   "missed: Commune de Doué-en-Anjou [doue en anjou] / Ville de Doué-en-Anjou [doue en anjou]",
+   "missed: KKomenda Wojewódzka Państwowej Straży Pożarnej w Białymstoku [bialystok] / Komenda Wojewódzka Państwowej Straży Pożarnej w Białymstoku [bialystok]",
+   "missed: EFSA [parma] / EFSA — Autorité européenne de sécurité des aliments [parme]",
+   "missed: Klinikum St. Marien Amberg Anstalt des öffentlichen Rechts der Stadt Amberg [amberg] / Klinikum St. Marien Anstalt des öffentlichen Rechts der Stadt Amberg [amberg]",
+   "missed: Ředitelství silnic a dálnic ČR [hradec kralove] / Ředitelství silnic a dálnic ČR [praha]",
+   "missed: Personal Injuries Assessment Board [dublin] / Personal Injuries Assessment Board [tallaght]",
+   "missed: Große Kreisstadt Giengen an der Brenz [giengen an der brenz] / Stadt Giengen an der Brenz [giengen]",
+   "joined wrongly: Miasto Józefów – Miejskie Przedszkole nr 1 [jozefow] / Miasto Józefów – Szkoła Podstawowa nr 1 [jozefow]",
+   "missed: ZWT Accelerator GmbH, Auenbruggerplatz 2, 8036 Graz vertreten durch die Bundesimmobiliengesellschaft mbH. [graz] / ZWT Accellerator GmbH [graz]",
+   "missed: Stadt Lörrach [lorrach] / Stadt Lörrach, Stadtwerke [lorrach]",
+   "missed: CCAS de Lomme [lomme] / centre communal d''action sociale (Ccas) de Lomme [lomme]",
+   "missed: Direção-Geral da Política da Justiça [lisboa] / Direção-Geral da Política de Justiça [lisboa]",
+   "joined wrongly: Magistrat der Stadt Flörsheim am Main [florsheim am main] / Stadt Florstadt [florstadt]",
+   "missed: ccas de Châtillon [chatillon] / centre Communal d''action Social (Ccas) de Châtillon [chatillon]",
+   "missed: Eksploatator Sp. z o. o. [rotmanka] / \"Eksploatator\" Sp. z o.o. [rotmanka]",
+   "joined wrongly: Gemeente Dordrecht | Bedrijfsvoering Drechtsteden [dordrecht] / De gemeenten Alblasserdam, Dordrecht, Hardinxveld-Giessendam, Hendrik-Ido-Ambacht, Papendrecht, Sliedrecht en Zwijndrecht. [dordrecht]",
+   "joined wrongly: Blackpool Borough Council [blackpool] / Blackpool Coastal Housing [blackpool]",
+   "missed: EESC HEC Paris [jouy en josas] / HEC [jouy en josas]",
+   "missed: Regierungspräsidium Tübingen, Referat 42 [tubingen] / Regierungspräsidium Tübingen, Referat 44 [tubingen]",
+   "missed: CNRS Délégation Alpes [grenoble] / CNRS — Délégation Occitanie Ouest [toulouse]",
+   "missed: Stadt Brühl [bruhl] / Stadt Brühl - Zentrale Vergabestelle [bruhl]"
+  ]
+ },
+ "wins": {
+  "pairs": 150,
+  "not_found": 0,
+  "same spelling": {
+   "precision": [
+    0.8,
+    0.5,
+    1.0
+   ],
+   "recall": [
+    0.352,
+    0.167,
+    0.503
+   ],
+   "f1": [
+    0.489,
+    0.255,
+    0.646
+   ]
+  },
+  "same spelling or number": {
+   "precision": [
+    0.733,
+    0.505,
+    0.897
+   ],
+   "recall": [
+    0.436,
+    0.261,
+    0.58
+   ],
+   "f1": [
+    0.547,
+    0.351,
+    0.682
+   ]
+  },
+  "ours": {
+   "precision": [
+    0.899,
+    0.818,
+    0.955
+   ],
+   "recall": [
+    0.644,
+    0.497,
+    0.794
+   ],
+   "f1": [
+    0.751,
+    0.629,
+    0.849
+   ]
+  },
+  "mistakes": [
+   "joined wrongly: Bialmed Sp. z o.o. [lublin] / FULL-MED Jakub Sidorowicz [lublin]",
+   "missed: EP-P Sp. z o. o., Sp. k., ul. Lipowa 1c, 55-200 Oława [olawa] / EP-P Sp. z o.o. S. k., adres: Lipowa 1c, 55-200 Oława [olawa]",
+   "missed: BIO EEL S.R.L. [bucuresti] / BIOEEL [bucuresti]",
+   "joined wrongly: Merck Sharp & Dohme, Lda. [] / Merck Sharp & Dohme de España, S. A. []",
+   "joined wrongly: GUY LOSSEAU FERME DU CHATEAU [rochefort] / Sotraplant Travaux Routiers S.A. [rochefort]",
+   "missed: INSIDE ΙΑΤΡΙΚΕΣ ΤΕΧΝΟΛΟΓΙΕΣ Μ.ΙΚΕ [athina] / Inside Μονοπρόσωπη Ι.Κ.Ε. [athina]",
+   "joined wrongly: Caraivan Bogdan-Cornel Expert Evaluator [zarnesti] / S.C. Citadelle Expert S.R.L. [zarnesti]",
+   "missed: Livanova France SAS [clamart] / Livanova France SAS — Microport [clamart]",
+   "missed: BIOMERIEUX ΕΛΛΑΣ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ ΕΙΣΑΓΩΓΗΣ ΕΜΠΟΡΙΑΣ ΚΑΙ ΔΙΑΝΟΜΗΣ ΙΑΤΡΙΚΩΝ ΚΑΙ ΔΙΑΓΝΩΣΤΙΚΩΝ ΠΡΟΪΟΝΤΩΝ [chalandri attikis] / Biomerieux Ελλάς Α.Ε. Εισαγωγή Εμπορία και Διανομή Ιατρικών και Διαγνωστικών Προϊόντων [chalandri attikis]",
+   "missed: EHTP [saint leonard] / EHTP [sautron]",
+   "missed: PLURIELS NORMANDIE [mont saint aignan] / pluriels normandie [dieppe]",
+   "joined wrongly: Maxto sp. z o.o. [modlniczka] / Maxto Spółka z ograniczoną odpowiedzialnością S.K.A. [modlniczka]",
+   "missed: Dussmann Service srl (82 % — mandatario RTI) con sede in via San Gregorio 55, 20124 Milano — CF e.P. IVA: 00124140211 [milano] / Dussmann Service srl – PI: 00124140211 [milano]",
+   "missed: \"DIASORIN Poland sp. z o.o. 02-231 Warszawa ul. Jutrzenki 137a\" [warszawa] / DiaSorin Poland sp. z o.o. Ul. Jutrzenki 137 02-231 Warszawa [warszawa]",
+   "missed: smed [carnoux en provence] / SMED étanchéité [carnoux en provence]",
+   "missed: Sancilio [molfetta] / SANCILIO di SANCILIO FRANCESCO, sede legale in Molfetta (BA), Piazza M. di Savoia 26 [molfetta ba]",
+   "joined wrongly: GSF PLUTON [valenciennes] / VITASERVICES [valenciennes]",
+   "missed: BET BOULARD [bretteville sur odon] / Bet Boulard [le mans]",
+   "joined wrongly: DIMMS control s.r.l. [vimodrone mi] / SOCOTEC ITALIA S.r.l. (impresa singola) [lainate mi]",
+   "joined wrongly: BECONCEPT Sp. z o.o. [gdynia] / Smartco, Wojciech Orlik [gdynia]",
+   "missed: Konsorcjum firm: OPA-ROW Sp. z o.o.- lider [rybnik] / OPA-ROW Sp. z o.o. uczesnik [rybnik]",
+   "missed: cabinet De Courtage Frand Et Associes / Monceau [strasbourg] / Monceau via Cabinet Frand et associés [strasbourg]",
+   "joined wrongly: EURAS [pitesti] / NOMA ROOF EXPERT [pitesti]",
+   "joined wrongly: Expertkyl AB [goteborg] / Hansson & Jakobsson Storkök AB [goteborg]",
+   "missed: ARCUS Bauplanungsgesellschaft GmbH [cottbus] / Arcus Planung- und Beratungsgesellschaft mbH [de]",
+   "missed: Caldic France [cournon d auvergne] / CALDIC FRANCE [roissy charles de gaulle]",
+   "missed: CAP TP [saint martin du bois] / CAP TP [st martin du bois]",
+   "joined wrongly: MV-Jäähdytys Oy [vantaa] / Vakkakylmä Oy [vantaa]",
+   "missed: Lider Konsorcjum: Trakt Sp. z o.o. [gliwice] / Partner konsorcjum – Trakt Sp. z o.o. [katowice]",
+   "joined wrongly: Televic NV [izegem] / TELEVIC EDUCATION SA [izegem]",
+   "joined wrongly: Talenter [utrecht] / Wyzer BV [utrecht]",
+   "missed: 360 Maker [villeurbanne] / 360maker [villeurbanne]"
+  ]
+ }
+}

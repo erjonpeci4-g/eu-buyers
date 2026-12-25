@@ -43,7 +43,7 @@ nav b{font-size:24px;letter-spacing:-.02em;margin-right:auto}
 .finds button:hover,.finds .on{background:#e3eff7}
 .finds span{color:var(--soft);white-space:nowrap}
 .finds p{padding:12px 18px;font-size:17px}
-.other{display:flex;flex-wrap:wrap;gap:12px 30px;margin-top:22px;font-size:19px}
+.other{display:flex;align-items:center;flex-wrap:wrap;gap:12px 30px;margin-top:22px;font-size:19px}
 .demo{display:block;width:100%;border-top:2px dashed var(--fold);padding-top:22px;padding-bottom:30px;--h:64px;--w:6px;--g:6px}
 .demo span{display:block;margin-top:14px;font-size:19px}
 
@@ -54,7 +54,7 @@ nav b{font-size:24px;letter-spacing:-.02em;margin-right:auto}
 .tools select{border:1px solid var(--soft);background:#fff;padding:8px 10px;border-radius:3px}
 .tools label{display:flex;gap:9px;align-items:center}
 .tools input{width:19px;height:19px;accent-color:var(--ink)}
-.row{display:grid;grid-template-columns:minmax(230px,1.25fr) minmax(0,1.5fr) 128px 150px 118px;gap:4px 28px;align-items:center;width:100%;padding:15px 0;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(230px,1.3fr) minmax(0,1.2fr) 230px 150px 84px;gap:4px 28px;align-items:center;width:100%;padding:15px 0;border-top:1px solid var(--line)}
 .row .name{font-size:19px;line-height:1.22;font-weight:600;overflow-wrap:anywhere}
 .row:hover .name{text-decoration:underline;text-underline-offset:4px}
 .row small,.small{font-size:15px;color:var(--soft);font-weight:400;display:block}
@@ -92,7 +92,7 @@ const names=new Intl.DisplayNames('en',{type:'region'}), land=c=>{if(c=='XK')ret
 const num=x=>Number(x).toLocaleString('en'), many=(n,w)=>`${num(n)} ${w}${n==1?'':'s'}`
 const eur=x=>x==null?'':x>=1e9?`€${(x/1e9).toFixed(1)} bn`:x>=1e6?`€${(x/1e6).toFixed(1)} m`:x>=1e4?`€${Math.round(x/1e3)}k`:`€${num(Math.round(x))}`
 const day=d=>new Date(d+'T12:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})
-const left=d=>{const n=Math.round((new Date(d+'T12:00')-new Date().setHours(12,0,0,0))/864e5);return n<1?'today':n==1?'1 day left':`${n} days left`}
+const left=d=>{const n=Math.round((new Date(d+'T12:00')-new Date().setHours(12,0,0,0))/864e5);return n>400?'Open for years':n<1?'today':n==1?'1 day left':`${n} days left`}
 const marks=(s,n)=>`<div class="marks" role="img" aria-label="${s.filter(x=>x).length} of the newest ${s.length} tenders went abroad">${s.slice(0,n||999).map(x=>x?'<i class="a"></i>':'<i></i>').join('')}</div>`
 const lang=new Intl.DisplayNames('en',{type:'language'}), three={BUL:'bg',CES:'cs',DAN:'da',DEU:'de',ELL:'el',ENG:'en',EST:'et',FIN:'fi',FRA:'fr',GLE:'ga',HRV:'hr',HUN:'hu',ITA:'it',LAV:'lv',LIT:'lt',MLT:'mt',NLD:'nl',NOR:'no',NOB:'nb',POL:'pl',POR:'pt',RON:'ro',SLK:'sk',SLV:'sl',SPA:'es',SWE:'sv',ISL:'is'}
 const tongues=l=>(l||[]).map(x=>{const c=three[String(x).toUpperCase()];return c?lang.of(c):x}).slice(0,4).join(', ')+((l||[]).length>4?' and more':'')
@@ -126,15 +126,15 @@ async function start(){
   <form class="say"><label>I sell<input id="sell" placeholder="cleaning, software, furniture" autocomplete="off"><div class="finds" hidden></div></label>
   <label>My company is in<select id="from">${HOMES.map(c=>`<option value="${c}" ${c==from?'selected':''}>${land(c)}</option>`).join('')}</select></label>
   <button class="main">Find buyers</button></form>
-  <div class="other"><span>Use an example:</span>${[['7953','translation'],['331','medical equipment'],['48','software']].map(([s,n])=>`<button class="link" data-go="#/sell/${s}">${n}</button>`).join('')}</div></div><div id="demo"></div></div>`)
+  <div class="other"><span>Use an example:</span>${[['48','software'],['7934','marketing'],['331','medical equipment']].map(([s,n])=>`<button class="link" data-go="#/sell/${s}">${n}</button>`).join('')}</div></div><div id="demo"></div></div>`)
   const box=$('#sell')
   search(box,$('.finds'),'lines',x=>`${esc(x.label)}<span>${num(x.tenders)} tenders</span>`,x=>{box.value=x.label;box.dataset.stem=x.stem})
   $('#from').onchange=e=>{from=localStorage.eubFrom=e.target.value}
   $('form').onsubmit=async e=>{e.preventDefault();let s=box.dataset.stem
     if(!s&&box.value.trim()){const x=await get('lines',{q:box.value});s=x[0]?.stem;if(!s){box.focus();$('.finds').hidden=false;$('.finds').innerHTML='<p>Nothing found. Try a simpler English word.</p>'}}
     if(s)go('#/sell/'+s);else box.focus()}
-  const d=(await get('buyers',{stem:'7953',from})).rows.find(x=>x.n>=25)
-  if(d&&$('#demo'))$('#demo').innerHTML=`<button class="demo wrap" data-go="#/buyer/${d.buyer}/7953">${marks(d.strip)}<span><b>${esc(d.name)}</b>, ${land(d.country)}: <b class="abroad">${d.f}</b> of its ${d.n} translation tenders went to a company in another country.</span></button>`
+  const d=(await get('buyers',{stem:'7934',from})).rows.find(x=>x.n>=25&&x.name.length<60)
+  if(d&&$('#demo'))$('#demo').innerHTML=`<button class="demo wrap" data-go="#/buyer/${d.buyer}/7934">${marks(d.strip)}<span><b>${esc(d.name)}</b>, ${land(d.country)}: <b class="abroad">${d.f}</b> of its ${d.n} marketing tenders went to a company in another country.</span></button>`
 }
 
 async function sell(stem){
@@ -142,7 +142,7 @@ async function sell(stem){
   const r=RIGHTS[from]
   show(`${bar}<div class="head wrap"><h1>${x.rows.length?`${num(x.rows[0].total)} buyers of ${esc(l)} that gave contracts abroad`:`No buyer of ${esc(l)} stands out`}</h1>
   <p>Since 2020, <b class="abroad">${num(x.all.abroad)}</b> of ${num(x.all.tenders)} tenders for ${esc(l)} went to a company in another country.${x.home.n?` ${many(x.home.n,'contract')} went to companies in ${land(from)}.`:` None that we can see went to a company in ${land(from)}.`}</p>
-  <div class="other">${x.open?`<button class="main" data-go="#/open/${stem}">See ${many(x.open,'open tender')}</button>`:''}</div></div>
+  <div class="other">${x.open?`<button class="main" data-go="#/open/${stem}">See ${many(x.open,'open tender')}</button>`:''}${x.home.ever?`<button class="link" data-go="#/won">Every contract won from ${land(from)} (${num(x.home.ever)})</button>`:''}</div></div>
   <div class="wrap"><div class="tools"><label>Buyer in<select id="in"><option value="">any country</option>${x.places.map(p=>`<option value="${p.country}" ${p.country==place?'selected':''}>${land(p.country)} (${p.n})</option>`).join('')}</select></label>
   <label><input type="checkbox" id="eu" ${eu?'checked':''}>Include EU institutions</label>
   ${x.line.wider?`<button class="link" data-go="#/sell/${x.line.wider.stem}">Wider: ${esc(x.line.wider.label.toLowerCase())}</button>`:''}</div>
@@ -163,20 +163,27 @@ async function buyer(id,stem){
   show(`${bar}<div class="head wrap">${stem?`<button class="link" data-go="#/sell/${stem}">Back to buyers of ${esc(l)}</button>`:'<button class="link" data-go="#/check">Back to search</button>'}
   <h1>${esc(b.name)}</h1><p>${esc([b.town,land(b.country)].filter(Boolean).join(', '))}${b.eu_body?'. An EU or international body, so most of its suppliers count as foreign':''}</p>
   <div style="--h:70px;--w:5px;--g:4px;margin-top:22px">${marks(s.strip)}</div>
-  <div class="big"><div><b><span class="abroad">${s.f}</span> of ${s.n}</b>${stem?esc(l):'tenders'} went abroad</div>
+  <div class="big"><div><b><span class="abroad">${s.f}</span> of ${s.n}</b>${stem?`tenders for ${esc(l)}`:'tenders'} went abroad</div>
   <div><b>${s.small}</b>went to small companies abroad</div><div><b>${s.bids?Math.round(s.bids):'?'}</b>bids in a usual tender</div>${s.eur?`<div><b>${eur(s.eur)}</b>usual value per winner</div>`:''}</div>
   ${stem&&x.every.n>s.n?`<p style="margin-top:14px"><button class="link" data-go="#/buyer/${id}">See everything it bought: ${num(x.every.f)} of ${num(x.every.n)} went abroad</button></p>`:''}</div>
   <div class="wrap">${x.open.length?`<section><h2>Open now</h2>${x.open.map(tender).join('')}</section>`:''}
-  <section><h2>${x.abroad.length?'Contracts that went abroad':'Nothing went abroad'}</h2>${x.abroad.length?'':`<p>None of these ${s.n} tenders went to a company in another country.</p>`}${x.abroad.map(w=>`<div class="item"><span class="soft">${day(w.day)}</span><span><strong>${esc(w.title||'No title')}</strong><small class="small">${esc(w.company_name||'Name left out, it may be a private person')}, <span class="abroad">${land(w.company_country)}</span>${w.size=='small'?', small company':''}</small></span><span>${w.eur!=null?eur(w.eur):CHECK[w.value_check]||''}<small class="small">${w.bids?many(Math.round(w.bids),'bid'):''}</small></span><a class="r" href="${w.url}" target="_blank" rel="noopener">See the notice</a></div>`).join('')}</section>
+  <section><h2>${x.abroad.length?'Contracts that went abroad':'Nothing went abroad'}</h2>${x.abroad.length?'':`<p>None of these ${s.n} tenders went to a company in another country.</p>`}${x.abroad.map(contract).join('')}</section>
   ${x.home.length?`<section><h2>Contracts that stayed at home</h2>${x.home.map(w=>`<div class="item"><span class="soft">${day(w.day)}</span><span>${esc(w.label)}</span><span>${w.eur!=null?eur(w.eur):''}<small class="small">${w.bids?many(Math.round(w.bids),'bid'):''}</small></span><a class="r" href="https://ted.europa.eu/en/notice/-/detail/${w.notice_id}" target="_blank" rel="noopener">See the notice</a></div>`).join('')}${s.n-s.f>200?'<p class="soft">The newest 200.</p>':''}</section>`:''}
   <p class="note">${many(b.spellings,'spelling')} of this name were joined into one record. Joining is right most of the time, not always: the notice is the proof.</p><div class="end"></div></div>`)
 }
+const contract=w=>`<div class="item"><span class="soft">${day(w.day)}</span><span><strong>${esc(w.title||'No title')}</strong><small class="small">${w.buyer_name?`<button class="link" data-go="#/buyer/${w.buyer}">${esc(w.buyer_name)}</button>, ${land(w.country)}, bought from `:''}${esc(w.company_name||'a winner whose name is left out, it may be a private person')}, <span class="abroad">${land(w.company_country)}</span>${w.size=='small'?', small company':''}</small></span><span>${w.eur!=null?eur(w.eur):CHECK[w.value_check]||''}<small class="small">${w.bids?many(Math.round(w.bids),'bid'):''}</small></span><a class="r" href="${w.url}" target="_blank" rel="noopener">See the notice</a></div>`
 const tender=o=>`<div class="item"><span>${left(o.deadline)}<small class="small">${day(o.deadline)}</small></span><span><strong>${esc(o.title||o.headline||'No title')}</strong><small class="small">${o.buyer_name?`${o.buyer?`<button class="link" data-go="#/buyer/${o.buyer}">${esc(o.buyer_name)}</button>`:esc(o.buyer_name)}, ${land(o.country)}. `:''}Bids in ${esc(tongues(o.languages)||'a language not given')}</small></span><span>${o.eur?eur(o.eur):''}${o.f!=null?`<small class="small"><span class="abroad">${o.f}</span> of ${o.n} went abroad</small>`:''}</span><a class="r" href="${o.url}" target="_blank" rel="noopener">See the tender</a></div>`
 
 async function open_(stem){
   const x=await get('open',{stem}), l=x.line.label.toLowerCase()
-  show(`${bar}<div class="head wrap"><button class="link" data-go="#/sell/${stem}">Back to buyers of ${esc(l)}</button><h1>${num(x.rows[0]?.total||0)} open tenders for ${esc(l)}</h1><p>Buyers with the best record abroad come first.</p></div>
-  <div class="wrap" style="padding-top:22px">${x.rows.map(tender).join('')||'<p>None right now.</p>'}${x.rows.length>=100?'<p class="soft">The first 100.</p>':''}<div class="end"></div></div>`)
+  show(`${bar}<div class="head wrap"><button class="link" data-go="#/sell/${stem}">Back to buyers of ${esc(l)}</button><h1>${num(x.rows[0]?.total||0)} open tenders for ${esc(l)}</h1><p>Buyers with the best record abroad come first. List from ${day(x.as_of)}.</p></div>
+  <div class="wrap" style="padding-top:22px">${x.rows.map(tender).join('')||'<p>None in this list. Newer tenders are on <a href="https://ted.europa.eu">TED</a>.</p>'}${x.rows.length>=100?'<p class="soft">The first 100.</p>':''}<div class="end"></div></div>`)
+}
+
+async function won(){
+  const x=await get('won',{from}), n=new Set(x.rows.map(r=>r.notice_id)).size
+  show(`${bar}<div class="head wrap"><button class="link" onclick="history.back()">Back</button><h1>${x.rows[0]?.total>x.rows.length?'The newest contracts':many(n,'contract')} won from ${land(from)}</h1><p>All public contracts on TED since 2020 that went to a company with an address in ${land(from)}, whatever it sells.</p></div>
+  <div class="wrap" style="padding-top:22px">${x.rows.map(contract).join('')||'<p>None that we can see.</p>'}<div class="end"></div></div>`)
 }
 
 function check(){
@@ -200,7 +207,7 @@ async function about(){
 
 async function route(){
   const [,a,b,c]=location.hash.split('/')
-  try{await ({sell:()=>sell(b),buyer:()=>buyer(b,c),open:()=>open_(b),check,about}[a]||start)()}
+  try{await ({sell:()=>sell(b),buyer:()=>buyer(b,c),open:()=>open_(b),won,check,about}[a]||start)()}
   catch(e){show(`${bar}<div class="wrap" style="padding-top:60px"><h2>That page could not be opened</h2><p>${esc(e.message)}</p></div>`)}
 }
 addEventListener('hashchange',()=>{if(!location.hash.startsWith('#/sell'))place='';route()});route()

@@ -1,0 +1,208 @@
+{
+ "buyers": {
+  "pairs": 150,
+  "not_found": 0,
+  "same spelling": {
+   "precision": [
+    0.7,
+    0.364,
+    1.0
+   ],
+   "recall": [
+    0.256,
+    0.094,
+    0.4
+   ],
+   "f1": [
+    0.375,
+    0.154,
+    0.537
+   ]
+  },
+  "same spelling or number": {
+   "precision": [
+    0.677,
+    0.445,
+    0.866
+   ],
+   "recall": [
+    0.375,
+    0.225,
+    0.519
+   ],
+   "f1": [
+    0.483,
+    0.307,
+    0.624
+   ]
+  },
+  "ours": {
+   "precision": [
+    0.89,
+    0.784,
+    0.971
+   ],
+   "recall": [
+    0.408,
+    0.294,
+    0.538
+   ],
+   "f1": [
+    0.559,
+    0.437,
+    0.674
+   ]
+  },
+  "mistakes": [
+   "missed: Stockholms stad, Serviceförvaltningen [stockholm] / Trafikkontoret [stockholm]",
+   "missed: ASST OVEST MILANESE [legnano] / ASST ovest Milanese [legnano mi]",
+   "missed: Algemeen Stedelijk Ziekenhuis (Aalst) [aalst] / Algemeen Stedelijk Ziekenhuis; autonome verzorgingsinstelling (A.V.) [aalst]",
+   "missed: Chemins de fer fédéraux suisses (CFF) [olten] / Chemins de fer fédéraux suisses CFF, Infrastructure - Achat, Supply Chain et Production, Achat Construction Site de Berne [olten]",
+   "missed: Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR) – Berlin [berlin] / Deutsches Zentrum für Luft- und Raumfahrt (DLR) - Braunschweig [braunschweig]",
+   "missed: Pleno del Ayuntamiento de La Oliva [la oliva] / Pleno del Ayuntamiento de La Oliva [la oliva]",
+   "missed: communauté de Communes de la CASINCA [vescovato] / cté communes Castagniccia Casinca [vescovato]",
+   "missed: Klinikum Neumarkt AöR d. Lkr. Neumarkt i.d.OPf. [neumarkt id opf] / Klinikum Neumarkt - AöR des Landkreises Neumarkt i.d.OPf. [neumarkt id opf]",
+   "missed: Landesbetrieb Straßenbau NRW, Regionalniederlassung Rhein-Berg, AS Köln [koln] / Regionalniederlassung Rhein-Berg [gummersbach]",
+   "missed: Compania Națională de Transport al Energiei Electrice „Transelectrica” S.A. [bacau] / Compania Națională de Transport al Energiei Electrice „Transelectrica” S.A. [timisoara]",
+   "missed: Gmina Łask [lask] / Gmina Łask [lask]",
+   "missed: SBB AG Einkauf Infrastruktur Energie [bern] / SBB AG Infrastruktur Einkauf Energieanlagen [bern]",
+   "missed: Subsecretaría - Conselleria de Justicia y Administración Pública de la Generalitat Valenciana [valencia] / Subsecretaría-Conselleria de Justicia, Transparencia y Participación de la Generalitat Valenciana [valencia]",
+   "missed: Elblandkliniken Stiftugn & Co. KG [meissen] / ELBLANDKLINIKEN Stiftung u. Co.KG [meissen]",
+   "missed: Ανεξάρτητη Αρχή Δημοσίων Εσόδων (Α.Α.Δ.Ε.) - Γενική Διεύθυνση Οικονομικών Υπηρεσιών - Διεύθυνση Προμηθειών, Διαχείρισης Υλικού και Κτιριακών Υποδομών [athina] / ΑΝΕΞΑΡΤΗΤΗ ΑΡΧΗ ΔΗΜΟΣΙΩΝ ΕΣΟΔΩΝ ΓΕΝΙΚΗ ΔΙΕΥΘΥΝΣΗ ΓΕΝΙΚΟΥ ΧΗΜΕΙΟΥ ΤΟΥ ΚΡΑΤΟΥΣ [athina]",
+   "joined wrongly: Gmina Zakrzew [zakrzew] / Publiczna Szkoła Podstawowa im. Orła Białego w Dąbrówce Podłężnej, [dabrowka podlezna]",
+   "joined wrongly: Esbjerg Kommune [esbjerg] / KomUdbud [esbjerg]",
+   "missed: ΥΠΟΥΡΓΕΙΟ ΑΓΡΟΤΙΚΗΣ ΑΝΑΠΤΥΞΗΣ & ΤΡΟΦΙΜΩΝ / Δ/ΝΣΗ ΤΕΧΝΙΚΩΝ ΕΡΓΩΝ ΚΑΙ ΑΓΡΟΤΙΚΩΝ ΥΠΟΔΟΜΩΝ [athina] / ΥΠΟΥΡΓΕΙΟ ΑΓΡΟΤΙΚΗΣ ΑΝΑΠΤΥΞΗΣ & ΤΡΟΦΙΜΩΝ - ΓΕΝΙΚΗ ΔΙΕΥΘΥΝΣΗ ΟΙΚΟΝΟΜΙΚΩΝ ΥΠΗΡΕΣΙΩΝ - ΔΙΕΥΘΥΝΣΗ ΠΡΟΜΗΘΕΙΩΝ ΔΙΑΧ/ΣΗΣ ΥΛΙΚΟΥ & ΥΠΟΔΟΜΩΝ [athina]",
+   "joined wrongly: Miasto Kobyłka - Ośrodek Pomocy Społecznej w Kobyłce [kobylka] / Miasto Kobyłka - Ośrodek Sportu i Rekreacji \"Wicher\" w Kobyłce [kobylka]",
+   "missed: \"Przewozy Regionalne\" Sp. z o.o. [warszawa] / \"Przewozy Regionalne\" sp. z o.o. Oddział Wielkopolski z siedzibą w Poznaniu [poznan]",
+   "missed: Angers Loire habitat [angers] / OPH Angers Loire habitat [angers]",
+   "missed: Thüringer Landesamt für Bau und Verkehr Ref. [erfurt] / Thüringer Landesamt für Bau und Verkehr, Referat 41 - Neubau [erfurt]",
+   "joined wrongly: AB „Energijos skirstymo operatorius“ [vilnius] / UAB Technologijų ir inovacijų centras [vilnius]",
+   "missed: AZIENDA OSPEDALIERA ORDINE MAURIZIANO [torino] / AZIENDA OSPEDALIERO UNIVERSITARIA MAURIZIANO [torino]",
+   "missed: Stadt Altena (Westf.), Eigenbetrieb Abwasserwerk der Stadt Altena (Westf.) [altena] / Stadt Altena (Westf.) – Feuerwehr vertreten durch die Kommunal Agentur NRW [altena westf]",
+   "joined wrongly: Nedgia Castilla y León, S. A. [madrid] / UFD DISTRIBUCIÓN ELÉCTRICA, S.A. [madrid]",
+   "missed: NHS Walsall [walsall] / NHS Walsall CCG [walsall]",
+   "joined wrongly: Agence pour la Simplification Administrative [bruxelles] / FOD Kanselarij van de Eerste Minister [brussel]",
+   "missed: Provincia di Viterbo - Stazione Unica Appaltante - Ufficio Ambito 1 [viterbo vt] / STAZIONE UNICA APPALTANTE DELLA PROVINCIA DI VITERBO per conto del Comune di Latera [viterbo]",
+   "missed: European Commission, JRC — Joint Research Center (Petten) [petten] / European Commission, JRC - Joint Research Centre, JRC.R - Resources (Brussels), JRC.R.2 - Resource Management Petten [petten]",
+   "missed: Mairie de Paris; direction des finances et des achats [paris] / Ville de Paris — Direction des finances et des achats-sous-direction des achats [paris]",
+   "missed: Stadt Kalkar vertreten durch die Kommunal Agentur NRW GmbH [kalkar] / Stadt Kalkar - Vergabestelle [kalkar]",
+   "missed: Ministerium für Wirtschaft; Wissenschaft und Digitalisierung des Landes Sachsen-Anhalt; Referat Digitale Strategie; Breitbandversorgung; Post und Telekommunikation [magdeburg] / Ministerium für Wirtschaft, Wissenschaft und Digitalisierung Sachsen-Anhalt [magdeburg]",
+   "missed: SP ZOZ Szpital Uniwersytecki w Krakowie [krakow] / Szpital Uniwersytecki w Krakowie [krakow]",
+   "missed: NHS Coventry and Rugby Clinical Commissioning Group [coventry] / NHS Coventry and Rugby Clinical Commissioning Group [warwick]",
+   "missed: Partenord [lille] / Partenord Habitat [lille]",
+   "missed: Network Rail [london] / Network Rail Infrastructure Ltd [london]",
+   "missed: CEA CADARACHE [st paul lez durance] / CEA Cadarache [saint paul lez durance]",
+   "joined wrongly: ΓΕΝΙΚΟ ΝΟΣΟΚΟΜΕΙΟ ΔΡΑΜΑΣ [drama] / ΥΠΟΥΡΓΕΙΟ ΠΡΟΣΤΑΣΙΑΣ ΤΟΥ ΠΟΛΙΤΗ - Γ.Δ.Ο.Υ.Ε.Σ. - Δ/ΝΣΗ ΠΡΟΜΗΘΕΙΩΝ - Α' ΤΜΗΜΑ ΔΙΕΝΕΡΓΕΙΑΣ ΠΡΟΜΗΘΕΙΩΝ & ΠΑΡΟΧΗΣ ΥΠΗΡΕΣΙΩΝ [athina]",
+   "missed: Comune di Vado Ligure — ente capofila dell’accordo consortile tra i comuni di Vado Ligure e Quiliano (Provincia di Savona) — comune capofila dell’ambito territoriale sociale n. 26 comprendente i comuni di Vado Ligure, Quiliano, Bergeggi e Spotorno [vado ligure sv] / Comune di Vado Ligure in qualità di Ente Capofila dell’Accordo Consortile tra i Comuni di Vado Ligure e Quiliano (Provincia di Savona) [vado ligure sv]",
+   "missed: Gemeente het Hogeland [winsum] / Gemeente Hogeland [winsum]",
+   "missed: gemeente Hoeksche Waard [hoeksche waard] / Gemeente Hoeksche Waard [oud beijerland]"
+  ]
+ },
+ "wins": {
+  "pairs": 150,
+  "not_found": 0,
+  "same spelling": {
+   "precision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "recall": [
+    0.248,
+    0.064,
+    0.419
+   ],
+   "f1": [
+    0.398,
+    0.12,
+    0.59
+   ]
+  },
+  "same spelling or number": {
+   "precision": [
+    0.786,
+    0.591,
+    0.895
+   ],
+   "recall": [
+    0.358,
+    0.187,
+    0.522
+   ],
+   "f1": [
+    0.492,
+    0.287,
+    0.652
+   ]
+  },
+  "ours": {
+   "precision": [
+    0.74,
+    0.607,
+    0.857
+   ],
+   "recall": [
+    0.424,
+    0.288,
+    0.59
+   ],
+   "f1": [
+    0.539,
+    0.401,
+    0.676
+   ]
+  },
+  "mistakes": [
+   "joined wrongly: TASK Engineering & Projectmanagement B.V. [utrecht] / TASK Integraal Projectmanagement B.V. [utrecht]",
+   "joined wrongly: Bröckling Vullhorst Ingenieure GmbH [hovelhof] / Taged Ingenieurberatung [bodenwerder]",
+   "joined wrongly: GS-GRADNJA d.o.o. [gospic] / KRŠAN ENERGO d.o.o. [gospic]",
+   "missed: Coronaria Terameri Oy [oulu] / Coronaria Terameri Oy/Coronaria Kemi [kemi]",
+   "missed: PHU Anmar Sp. z o.o. Sp. k. [tychy] / P.H.U. ANMAR Spółka z o. o. Sp. K. [tychy]",
+   "missed: Balt [montmorency] / Balt Extrusion [montmorency]",
+   "joined wrongly: Asclepios S.A. [wroclaw] / Bialmed sp. z o.o. [wroclaw]",
+   "joined wrongly: CODIBAT [chatenay malabry] / Codibat développement [chatenay malabry]",
+   "missed: GPH Builders Merchants Ltd [aberdeen] / GPH Builders Merchants Ltd [inverurie]",
+   "missed: ENTREPRISE DAZY [replonges] / SARL Dazy [replonges]",
+   "joined wrongly: RICOMED SRL [hunedoara] / UNICO S [timisoara]",
+   "joined wrongly: Hoiva Mehiläinen Oy Ykköskoti Lotta [helsinki] / Mainio Vire Oy (5 yksikköä) [helsinki]",
+   "joined wrongly: SVEA Trädgård och Marktjänst i Huskvarna AB [huskvarna] / Svevia AB (publ) [huskvarna]",
+   "missed: first stop ayme titulaire 2 [saint priest] / firststop ayme [saint priest]",
+   "missed: Hebu Medical Sp. z o.o. [sady] / Hebu Medical Polska sp. z o.o. ul. Lipowa 15, Baranowo [przezmierowo]",
+   "joined wrongly: SMITHS MEDICAL ESPAAÑA [barcelona] / SMITHS MEDICAL ESPAÑA SRL/MEDTRONIC IBERICA S,A [barcelona]",
+   "missed: Groupement ACORUS [croissy beaubourg] / Société Acorus [croissy beaubourg]",
+   "missed: L'Operosa SPA (mandante) [cadriano di granarolo emilia bo] / L'Operosa Soc. Coop. A r.l. [cadriano di granarolo dell emilia bo]",
+   "joined wrongly: CAMEDICA S.C. Katarzyna Harasimiuk, Paweł Harasimiuk [lublin] / Katarzyna Harasimiuk Camedica [lublin]",
+   "joined wrongly: ABBOTT MEDICAL SP. Z O.O. [wroclaw] / Agencja Naukowo-Techniczna SYNICO Sp. z o.o. [wroclaw]",
+   "missed: Gomec Srl [pescara] / Gomec s.r.l. [pescara pe]",
+   "missed: Pro a pro [baie mahault] / Pro a Pro [illkirch]",
+   "missed: ESKOM IT Sp. z o.o. [warszawa] / ESKOM IT Sp. z o.o. (Członek Konsorcjum) [warszawa]",
+   "joined wrongly: Arcadis Consulting Group Ltd [london] / Arcadis Consulting (UK) Ltd [london]",
+   "missed: abskill / Fauvel [floirac] / groupe abskill fauvel formation collectivites [floirac]",
+   "missed: Sulmaré — Empresa de Pesca, Lda. [alenquer] / Sulmaré — Empresa de Pesca, Lda. [santo estevao]",
+   "missed: Briand Bois [verrieres en anjou] / Briand construction bois [verrieres en anjou]",
+   "missed: Dixon Glass Ltd (T/A Dixon Science) [beckenham] / Dixon Science [beckenham]",
+   "missed: SYNERGIE ITALIA - AGENZIA PER IL LAVORO - S.P.A. [roma] / SYNERGIE ITALIA AGENZIA PER IL LAVORO S.P.A. [torino to]",
+   "joined wrongly: NTT DATA Business Solutions A/S [horsens] / SirionLabs Pte. Ltd [valby]",
+   "joined wrongly: Bo Michelsen A/S [tonder] / Bravida [haderslev]",
+   "missed: Interaction Next bv (xential) [holten] / Xential B.V. [holten]",
+   "missed: Газоразпределително предприятие „Овергаз Мрежи“ АД [sofiya] / Овергаз Мрежи АД [sofiya]",
+   "missed: Entreprise Maurel [beziers] / Maurel [beziers]",
+   "joined wrongly: EUROPARTS SERVICES S.R.L. [constanta] / Inter Cars Romania [constanta]",
+   "joined wrongly: SIPRIT MEDICAL POLAND Sp. z o. o. [warszawa] / Sorimex Sp. z o. o. [warszawa]",
+   "missed: S & T Poland Sp. z o.o. [warszawa] / S&T Poland Sp. z o.o. - Partner Konsorcjum [warszawa]",
+   "missed: MEGA LAB A.E. [thessaloniki] / Mega Lab Ανώνυμη Εταιρεία Εμπορία Ιατρικών και Παραϊατρικών Προϊόντων [thessaloniki]",
+   "missed: ACCA (mandataire) [lyon] / ACCA ORIENTATION [lyon]",
+   "missed: Ordax Coor Trans Merc [madrid] / Ordax Coordinadora de Transportes y Mercancías Ordax, S. L. [torrejon de ardoz]",
+   "joined wrongly: Bechtle AG [berlin] / netgo Ost GmbH [berlin]",
+   "joined wrongly: MGC Properties Limited [co offaly] / Middlehaven Limited [co offaly]",
+   "missed: Pollex Aktiebolag [] / Pollex Aktiebolag [nodinge]",
+   "joined wrongly: France Reval [sainte soulle] / NERRIERE SARL TREVAL FRANCE [treillieres]",
+   "joined wrongly: CO.DI.SAN. [mirandola] / HMC PREMEDICAL S.P.A. [mirandola]",
+   "missed: Heumann Pharma GmbH & Co. KG [nurnberg] / Heumann Pharma GmbH & Co. Generica KG [nurnberg]",
+   "missed: Process cuisine blanchisserie [bruz] / Process Cuisines [bruz]",
+   "joined wrongly: Apis – Pontex – Topcon – Geotec [praha] / Ateliér projektování inženýrských staveb, s.r.o [praha]",
+   "missed: REDDY PHARMA SAU [barcelona] / REDDY PHARMA IBERIA, S.A.U [barcelona]",
+   "missed: R.T.I. Technital S.p.A. (Mandataria) [verona] / Technital S.p.A. [verona]"
+  ]
+ }
+}

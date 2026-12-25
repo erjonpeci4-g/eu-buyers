@@ -1,0 +1,601 @@
+id,score_when_sampled,side,band,weight,set,country,name_a,town_a,num_a,name_b,town_b,num_b,same
+0,0.9965129,buyers,4,536.5714285714286,practice,SE,"Stockholms stad, Serviceförvaltningen",stockholm,2120000142,Trafikkontoret,stockholm,2120000142,1
+1,0.062882334,buyers,1,3873.5588235294117,practice,SE,Ludvika Stadsnät AB,ludvika,5594575689,Ludvikahem Aktiebolag,ludvika,5560482019,0
+2,0.9600843,buyers,4,536.5714285714286,practice,DE,Gemeinde Linkenheim-Hochstetten,linkenheim hochstetten,"",Gemeindeverwaltung Linkenheim-Hochstetten,linkenheim hochstetten,"",1
+3,0.12250222,buyers,1,3873.5588235294117,practice,FR,syndicat Départemental d''energie,tarbes,"",syndicat Départemental D'Energie 29,quimper,"",0
+4,0.41104254,buyers,2,1990.0294117647059,practice,HR,OB Ogulin,ogulin,88206161418,Opća bolnica Ogulin,ogulin,88206161418,1
+5,0.17384166,buyers,1,3873.5588235294117,practice,FR,Institut d'études politiques d'Aix-en-Provence,aix en provence,"",Institut d'études politiques de Lille,lille,"",0
+6,0.88436013,buyers,3,2145.366666666667,practice,IT,Ferservizi S.p.A. in nome e per conto di Ferrovie dello Stato Italiane S.p.A. e nell’interesse delle altre Società del Gruppo Ferrovie dello Stato Italiane,roma,"",Ferservizi S.p.A. (società con socio unico soggetta alla direzione e coordinamento di Ferrovie dello Stato Italiane SpA) in proprio e in nome e per conto di RFI SpA e di Trenitalia SpA e nell’interesse delle altre Società del Gruppo Ferrovie dello Stato Italiane,roma,"",1
+7,0.00044623946,buyers,0,6137.291666666667,practice,IT,ASST OVEST MILANESE,legnano,09319650967,ASST ovest Milanese,legnano mi,"",1
+8,0.9008042,buyers,3,2145.366666666667,practice,BE,Algemeen Stedelijk Ziekenhuis (Aalst),aalst,"",Algemeen Stedelijk Ziekenhuis; autonome verzorgingsinstelling (A.V.),aalst,"",1
+9,0.9825779,buyers,4,536.5714285714286,practice,BE,Koninklijk Museum voor Schone Kunsten Antwerpen,antwerpen,316380841,LOM Oostende-Brugge,brussel,316380841,0
+10,0.97121924,buyers,4,536.5714285714286,practice,IT,ARCS,udine,02948180308,ARCS AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE,udine,02948180308,1
+11,0.95055366,buyers,4,536.5714285714286,practice,CH,Chemins de fer fédéraux suisses (CFF),olten,"","Chemins de fer fédéraux suisses CFF, Infrastructure - Achat, Supply Chain et Production, Achat Construction Site de Berne",olten,"",1
+12,0.87171805,buyers,3,2145.366666666667,practice,FR,chu de Clermont-Ferrand,clermont ferrand,266307461,ght chu clermont ferrand,clermont ferrand,266307461,1
+13,0.92510206,buyers,3,2145.366666666667,practice,DE,Max-Planck-Institut für Neurobiologie (ab 01.01.2023 firmiert zu MPI für biologische Intelligenz),seewiesen,129517720,Max-Planck-Institute Stuttgart - Haustechnik-/Hausdienste,stuttgart,129517720,0
+14,0.814202,buyers,3,2145.366666666667,practice,DE,Leibniz-Institut für Naturstoff-Forschung und Infektionsbiologie e.V. - Hans-Knöll-Institut-,jena,4400682017,Leibniz-Institut für Naturstoff-Foschung und Infektionsbiologie e. V. HKI Biotech Center,jena,"",1
+15,0.7916001,buyers,2,1990.0294117647059,practice,DE,Gesundheitszentrum Odenwaldkreis GmbH,erbach,10377,Odenwaldkreis,erbach,"",0
+16,0.975908,buyers,4,536.5714285714286,practice,BG,ТП „Държавно горско стопанство — Триград“ към Южноцентрално държавно предприятие — Смолян,s trigrad,2016195800259,Южноцентрално държавно предприятие Смолян — ТП „Държавно горско стопанство — Триград“,s trigrad,2016195800259,1
+17,0.037625894,buyers,0,6137.291666666667,practice,DE,Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR) – Berlin,berlin,"",Deutsches Zentrum für Luft- und Raumfahrt (DLR) - Braunschweig,braunschweig,"",1
+18,0.032367386,buyers,0,6137.291666666667,practice,FR,Communauté de communes du Clermontois,clermont,"",Ville de Clermont,clermont,"",0
+19,0.06421005,buyers,1,3873.5588235294117,practice,CH,"Bildungsdepartement, Amt für Berufsbildung",st gallen,"","Kanton Zürich, Bildungsdirektion, Mittelschul- und Berufsbildungsamt",zurich,"",0
+20,0.0004217722,buyers,0,6137.291666666667,practice,ES,Pleno del Ayuntamiento de La Oliva,la oliva,P3501500G,Pleno del Ayuntamiento de La Oliva,la oliva,"",1
+21,0.47003347,buyers,2,1990.0294117647059,practice,FR,communauté de Communes de la CASINCA,vescovato,"",cté communes Castagniccia Casinca,vescovato,200073252,1
+22,0.08944852,buyers,1,3873.5588235294117,practice,IT,ASP ENNA,enna,01151150867,Comune di Enna,enna,"",0
+23,0.9728924,buyers,4,536.5714285714286,practice,IT,"Ministero Infrastrutture e trasporti — Provveditorato interregionale alle opere pubbliche per la Campania, il Molise, la Puglia e la Basilicata — Sede centrale di Napoli — Centrale di committenza e stazione unica appaltante — Ente delegato Comune di Giugliano",napoli,95054920632,Ministero Infrastrutture e Trasporti Provveditorato Interregionale alle Opere Pubbliche per la Campania; il Molise; la Puglia e la Basilicata - Sede di Napoli - Centrale di Committenza e Stazione Unica Appaltante Ente delegato Comune di Giugliano (NA),napoli,95054920632,1
+24,0.98827946,buyers,4,536.5714285714286,practice,DK,Aalborg Vand Entreprise,norresundby,"","Afd. 3, Sundby Hvorup Boligselskab, Udbud af entrepriserne ”Råhusentreprisen”, ”Facade- og tagentreprisen” og ”Tilgængeligheds- og badentreprisen”",norresundby,"",0
+25,0.70770925,buyers,2,1990.0294117647059,practice,DK,Danish Defence Acquisition and Logistics Organizations (DALO),ballerup,"",Danish Ministry of Defence Acquisition and Logistics Organization,ballerup,16287180,1
+26,0.9157327,buyers,3,2145.366666666667,practice,DE,Emschergenossenschaft,essen,"",Emschergenossenschaft – Lippeverband,essen,"",1
+27,0.9822488,buyers,4,536.5714285714286,practice,ES,Junta de Gobierno del Ayuntamiento de Ciutadella de Menorca,ciutadella de menorca,P0701500A,Pleno del Ayuntamiento de Ciutadella de Menorca,ciutadella de menorca,"",1
+28,0.79594076,buyers,2,1990.0294117647059,practice,DE,Klinikum Neumarkt AöR d. Lkr. Neumarkt i.d.OPf.,neumarkt id opf,"",Klinikum Neumarkt - AöR des Landkreises Neumarkt i.d.OPf.,neumarkt id opf,"",1
+29,0.12010155,buyers,1,3873.5588235294117,practice,FR,Mairie de Fourchambault,fourchambault,"",Ville de Pontault-Combault,pontault combault,"",0
+30,0.10876339,buyers,1,3873.5588235294117,practice,FR,Communauté d'agglomération Val d'Europe agglomération,marne la vallee,"",laval Agglomération,laval,"",0
+31,0.5512213,buyers,2,1990.0294117647059,practice,DE,"Landesbetrieb Straßenbau NRW, Regionalniederlassung Rhein-Berg, AS Köln",koln,053601,Regionalniederlassung Rhein-Berg,gummersbach,"",1
+32,0.0018001873,buyers,0,6137.291666666667,practice,RO,Compania Națională de Transport al Energiei Electrice „Transelectrica” S.A.,bacau,"",Compania Națională de Transport al Energiei Electrice „Transelectrica” S.A.,timisoara,"",1
+33,0.00049393397,buyers,0,6137.291666666667,practice,PL,Gmina Łask,lask,730934513,Gmina Łask,lask,8311575675,1
+34,0.40592957,buyers,2,1990.0294117647059,practice,DK,Energinet,fredericia,39315084,TSO Gas; Energinet,fredericia,39315084,1
+35,0.8395055,buyers,3,2145.366666666667,practice,ES,Gerencia de la Fundación para el Fomento de la Investigación Sanitaria y Biomédica de la Comunitat Valenciana (Fisabio); Área Legal,valencia,G98073760,Junta de Gobierno de la Fundación para el Fomento de la Investigación Sanitaria y Biomédica de la Comunidad Valenciana (Fisabio),valencia,G98073760,1
+36,0.86052406,buyers,3,2145.366666666667,practice,GB,Interconnector Services Ltd (ISL),belfast,"",Interconnector Services (NI) Limited,belfast,"",1
+37,0.024739748,buyers,0,6137.291666666667,practice,FR,Etablissement Public Foncier de Grand Est,pont a mousson,301365847,Etablissement Public Foncier Ile-de-France,paris,495120008,0
+38,0.09638344,buyers,1,3873.5588235294117,practice,FR,Établissement public foncier de l'Ain,bourg en bresse,"",Établissement public du Marais Poitevi,lucon,"",0
+39,0.008636492,buyers,0,6137.291666666667,practice,PL,Ochotnicza Straż Pożarna w Pysznicy,pysznica,831207522,OCHOTNICZA STRAŻ POŻARNA W WIŚLICY,wislica,5482343289,0
+40,0.16023432,buyers,1,3873.5588235294117,practice,FR,Commune d'Ancenis,ancenis st gereon,"",Mairie de Saint-Denis,saint denis,"",0
+41,0.3357662,buyers,1,3873.5588235294117,practice,FR,Pôle d'équilibre territorial et rural de la bande rhénane nord,drusenheim,"",Pôle équilibre territorial RUR pays LO,lourdes,200050243,0
+42,0.8764155,buyers,3,2145.366666666667,practice,DE,Techniker Krankenkasse,hamburg,9928011693,Techniker Krankenkasse (TK),hamburg,"",1
+43,0.45942074,buyers,2,1990.0294117647059,practice,CH,SBB AG Einkauf Infrastruktur Energie,bern,"",SBB AG Infrastruktur Einkauf Energieanlagen,bern,"",1
+44,0.011962304,buyers,0,6137.291666666667,practice,PL,Biblioteka Biecz,biecz,"",Biblioteka Publiczna,konstancin jeziorna,1230715944,0
+45,0.9006872,buyers,3,2145.366666666667,practice,FR,GPT Intérêt public Grand Prix France Castell,marseille,"",Groupement d'intérêt public Grand Prix de France — Le Castellet,marseille,"",1
+46,0.49620888,buyers,2,1990.0294117647059,practice,ES,Subsecretaría - Conselleria de Justicia y Administración Pública de la Generalitat Valenciana,valencia,"","Subsecretaría-Conselleria de Justicia, Transparencia y Participación de la Generalitat Valenciana",valencia,"",1
+47,0.058030076,buyers,1,3873.5588235294117,practice,PL,Centrum Usług Socjalnych w Chrzanowie,chrzanow,"",Miejskie Centrum Usług Socjalnych we Wrocławiu,wroclaw,"",0
+48,0.9728174,buyers,4,536.5714285714286,practice,ES,Delegación del Gobierno de la Junta de Andalucía en Málaga,malaga,"",Delegado del Gobierno de la Junta de Andalucía en Málaga,malaga,"",1
+49,0.035237662,buyers,0,6137.291666666667,practice,IT,Comune di Fardella,fardella,82000370765,COMUNE DI FARIGLIANO,farigliano,"",0
+50,0.044045426,buyers,0,6137.291666666667,practice,DE,Gemeinde Weßling,wessling,"",Landkreis Esslingen,esslingen,"",0
+51,0.97430986,buyers,4,536.5714285714286,practice,IT,CENTRALE UNICA DI COMMITTENZA IX COMUNITÀ MONTANA DEL LAZIO per conto del Comune di Guidonia Montecelio,tivoli,"",C.U.C. IX comunità montana del Lazio per conto del Comune di Guidonia Montecelio,tivoli,"",1
+52,0.73802394,buyers,2,1990.0294117647059,practice,PL,MPWiK Sp. z o.o.,wloclawek,005889231,Przedsiębiorstwo Pomocnicze MPWiK Sp. z o.o. w Krakowie,krakow,6783150539,0
+53,0.17327584,buyers,1,3873.5588235294117,practice,FR,commune de port,port,"",mairie de Port Vendres,port vendres,"",0
+54,0.6595662,buyers,2,1990.0294117647059,practice,DE,Elblandkliniken Stiftugn & Co. KG,meissen,"",ELBLANDKLINIKEN Stiftung u. Co.KG,meissen,"",1
+55,0.7986638,buyers,2,1990.0294117647059,practice,GR,"Ανεξάρτητη Αρχή Δημοσίων Εσόδων (Α.Α.Δ.Ε.) - Γενική Διεύθυνση Οικονομικών Υπηρεσιών - Διεύθυνση Προμηθειών, Διαχείρισης Υλικού και Κτιριακών Υποδομών",athina,"",ΑΝΕΞΑΡΤΗΤΗ ΑΡΧΗ ΔΗΜΟΣΙΩΝ ΕΣΟΔΩΝ ΓΕΝΙΚΗ ΔΙΕΥΘΥΝΣΗ ΓΕΝΙΚΟΥ ΧΗΜΕΙΟΥ ΤΟΥ ΚΡΑΤΟΥΣ,athina,"",1
+56,0.84380466,buyers,3,2145.366666666667,practice,SE,Söderhamns kommun,soderhamn,2120002353,Söderhamns Komun,soderhamn,"",1
+57,0.98592585,buyers,4,536.5714285714286,practice,PL,Gmina Zakrzew,zakrzew,7962959318,"Publiczna Szkoła Podstawowa im. Orła Białego w Dąbrówce Podłężnej,",dabrowka podlezna,7962959318,0
+58,0.8452505,buyers,3,2145.366666666667,practice,DK,Esbjerg Kommune,esbjerg,29189803,KomUdbud,esbjerg,29189803,0
+59,0.00079386024,buyers,0,6137.291666666667,practice,FR,mairie,caudebec les elbeuf,217601657,Mairie,serent,"",0
+60,0.06850111,buyers,1,3873.5588235294117,practice,PL,Centrum Edukacji Nauczycieli w Gdańsku,gdansk,"",Centrum Edukacji Nauczycieli w Koszalinie,koszalin,"",0
+61,0.65303314,buyers,2,1990.0294117647059,practice,GR,ΥΠΟΥΡΓΕΙΟ ΑΓΡΟΤΙΚΗΣ ΑΝΑΠΤΥΞΗΣ & ΤΡΟΦΙΜΩΝ / Δ/ΝΣΗ ΤΕΧΝΙΚΩΝ ΕΡΓΩΝ ΚΑΙ ΑΓΡΟΤΙΚΩΝ ΥΠΟΔΟΜΩΝ,athina,"",ΥΠΟΥΡΓΕΙΟ ΑΓΡΟΤΙΚΗΣ ΑΝΑΠΤΥΞΗΣ & ΤΡΟΦΙΜΩΝ - ΓΕΝΙΚΗ ΔΙΕΥΘΥΝΣΗ ΟΙΚΟΝΟΜΙΚΩΝ ΥΠΗΡΕΣΙΩΝ - ΔΙΕΥΘΥΝΣΗ ΠΡΟΜΗΘΕΙΩΝ ΔΙΑΧ/ΣΗΣ ΥΛΙΚΟΥ & ΥΠΟΔΟΜΩΝ,athina,35522021,1
+62,0.99480623,buyers,4,536.5714285714286,practice,ES,"Consejería de Agricultura, Ganadería, Pesca y Desarrollo Sostenible. Dirección General de Infraestructuras del Agua.",sevilla,S4111001F,"Delegación Territorial de Empleo, Formación, Trabajo Autónomo, Transformación Económica, Industria, Conocimiento y Universidades en Huelva",huelva,S4111001F,0
+63,0.5814526,buyers,2,1990.0294117647059,practice,PL,Miasto Kobyłka - Ośrodek Pomocy Społecznej w Kobyłce,kobylka,1251332390,"Miasto Kobyłka - Ośrodek Sportu i Rekreacji ""Wicher"" w Kobyłce",kobylka,1251332390,0
+64,0.64327717,buyers,2,1990.0294117647059,practice,PL,"""Przewozy Regionalne"" Sp. z o.o.",warszawa,"","""Przewozy Regionalne"" sp. z o.o. Oddział Wielkopolski z siedzibą w Poznaniu",poznan,"",1
+65,0.6120031,buyers,2,1990.0294117647059,practice,CH,Polizei Kanton Solothurn Informatik,solothurn,"",Solothurner Spitäler AG (soH) Direktion Informatik,solothurn,"",0
+66,0.75412965,buyers,2,1990.0294117647059,practice,FR,Angers Loire habitat,angers,399106865,OPH Angers Loire habitat,angers,389106865,1
+67,0.22702932,buyers,1,3873.5588235294117,practice,CH,"Office fédéral des routes (OFROU), division infrastructure routière Ouest, filiale de Thounen",thoune,"","Office fédéral des routes (OFROU), Division Infrastructure routière Ouest, Filiale Thun",thun,"",1
+68,0.09582714,buyers,1,3873.5588235294117,practice,LT,Lietuvos sporto universitetas,kaunas,111951530,VšĮ Lietuvos sveikatos mokslų universitetas,kaunas,302536989,0
+69,0.869642,buyers,3,2145.366666666667,practice,DE,Thüringer Landesamt für Bau und Verkehr Ref.,erfurt,"","Thüringer Landesamt für Bau und Verkehr, Referat 41 - Neubau",erfurt,16900711400066,1
+70,0.82905394,buyers,3,2145.366666666667,practice,LT,AB „Energijos skirstymo operatorius“,vilnius,303200016,UAB Technologijų ir inovacijų centras,vilnius,303200016,0
+71,0.9727314,buyers,4,536.5714285714286,practice,BG,"Териториално поделение „Държавно горско стопанство Етрополе“ към „Югозападно държавно предприятие“ ДП, гр. Благоевград",etropole,2016275060314,"Териториално поделение „Държавно горско стопанство Етрополе” към „Югозападно предприятие” ДП, гр. Благоевград",etropole,2016275060314,1
+72,0.025594398,buyers,0,6137.291666666667,practice,PL,Komenda Miejska Państowej Straży Pożarnej w Radomiu,radom,"",Komenda Miejskiej Państwowej Straży Pożarnej,rzeszow,"",0
+73,0.6696998,buyers,2,1990.0294117647059,practice,IT,AZIENDA OSPEDALIERA ORDINE MAURIZIANO,torino,"",AZIENDA OSPEDALIERO UNIVERSITARIA MAURIZIANO,torino,"",1
+74,0.7099478,buyers,2,1990.0294117647059,practice,PL,19. Głuchołaskie Komunalne Towarzystwo Budownictwa Społecznego Sp. z o.o.,glucholazy,"","""Towarzystwo Budownictwa Społecznego """"KARO"""" Sp. z o.o.""","","",0
+75,0.90624416,buyers,3,2145.366666666667,practice,FR,communaute de Communes du Champsaur-Va,saint bonnet en champsaur,200068096,Communauté de communes du Champsaur-Valgaudemar,saint bonnet en champsaur,200068096,1
+76,0.9501403,buyers,4,536.5714285714286,practice,PL,27. Zarząd Dróg Wojewódzkich w Gdańsku,gdansk,191674836,Zarząd Dróg Wojewódzkich w Gdańsku,gdansk,"",1
+77,0.56156814,buyers,2,1990.0294117647059,practice,DE,"Stadt Altena (Westf.), Eigenbetrieb Abwasserwerk der Stadt Altena (Westf.)",altena,"",Stadt Altena (Westf.) – Feuerwehr vertreten durch die Kommunal Agentur NRW,altena westf,"",1
+78,0.9932334,buyers,4,536.5714285714286,practice,ES,"Nedgia Castilla y León, S. A.",madrid,A47068127,"UFD DISTRIBUCIÓN ELÉCTRICA, S.A.",madrid,A47068127,0
+79,0.9566074,buyers,4,536.5714285714286,practice,IT,"Ministero Infrastrutture e della Mobilità Sostenibili - Provveditorato Interregionale alle Opere Pubbliche per la Campania, il Molise, la Puglia e la Basilicata - Sede centrale di Napoli - Ente delegato dal comune di Ottaviano (NA)",napoli,95054920632,"Ministero Infrastrutture e della Mobilità Sostenibili Provveditorato Interregionale alle Opere Pubbliche per la Campania, il Molise, la Puglia e la Basilicata SUA Napoli 2- Ente delegato dal comune di Ottaviano(NA)",napoli,"",1
+80,0.123376906,buyers,1,3873.5588235294117,practice,DE,Helios Fachkliniken Hildburghausen GmbH,hildburghausen,"",Landratsamt Hildburghausen,hildburghausen,16069000000153,0
+81,0.10434951,buyers,1,3873.5588235294117,practice,FR,CH Saint-Nicolas-de-Port,saint nicolas de port,"",commune de saint nicolas de bourgueil,saint nicolas de bourgueil,213702285,0
+82,0.25942203,buyers,1,3873.5588235294117,practice,HU,Magyar Tudományos Akadémia Közgazdaság- és Regionális Tudományi Kutatóközpont,budapest,70942785,Magyar Tudományos Akadémia Természettudományi Kutatóközpont,budapest,30537497,0
+83,0.52001375,buyers,2,1990.0294117647059,practice,GB,NHS Walsall,walsall,"",NHS Walsall CCG,walsall,"",1
+84,0.98213655,buyers,4,536.5714285714286,practice,BE,Agence pour la Simplification Administrative,bruxelles,308357951,FOD Kanselarij van de Eerste Minister,brussel,308357951,0
+85,0.83067644,buyers,3,2145.366666666667,practice,DE,Landesamt für Flüchtlingsangelegenheiten (LAF) vertreten durch die BIM Berliner Immobilienmanagement GmbH,berlin,11123456789002,"Offizielle Bezeichnung: Land Berlin - Landesamt für Flüchtlingsangelegenheiten (LAF) Berlin, vertreten durch die BIM Berliner Immobilienmanagement GmbH",berlin,"",1
+86,0.15583901,buyers,1,3873.5588235294117,practice,DE,Stadt Frankfurt am Main; Stadtentwässerung Frankfurt am Main,frankfurt am main,"",Stadtwerke Verkehrsgesellschaft Frankfurt am Main mbH,frankfurt am main,175749170,0
+87,0.95399374,buyers,4,536.5714285714286,practice,BG,Институт по океанология — БАН,varna,000080612,Институт по океанология — БАН Варна,varna,000080612,1
+88,0.09211376,buyers,1,3873.5588235294117,practice,DE,Abwasserwerk der Stadt Coesfeld,coesfeld,"",Kreis Coesfeld,coesfeld,124470663,0
+89,0.34630752,buyers,1,3873.5588235294117,practice,PL,Powiat Pszczyński,pszczyna,276255074,Powiatowy Zarząd Dróg w Pszczynie,pszczyna,276291963,0
+90,0.85511655,buyers,3,2145.366666666667,practice,SI,Agency for the Cooperation of Energy Regulators,ljubljana,"",European Union Agency for the Cooperation of Energy Regulators (ACER),ljubljana,"",1
+91,0.06976222,buyers,1,3873.5588235294117,practice,DE,Gemeindevorstand der Gemeinde Heuchelheim a. d. Lahn,heuchelheim,"",Der Gemeindevorstand der Gemeinde Weimar (Lahn),weimar lahn,"",0
+92,0.05745045,buyers,1,3873.5588235294117,practice,DK,"Naturstyrelsen, Trekantsområdet",randbol,33157274,Trekantsområdets Brandvæsen,vejle,37242985,0
+93,0.014167726,buyers,0,6137.291666666667,practice,SK,"Centrum voľného času Domček, M. R. Štefánika 755/33, Krupina",krupina,37830783,Centrum voľného času Dubnica nad Váhom,dubnica nad vahom,36128601,0
+94,0.62942976,buyers,2,1990.0294117647059,practice,IT,Provincia di Viterbo - Stazione Unica Appaltante - Ufficio Ambito 1,viterbo vt,80005570561,STAZIONE UNICA APPALTANTE DELLA PROVINCIA DI VITERBO per conto del Comune di Latera,viterbo,"",1
+95,0.0954726,buyers,1,3873.5588235294117,practice,DE,Verbandsgemeinde Wirges,wirges,"",Verbandsgemeinde Wissen,wissen,"",0
+96,0.6580797,buyers,2,1990.0294117647059,practice,AT,Stadt Salzburg,salzburg,"",Stadt Salzburg Immobilien GmbH,salzburg,"",0
+97,0.07184743,buyers,1,3873.5588235294117,practice,FR,Communauté d'agglomération Bassin d'Arcachon Sud-Pôle Atlantique,arcachon,"",COMMUNAUTÉ D'AGGLOMÉRATION ROYAN ATLANTIQUE,royan,241700640,0
+98,0.00036440926,buyers,0,6137.291666666667,practice,SK,Materská škola,sala,37852035,Materská škola,sala,37863614,0
+99,0.09719543,buyers,1,3873.5588235294117,practice,FR,ccas de Chateaulin,chateaulin,"",Mairie de Châteaulin,chateaulin,212900260,0
+100,0.8957922,buyers,3,2145.366666666667,practice,DE,Vitos GmbH,giessen,"",Vitos gGmbH für Vitos Gießen- Marburg gGmbH,giessen,113060673,0
+101,0.8243341,buyers,3,2145.366666666667,practice,NL,"European Commission, JRC — Joint Research Center (Petten)",petten,"","European Commission, JRC - Joint Research Centre, JRC.R - Resources (Brussels), JRC.R.2 - Resource Management Petten",petten,"",1
+102,0.556104,buyers,2,1990.0294117647059,practice,FR,Mairie de Paris; direction des finances et des achats,paris,"",Ville de Paris — Direction des finances et des achats-sous-direction des achats,paris,"",1
+103,0.8680619,buyers,3,2145.366666666667,practice,DE,Stadt Kalkar vertreten durch die Kommunal Agentur NRW GmbH,kalkar,"",Stadt Kalkar - Vergabestelle,kalkar,"",1
+104,0.5595504,buyers,2,1990.0294117647059,practice,DE,"Landesbetrieb Straßenbau und Verkehr Schleswig-Holstein (LBV-SH), Betriebssitz Kiel, vertreten durch die Gebäudemanagement Schleswig-Holstein AöR (GMSH)",kiel,"","Landesbetrieb Straßenbau und Verkehr Schleswig-Holstein (LBV.SH), Standort Lübeck, vertreten durch die Gebäudemanagement Schleswig-Holstein AöR (GMSH)",kiel,"",1
+105,0.9184558,buyers,3,2145.366666666667,practice,DE,"Sozialversicherung für Landwirtschaft, Forsten und Gartenbau vertreten durch VEA Beratungs-GmbH",kassel,264833463,Sozialversicherung für Landwirtschaft; Forsten und Gartenbau (SVLFG); als,kassel,"",1
+106,0.6113995,buyers,2,1990.0294117647059,practice,BG,МБАЛ „Света Марина“ ЕАД,varna,103562052,„УМБАЛ „Света Марина“ ЕАД,varna,103562052,1
+107,0.85961443,buyers,3,2145.366666666667,practice,DE,AOK Bayern - Die Gesundheitskasse,munchen,811695320,AOK Bayern - Die Geundheitskasse,munchen,"",1
+108,0.89736956,buyers,3,2145.366666666667,practice,DE,Ministerium für Wirtschaft; Wissenschaft und Digitalisierung des Landes Sachsen-Anhalt; Referat Digitale Strategie; Breitbandversorgung; Post und Telekommunikation,magdeburg,"","Ministerium für Wirtschaft, Wissenschaft und Digitalisierung Sachsen-Anhalt",magdeburg,"",1
+109,0.26532435,buyers,1,3873.5588235294117,practice,GB,NHS Tayside,dundee,"",Tayside Procurement Consortium,dundee,"",0
+110,0.08988699,buyers,1,3873.5588235294117,practice,ES,Agencia de Vivienda Social de la Comunidad de Madrid,madrid,Q2840001H,"Empresa Municipal de la Vivienda y Suelo de Madrid, S.A.",madrid,A28740314,0
+111,0.7548035,buyers,2,1990.0294117647059,practice,PL,SP ZOZ Szpital Uniwersytecki w Krakowie,krakow,"",Szpital Uniwersytecki w Krakowie,krakow,271222020,1
+112,0.77784395,buyers,2,1990.0294117647059,practice,BE,Council of the European Union (CONSIL),brussels,"",Council of the European Union and the European Council,brussels,"",1
+113,0.96241957,buyers,4,536.5714285714286,practice,BE,Nationaal Verbond Socialistische Mutualiteiten,brussel,"",Nationaal Verbond van Socialistische Mutualiteiten,brussel,411724220,1
+114,0.967413,buyers,4,536.5714285714286,practice,PT,Centro de Gestão da Rede Informática do Governo - CEGER,lisboa,600055639,José Louro Pereira,lisboa,600055639,1
+115,0.8705759,buyers,3,2145.366666666667,practice,PL,28. Urząd Gminy w Kamienniku,kamiennik,"",Gmina Kamiennik-Urząd Gminy w Kamienniku,kamiennik,7532385323,1
+116,0.9659661,buyers,4,536.5714285714286,practice,PL,42.Państwowa Wyższa Szkoła Techniczno – Ekonomiczna im. Ks. Bronisława Markiewicza w Jarosławiu,"","",Państwowa Wyższa Szkoła Techniczno-Ekonomiczna im. ks. Bronisława Markiewicza w Jarosławiu,jaroslaw,"",1
+117,0.954427,buyers,4,536.5714285714286,practice,ES,Fundación Artium de Álava,vitoria gasteiz,G01315530,Fundación Artium de Álava - Fundación Artium de Álava,vitoria gasteiz,G01315530,1
+118,0.0036526227,buyers,0,6137.291666666667,practice,GB,NHS Coventry and Rugby Clinical Commissioning Group,coventry,"",NHS Coventry and Rugby Clinical Commissioning Group,warwick,"",1
+119,0.111545384,buyers,1,3873.5588235294117,practice,DE,Sana Kliniken Bad Wildbad GmbH,bad wildbad,"",Stadtwerke Bad Wildbad GmbH & Co. KG,bad wildbad,"",0
+120,0.05499484,buyers,1,3873.5588235294117,practice,DE,Betrieb für Informationstechnologie Bremerhaven BIT,bremerhaven,"",DU-IT Gesellschaft für Informationstechnologie Duisburg mbH,duisburg,254473256,0
+121,0.7676044,buyers,2,1990.0294117647059,practice,FR,Partenord,lille,"",Partenord Habitat,lille,63378,1
+122,0.96654505,buyers,4,536.5714285714286,practice,FR,Commune d'Hérouville Saint-Clair,herouville saint clair,"",Ville d'Hérouville-Saint-Clair,herouville saint clair,"",1
+123,0.6351372,buyers,2,1990.0294117647059,practice,PL,Miejski Zarząd Dróg w Ostrowie Wielkopolskim,ostrow wielkopolski,"",ZZOZ w Ostrowie Wielkopolskim,ostrow wielkopolski,6222256387,0
+124,0.007600406,buyers,0,6137.291666666667,practice,PL,Gminne Centrum Kultury i Sportu,kozlowo,"",Miejsko-Gminny Ośrodek Kultury i Sportu,ogrodzieniec,"",0
+125,0.9019985,buyers,3,2145.366666666667,practice,DE,Magistrat der Stadt Griesheim,griesheim,"",Stadt Griesheim,griesheim,"",1
+126,0.9346988,buyers,3,2145.366666666667,practice,FR,régie Autonome des Transports Parisiens,paris,"",Régie autonome des transports parisiens (RATP),paris,"",1
+127,0.12204859,buyers,1,3873.5588235294117,practice,FR,Commune de Pernes-les-Fontaines,pernes les fontaines,218400885,maire de Saint Génis des Fontaines,saint genis des fontaines,"",0
+128,0.8972654,buyers,3,2145.366666666667,practice,CH,Vallat Partenaires SA Conseils en marchés publics et en gestion de projets,gland,"",Vallat Partenaires SA Conseils en marchés publics et gestion de projets,gland,"",1
+129,0.03965757,buyers,0,6137.291666666667,practice,PL,Gmina Miasto Toruń,torun,"",Powiat Toruński,torun,"",0
+130,0.51481426,buyers,2,1990.0294117647059,practice,GB,Network Rail,london,"",Network Rail Infrastructure Ltd,london,02904587,1
+131,0.00045111528,buyers,0,6137.291666666667,practice,FR,CEA CADARACHE,st paul lez durance,775685019,CEA Cadarache,saint paul lez durance,"",1
+132,0.26617342,buyers,1,3873.5588235294117,practice,FR,GIE Expertise et Support - Groupe CDC habitat,paris,510189632,Groupe CDC Habitat - GIE CDC Habitat Outre-Mer,paris,"",0
+133,0.9712016,buyers,4,536.5714285714286,practice,IT,"Ministero Infrastrutture e dei Trasporti- Provveditorato Interregionale alle Opere Pubbliche per la Campania, il Molise, la Puglia e la Basilicata SUA Comune di Giugliano in Campania (NA)",napoli,95054920632,"Ministero Infrastrutture e Trasporti Provveditorato Interregionale alle Opere Pubbliche per la Campania, il Molise, la Puglia e la Basilicata - Sede Centrale di Napoli - Centrale di Committenza e SUA Comune di GIUGLIANO IN CAMPANIA (NA)",napoli,95054920632,1
+134,0.87743807,buyers,3,2145.366666666667,practice,FR,sce departemental incendie et secours,perpignan,286600010,Service départemental incendie et secours,perpignan,286600010,1
+135,0.9946036,buyers,4,536.5714285714286,practice,GR,ΓΕΝΙΚΟ ΝΟΣΟΚΟΜΕΙΟ ΔΡΑΜΑΣ,drama,32023,ΥΠΟΥΡΓΕΙΟ ΠΡΟΣΤΑΣΙΑΣ ΤΟΥ ΠΟΛΙΤΗ - Γ.Δ.Ο.Υ.Ε.Σ. - Δ/ΝΣΗ ΠΡΟΜΗΘΕΙΩΝ - Α' ΤΜΗΜΑ ΔΙΕΝΕΡΓΕΙΑΣ ΠΡΟΜΗΘΕΙΩΝ & ΠΑΡΟΧΗΣ ΥΠΗΡΕΣΙΩΝ,athina,32023,0
+136,0.027001835,buyers,0,6137.291666666667,practice,DK,Eniig Holding A/S,silkeborg,"",Eniig Varme A/S,herning,25809807,0
+137,0.64026815,buyers,2,1990.0294117647059,practice,IT,"CENTRALE DI COMMITTENZA DEI COMUNI DI SESTO FIORENTINO, SIGNA E VAGLIA",sesto fiorentino,"",COMUNE DI SESTO FIORENTINO,sesto fiorentino,"",0
+138,0.08596046,buyers,1,3873.5588235294117,practice,PL,Instytut Geodezji i Kartografii,warszawa,5250009476,"Powiat Gnieźnieński w imieniu którego działa Powiatowy Zarząd Geodezji, Kartografii, Katastru i Nieruchomości w Gnieźnie",gniezno,7842452551,0
+139,0.95039773,buyers,4,536.5714285714286,practice,IT,"Comune di Vado Ligure — ente capofila dell’accordo consortile tra i comuni di Vado Ligure e Quiliano (Provincia di Savona) — comune capofila dell’ambito territoriale sociale n. 26 comprendente i comuni di Vado Ligure, Quiliano, Bergeggi e Spotorno",vado ligure sv,"",Comune di Vado Ligure in qualità di Ente Capofila dell’Accordo Consortile tra i Comuni di Vado Ligure e Quiliano (Provincia di Savona),vado ligure sv,"",1
+140,0.6661474,buyers,2,1990.0294117647059,practice,NL,Gemeente het Hogeland,winsum,34196015,Gemeente Hogeland,winsum,"",1
+141,0.82371265,buyers,3,2145.366666666667,practice,PL,Placówka Opiekuńczo-Wychowawcza im. dr. Henryka Hanasiewicza w Rzeszowie,"","",Placówka Opiekuńczo-Wychowawcza nr 2,"","",0
+142,0.008590403,buyers,0,6137.291666666667,practice,CH,"Gemeinde Stans, Immobilien",stans,"",WAS Immobilien AG c/o WAS Ausgleichskasse Luzern,luzern,"",0
+143,0.20002398,buyers,1,3873.5588235294117,practice,FR,centre Hospitalier Avranches Granville,avranches,265001651,mairie d'avranches,avranches,200083640,0
+144,0.4406591,buyers,2,1990.0294117647059,practice,BE,"Council of the European Union, general secretariat",bruxelles,"",Secrétariat général,bruxelles,316380940,0
+145,0.9101336,buyers,3,2145.366666666667,practice,DE,Dortmunder Stadtwerke DSW21,dortmund,"",DSW21 Dortmunder Stadtwerke AG,dortmund,"",1
+146,0.049940668,buyers,0,6137.291666666667,practice,GB,Kirklees Metropolitan District Council,huddersfield,"",NHS North Kirklees Clinical Commissioning Group,huddersfield,"",0
+147,0.96433485,buyers,4,536.5714285714286,practice,FR,Centre gérontologique du Raizet,les abymes,269710372,Centre Hospitalier Gérontologique du Raizet,les abymes,269710372,1
+148,0.0014567212,buyers,0,6137.291666666667,practice,PL,Zakład Wodociągów i Kanalizacji Sp. z o.o.,skawina,0000296154,Zakład Wodociągów i Kanalizacji Sp. z o.o.,swinoujscie,"",0
+149,0.0034299877,buyers,0,6137.291666666667,practice,NL,gemeente Hoeksche Waard,hoeksche waard,"",Gemeente Hoeksche Waard,oud beijerland,"",1
+150,0.45795622,wins,2,9647.382352941177,practice,NL,TASK Engineering & Projectmanagement B.V.,utrecht,30138291,TASK Integraal Projectmanagement B.V.,utrecht,30138291,1
+151,0.10837614,wins,1,13349.411764705883,practice,DE,Bröckling Vullhorst Ingenieure GmbH,hovelhof,814799453,Taged Ingenieurberatung,bodenwerder,814799453,0
+152,0.7447096,wins,2,9647.382352941177,practice,FR,emile isautier assurances,saint denis,"",Groupement Emile Isautier Assurances/SMACL Assurances,saint denis,"",0
+153,0.9991067,wins,4,2728.535714285714,practice,HR,GS-GRADNJA d.o.o.,gospic,46585374926,KRŠAN ENERGO d.o.o.,gospic,46585374926,0
+154,0.2135728,wins,1,13349.411764705883,practice,ES,"Iberia L.A.E., S.A, Sociedad Unipersonal",madrid,A85850394,"Philips Ibérica, S. A. (Sociedad Unipersonal)",madrid,A28017143,0
+155,0.025143435,wins,0,39379.0,practice,DE,Fa. Astraplan GmbH,essen,"",Intraplan,munchen,"",0
+156,0.58580256,wins,2,9647.382352941177,practice,FI,Coronaria Terameri Oy,oulu,25120391,Coronaria Terameri Oy/Coronaria Kemi,kemi,25120391,1
+157,0.79247856,wins,2,9647.382352941177,practice,PL,PHU Anmar Sp. z o.o. Sp. k.,tychy,"",P.H.U. ANMAR Spółka z o. o. Sp. K.,tychy,"",1
+158,0.80187786,wins,3,11388.566666666668,practice,FR,Balt,montmorency,"",Balt Extrusion,montmorency,315633081,1
+159,0.8831212,wins,3,11388.566666666668,practice,PL,dr n. med. Marta Olszyna – Serementa,warszawa,"",Marta Olszyna – Serementa,warszawa,8212255708,1
+160,0.52316666,wins,2,9647.382352941177,practice,IT,ACCORDO QUADRO: STRYKER ITALIA SRL/CROSSMED S.P.A./MICROVENTION ITALIA S.R.L./H.D. HEALTH DEFENCE S.R.L.,varie,"",ACCORDO QUADRO: STRYKER ITALIA SRL/H.D. HEALTH DEFENCE S.R.L./JOHNSON & JOHNSON MEDICAL S.P.A./EU KON S.R.L./MICROVENTION ITALIA S.R.L./BALT ITALY S.R.L.,varie,"",0
+161,0.998892,wins,4,2728.535714285714,practice,PL,Asclepios S.A.,wroclaw,8492556799,Bialmed sp. z o.o.,wroclaw,8492556799,0
+162,0.8189355,wins,3,11388.566666666668,practice,FR,CODIBAT,chatenay malabry,1760244101,Codibat développement,chatenay malabry,692049208,0
+163,0.03228822,wins,0,39379.0,practice,FR,La Fringaline,guilherand granges,"",La petite fringale,fouesnant,"",0
+164,0.00020315374,wins,0,39379.0,practice,GB,GPH Builders Merchants Ltd,aberdeen,378341,GPH Builders Merchants Ltd,inverurie,"",1
+165,0.88791525,wins,3,11388.566666666668,practice,PL,Laser-3D Jacek Krawiec,krakow,"",Laser 3D Jecek Krawiec,krakow,6772317585,1
+166,0.00025408756,wins,0,39379.0,practice,PL,Towarzystwem Ubezpieczeń INTER Polska S.A.,warszawa,070024285,Towarzystwem Ubezpieczeń Inter Polska S.A.,warszawa,5260251049,1
+167,0.89116055,wins,3,11388.566666666668,practice,IE,Uniphar,dublin,"",Uniphar Medtech Ltd. t/a Cardiac Services,dublin,127037,0
+168,0.5096794,wins,2,9647.382352941177,practice,PL,"„NIRO"" Spółka z ograniczoną odpowiedzialnością - Lider Konsorcjum",lubin,"",NIROPRIM SP. z o.o.,wroclaw,9721044771,0
+169,0.75791687,wins,2,9647.382352941177,practice,FR,ENTREPRISE DAZY,replonges,1677165151,SARL Dazy,replonges,"",1
+170,0.99980354,wins,4,2728.535714285714,practice,IT,BIOCOMMERCIALE SRL,milano,00803890151,VYGON ITALIA S.R.L.,milano,00803890151,0
+171,0.30859715,wins,1,13349.411764705883,practice,DE,as Planungsgesellschaft mbH,pforzheim,"",HTA Planungsgesellschaft mbH,hildesheim,"",0
+172,0.92530787,wins,3,11388.566666666668,practice,FR,Central Pose,brie comte robert,"",CENTRALPOSE,brie comte robert,1630174111,1
+173,0.0037277965,wins,0,39379.0,practice,FR,Au fil du paysage,creney pres troyes,"",SARL PAYSAGE,avignon,384218681,0
+174,0.9669087,wins,4,2728.535714285714,practice,RO,RICOMED SRL,hunedoara,3557082,UNICO S,timisoara,3557082,0
+175,0.98429275,wins,4,2728.535714285714,practice,FI,Hoiva Mehiläinen Oy Ykköskoti Lotta,helsinki,18936595,Mainio Vire Oy (5 yksikköä),helsinki,18936595,0
+176,0.8424245,wins,3,11388.566666666668,practice,SE,Professional Management,taby,5565341186,Professional Management Arne & Barbro Svensson,taby,5565341186,1
+177,0.9218419,wins,3,11388.566666666668,practice,IT,Eco Eridania S.p.A.,arenzano,"",RTI Eco Eridania SpA,arenzano,"",1
+178,0.83252686,wins,3,11388.566666666668,practice,CH,Camandona SA,crissier,"",FR_Camandona SA,crissier,"",1
+179,0.10002965,wins,1,13349.411764705883,practice,RO,INTERAXIS ENGINEERING,bucuresti,17858875,INTERGROUP ENGINEERING,bucuresti,39971785,0
+180,0.9526951,wins,4,2728.535714285714,practice,DE,Maik Ungefroren Transporte & Baustoffe,sudharz ot schwenda,"",Ungefroren Transporte und Baustoffe,sudharz schwenda,"",1
+181,0.9957355,wins,4,2728.535714285714,practice,SE,SVEA Trädgård och Marktjänst i Huskvarna AB,huskvarna,5590891262,Svevia AB (publ),huskvarna,5590891262,0
+182,0.9670136,wins,4,2728.535714285714,practice,FR,first stop ayme titulaire 2,saint priest,"",firststop ayme,saint priest,722620119,1
+183,0.83161855,wins,3,11388.566666666668,practice,FR,Gamma Conception,plaisance du touch,489944108,Gamma Conception (cotraitant nº 6),plaisance du touch,489944108,1
+184,0.84027064,wins,3,11388.566666666668,practice,PL,Siemens Healthcare Sp. z o.o.,warszawa,0000544569,Siemens Healthcare S. z o.o.,warszawa,"",1
+185,0.8968861,wins,3,11388.566666666668,practice,PL,Hebu Medical Sp. z o.o.,sady,"","Hebu Medical Polska sp. z o.o. ul. Lipowa 15, Baranowo",przezmierowo,"",1
+186,0.80207676,wins,3,11388.566666666668,practice,FR,DSI Group,le plessis robinson,793408279,dsi group global,le plessis robinson,799308465,0
+187,0.93978345,wins,3,11388.566666666668,practice,FR,France Publications,montrouge,592058762,SAS FRANCE PUBLICATIONS,montrouge,"",1
+188,0.17447926,wins,1,13349.411764705883,practice,FR,sas terideal - agrigex nord picardie,marck,814714184,TERIDEAL HAUTS DE France,ennevelin,814714184,1
+189,0.011916467,wins,0,39379.0,practice,LU,EMB facilities SA,fentange,"",Global Facilities,strassen,"",0
+190,0.48228043,wins,2,9647.382352941177,practice,ES,"CONSTRUCCIONES SÁNCHEZ DOMÍNGUEZ-SANDO, S.A.U",madrid,A17013863,"UTE CONTRATAS Y VENTAS, S.A.U. (70%) - CONSTRUCCIONES SANCHEZ DOMINGUEZ SANDO, S.A. (30%)",madrid,U10939130,0
+191,0.87286806,wins,3,11388.566666666668,practice,ES,SMITHS MEDICAL ESPAAÑA,barcelona,B83886176,"SMITHS MEDICAL ESPAÑA SRL/MEDTRONIC IBERICA S,A",barcelona,"",0
+192,0.82988894,wins,3,11388.566666666668,practice,FR,Groupement ACORUS,croissy beaubourg,"",Société Acorus,croissy beaubourg,"",1
+193,0.019132163,wins,0,39379.0,practice,ES,"Avante Comunicación, S. L.",madrid,B80518822,"INSTALACIONES AVANZADAS DE TELECOMUNICACIONES, S.L.",ubeda,B23786791,0
+194,0.5089382,wins,2,9647.382352941177,practice,IT,L'Operosa SPA (mandante),cadriano di granarolo emilia bo,04269490266,L'Operosa Soc. Coop. A r.l.,cadriano di granarolo dell emilia bo,"",1
+195,0.05426869,wins,1,13349.411764705883,practice,IT,Di Vincenzo Dino & C. (Mandataria),san giovanni teatino ch,"",Dott. Vincenzo Castelli,roma,"",0
+196,0.022486337,wins,0,39379.0,practice,DE,Hachenburger Service gGmbH,hachenburg,"",A&M Service GmbH,elz,"",0
+197,0.56330365,wins,2,9647.382352941177,practice,IT,S.I.S. Segnaletica Industriale S.r.l.,mantignana corciano,"",SIS — Segnaletica Stradale Industriale,corciano pg,"",1
+198,0.6495565,wins,2,9647.382352941177,practice,PL,Hydrosprzęt Sp. J. Wiesław Kukla i Elżbieta Kukla,trzciana,"",HYDROSPRZĘT Spółka Jawna Wiesłw Kukla i Elżbieta Kukla,lakta dolan,"",1
+199,0.05589232,wins,1,13349.411764705883,practice,FR,aem elec,pont sainte maxence,"",Association AEM,creil,"",0
+200,0.99943924,wins,4,2728.535714285714,practice,RO,ALPHA MEDICAL S.R.L.,braila,17149792,LUAN VISION,braila,17149792,0
+201,0.18111785,wins,1,13349.411764705883,practice,FR,Mandataire: ambulances Esculape SOS,nice,"",SOS ambulance,amiens,"",0
+202,0.7865106,wins,2,9647.382352941177,practice,PL,"CAMEDICA S.C. Katarzyna Harasimiuk, Paweł Harasimiuk",lublin,060605127,Katarzyna Harasimiuk Camedica,lublin,061697692,0
+203,0.5785973,wins,2,9647.382352941177,practice,BG,ГиТ ЕООД,plovdiv,825086762,ГИТ - В ООД,plovdiv,115874437,0
+204,0.022669977,wins,0,39379.0,practice,IT,Associazione Centro Astalli Trento ONLUS,trento,"",Centro Servizi Associati Coop. Soc. ONLUS,san vendemiano,"",0
+205,0.11656129,wins,1,13349.411764705883,practice,HU,Euro One Számítástechnikai Zrt. – Bravonet Kft. – Duna Elektronika Kft. – Enterprise Communications MAGYARORSZÁG Kft. – Flaxcoom Holding Zrt. – Kermann Műszaki Fejlesztő Kft. – M & M Computer Kft. – NETvisor Zrt. – Profitexpert Kft. – Rufusz Computer Informatika Zrt. – Szintézis Zrt. – Telvice Kft. ,budapest,"",EURO ONE Számítástechnikai Zrt.-Flaxcom Holding Zrt.-NETvisor Zrt.-R+R Periféria Kft.-Rufusz Computer Informatika Zrt.-Tigra Kft.Szintézis Zrt.-,budapest,"",0
+206,0.060469307,wins,1,13349.411764705883,practice,PL,Hydro-Partner Sp. z o.o.,leszno,"",HYDRO-REM Sp. z o.o.,szczejkowice,"",0
+207,0.011013608,wins,0,39379.0,practice,SE,Larm Assistans Sverige AB,taby,5565894812,Vivant Assistans AB,uppsala,5568263841,0
+208,0.21673195,wins,1,13349.411764705883,practice,FR,galile,montarnaud,"",Galilea,angers,"",0
+209,0.99905396,wins,4,2728.535714285714,practice,PL,ABBOTT MEDICAL SP. Z O.O.,wroclaw,930505208,Agencja Naukowo-Techniczna SYNICO Sp. z o.o.,wroclaw,930505208,0
+210,0.00029650432,wins,0,39379.0,practice,IT,Gomec Srl,pescara,02101970685,Gomec s.r.l.,pescara pe,"",1
+211,0.3004274,wins,1,13349.411764705883,practice,IT,Cooperativa sociale ORSO,torino,"",ORSO BLU IMPRESA COOPERATIVA SOCIALE,biella,"",0
+212,0.066954836,wins,1,13349.411764705883,practice,FR,ESF Isola 2000,isola,328961354,SAS ISOLA,biguglia,496520420,0
+213,0.00014924932,wins,0,39379.0,practice,FR,Pro a pro,baie mahault,"",Pro a Pro,illkirch,"",1
+214,0.9873045,wins,4,2728.535714285714,practice,RO,AMARIEI G. PETRU,horodniceni,23455761,PROVIGO TRADE S.R.L.,rotopanesti,23455761,0
+215,0.99745077,wins,4,2728.535714285714,practice,RO,ALPHA NED 2000 EXIM SRL,sanandrei,11080242,B.BRAUN MEDICAL,remetea mare,11080242,0
+216,0.0922125,wins,1,13349.411764705883,practice,FR,Alcis Neuro,besancon,"",Neuro France,la ville aux clercs,"",0
+217,0.27104193,wins,1,13349.411764705883,practice,DE,Malerbetrieb,borna,"",Malerbetrieb Nuyken,augsburg,"",0
+218,0.7835289,wins,2,9647.382352941177,practice,PL,ESKOM IT Sp. z o.o.,warszawa,"",ESKOM IT Sp. z o.o. (Członek Konsorcjum),warszawa,"",1
+219,0.8237223,wins,3,11388.566666666668,practice,IT,Costruzioni Stradali BGF srl,issogne,"",COSTRUZIONI STRADALI B.G.F. S.R.L.,issogne,01081760074,1
+220,0.30080017,wins,1,13349.411764705883,practice,DE,All In Immobilienservice GmbH,magdeburg,"",TFA Immobilien und Service GmbH,neubrandenburg,"",0
+221,0.96058047,wins,4,2728.535714285714,practice,PL,KRYSTIAN THOMA THOMEX,stare siolkowice,7471528431,Thomex Krystian Thoma,stare siolkowice,7471528431,1
+222,0.022416286,wins,0,39379.0,practice,DE,"123 Acurae Pharma GmbH, medac Gesellschaft für klinische Spezialpräparate mbH, NMG Pharma GmbH, TAD Pharma GmbH, Zentiva Pharma GmbH",cuxhaven wedel bonn cuxhaven berlin,"","medac Gesellschaft für klinische Spezialpräparate mbH, ALIUD PHARMA GmbH, betapharm Arzneimittel GmbH",wedel laichingen augsburg,"",0
+223,0.8869812,wins,3,11388.566666666668,practice,SE,Fogdhyttans behandlingshem,"","",Fogdhyttans Vård & Behandlingshem AB,filipstad,5568382484,1
+224,0.037783276,wins,0,39379.0,practice,FI,Kontio-Sähkö Oy,lehmo,05115990,saa-ja sähkö oy,helsinki,24050547,0
+225,0.055054,wins,1,13349.411764705883,practice,FR,OCELIAN,rueil malmaison,712060797,ocellia,lyon,"",0
+226,0.7448258,wins,2,9647.382352941177,practice,PL,Paul Hartmann Polsk Sp. z o.o.,pabianice,"",PAUL HARTMANN POLSKA Sp. z o.,pabianice,"",1
+227,0.96994144,wins,4,2728.535714285714,practice,DE,"AMS Techonologies, AG",martinsired,"",amsTECHNOLOGIES,martinsried,"",1
+228,0.85208505,wins,3,11388.566666666668,practice,FR,Charles Martin carrelage,saint lo,"",c.m.c sarl (Charles Martin Carrelage),saint lo,818183188,1
+229,0.20244354,wins,1,13349.411764705883,practice,DE,Egenberger GmbH & Co. KG,thierhaupten,"",Ellenberger Bau GmbH,herleshausen,"",0
+230,0.8670934,wins,3,11388.566666666668,practice,GB,Arcadis Consulting Group Ltd,london,"",Arcadis Consulting (UK) Ltd,london,2212959,0
+231,0.5104989,wins,2,9647.382352941177,practice,PL,Specjalistyczna Praktyka Lekarska,katowice,"",Specjalistyczna Praktyka Lekarska Anna Jędrzejewska – Jurkowska,piekary slaskie,"",0
+232,0.7459796,wins,2,9647.382352941177,practice,FR,abskill / Fauvel,floirac,"",groupe abskill fauvel formation collectivites,floirac,408273282,1
+233,0.08482988,wins,1,13349.411764705883,practice,FR,gomez sarl (partie marchés subséquents),carcassonne,"",tiquet et fils (partie marchés subséquents),villegailhenc,"",0
+234,0.00015779104,wins,0,39379.0,practice,PT,"Sulmaré — Empresa de Pesca, Lda.",alenquer,"","Sulmaré — Empresa de Pesca, Lda.",santo estevao,"",1
+235,0.78034455,wins,2,9647.382352941177,practice,FR,Briand Bois,verrieres en anjou,"",Briand construction bois,verrieres en anjou,"",1
+236,0.849974,wins,3,11388.566666666668,practice,DK,AFRY Danmark A/S,herlev,"",AFRY Denmark A/S,herlev,"",1
+237,0.7749168,wins,2,9647.382352941177,practice,GB,Dixon Glass Ltd (T/A Dixon Science),beckenham,"",Dixon Science,beckenham,"",1
+238,0.9998468,wins,4,2728.535714285714,practice,RO,HEALTH SUPPLY,targu mures,11017750,Integra Medical Business,targu mures,11017750,0
+239,0.9599058,wins,4,2728.535714285714,practice,DE,US Vereinigte Spezialmöbelfabriken GmbH & Co.KG,tauberbischofsheim,"",VS Vereinigte Spezialmöbelfabrikel GmbH & Co. KG,tauberbischhofsheim,"",1
+240,0.79494137,wins,2,9647.382352941177,practice,IT,GIMOKA SPA,cinisello balsamo,"",Gruppo Gimoka S.r.l.,cinisello balsamo mi,"",0
+241,0.0002271149,wins,0,39379.0,practice,IT,SYNERGIE ITALIA - AGENZIA PER IL LAVORO - S.P.A.,roma,05819501007,SYNERGIE ITALIA AGENZIA PER IL LAVORO S.P.A.,torino to,"",1
+242,0.8715018,wins,3,11388.566666666668,practice,IT,RECO APPALTI S.R.L.,campagnano di roma,"",RECO appalti S.r.l. (mandante),campagnano di roma,"",1
+243,0.9949104,wins,4,2728.535714285714,practice,DK,NTT DATA Business Solutions A/S,horsens,26901448,SirionLabs Pte. Ltd,valby,26901448,0
+244,0.14423311,wins,1,13349.411764705883,practice,FR,cps eau,castres,"",SAS CPS TOITURES,la chapelle d armentieres,"",0
+245,0.58201844,wins,2,9647.382352941177,practice,HU,Selectrade Digital Kft.-Sharp Electronics (Europe) GmbH Magyarországi Fióktelepe,budapest,"",Sharp Electronics (Europe) GmbH,budapest,"",0
+246,0.9998511,wins,4,2728.535714285714,practice,DK,Bo Michelsen A/S,tonder,83231815,Bravida,haderslev,83231815,0
+247,0.2705597,wins,1,13349.411764705883,practice,NL,Erasmus Universiteit Rotterdam (EUR) - ESHPM,rotterdam,24495550,Erasmus University Medical Center Rotterdam,rotterdam,"",0
+248,0.5004844,wins,2,9647.382352941177,practice,NL,Interaction Next bv (xential),holten,01155665,Xential B.V.,holten,"",1
+249,0.4874069,wins,2,9647.382352941177,practice,BG,Газоразпределително предприятие „Овергаз Мрежи“ АД,sofiya,130533432,Овергаз Мрежи АД,sofiya,130553432,1
+250,0.28411394,wins,1,13349.411764705883,practice,FR,groupement Eco-Med Oi/Ocea Consult',saint denis,"",sas ocea consult,ravine des cabris,"",0
+251,0.916779,wins,3,11388.566666666668,practice,ES,"RESIDENCIA SENIOR 2000, SLU",bormujos,B82572413,RESIDENCIAL SENIOR 2000 S.L.U. CENTRO DE DÍA PARA PERSONAS MAYORES ORPEA ALJARAFE,bormujos,B82572413,1
+252,0.86199784,wins,3,11388.566666666668,practice,FR,Entreprise Maurel,beziers,"",Maurel,beziers,"",1
+253,0.995635,wins,4,2728.535714285714,practice,RO,EUROPARTS SERVICES S.R.L.,constanta,14686414,Inter Cars Romania,constanta,14686414,0
+254,0.90619963,wins,3,11388.566666666668,practice,FR,Inter Travaux,marseille,"",Intertravaux,marseille,"",1
+255,0.996014,wins,4,2728.535714285714,practice,PL,SIPRIT MEDICAL POLAND Sp. z o. o.,warszawa,5252801251,Sorimex Sp. z o. o.,warszawa,5252801251,0
+256,0.7488236,wins,2,9647.382352941177,practice,PL,S & T Poland Sp. z o.o.,warszawa,0000100284,S&T Poland Sp. z o.o. - Partner Konsorcjum,warszawa,"",1
+257,0.046096146,wins,0,39379.0,practice,PL,ATA SZCZECIN Sp. z o.o.,szczecin,810685548,MPO Szczecin Sp. z o.o.,szczecin,"",0
+258,0.48329464,wins,2,9647.382352941177,practice,BE,BIS - Business Information Systems NV,mechelen,"",Uni Systems Systemes Informatiques,brussels,"",0
+259,0.06858697,wins,1,13349.411764705883,practice,FR,LA MENUISERIE,ouges,1639213123,Menuiseries Moreau,cluis,"",0
+260,0.012887792,wins,0,39379.0,practice,FR,CEO-Vision SAS,archamps technopole,"",sarl art vision,la seyne sur mer,"",0
+261,0.9730073,wins,4,2728.535714285714,practice,GR,MEGA LAB A.E.,thessaloniki,"",Mega Lab Ανώνυμη Εταιρεία Εμπορία Ιατρικών και Παραϊατρικών Προϊόντων,thessaloniki,"",1
+262,0.8996239,wins,3,11388.566666666668,practice,FR,COMPASS GROUPE France,chatillon,632041042,groupe Compass France,chatillon,"",1
+263,0.00019867734,wins,0,39379.0,practice,FR,REGAIN,albi,1733988141,Regain SAS,labruguiere,"",1
+264,0.06261677,wins,1,13349.411764705883,practice,FR,Larrey,bordeaux,"",SARL CARREY et Fils,arudy,"",0
+265,0.74525464,wins,2,9647.382352941177,practice,FR,ACCA (mandataire),lyon,"",ACCA ORIENTATION,lyon,"",1
+266,0.25492013,wins,1,13349.411764705883,practice,ES,Ordax Coor Trans Merc,madrid,"","Ordax Coordinadora de Transportes y Mercancías Ordax, S. L.",torrejon de ardoz,B80132145,1
+267,0.8563692,wins,3,11388.566666666668,practice,GB,E.W. Beard Limited,swindon,01126135,EW Beard Ltd t/a Beard,swindon,1126135,1
+268,0.9998553,wins,4,2728.535714285714,practice,DE,Bechtle AG,berlin,813533741,netgo Ost GmbH,berlin,813533741,0
+269,0.99978936,wins,4,2728.535714285714,practice,IE,MGC Properties Limited,co offaly,552569,Middlehaven Limited,co offaly,552569,0
+270,0.00011428833,wins,0,39379.0,practice,SE,Pollex Aktiebolag,"","",Pollex Aktiebolag,nodinge,5563364107,1
+271,0.053816494,wins,1,13349.411764705883,practice,FR,France Reval,sainte soulle,"",NERRIERE SARL TREVAL FRANCE,treillieres,"",0
+272,0.96655625,wins,4,2728.535714285714,practice,PL,TMS Diagnostyka Sp. z o.o.,warszawa,"",TMS Spółka z ograniczoną odpowiedzialnością (lider konsorcjum),warszawa,010765516,0
+273,0.99833363,wins,4,2728.535714285714,practice,IT,CO.DI.SAN.,mirandola,02504130366,HMC PREMEDICAL S.P.A.,mirandola,02504130366,0
+274,0.08504923,wins,1,13349.411764705883,practice,DE,Kleinbusbetrieb Rathjens,hohenlockstedt,"",Kleinbusbetrieb Wolff,vechelde,"",0
+275,0.7855867,wins,2,9647.382352941177,practice,DE,Bremer Umweltinstitut GmbH,bremen,"",Institut für Entsorgung und Umwelttechnik GmbH,iserloh,"",0
+276,0.82513934,wins,3,11388.566666666668,practice,PL,Instytut Energetyki - Państwowy Instytut Badawczy,gdansk,5250008761,Instytut Energetyki - Państwowy Instytut Badawczy z siedzibą w Warszawie,warszawa,5250008761,1
+277,0.28487378,wins,1,13349.411764705883,practice,GB,Individual Drivers Association,torquay,"",Individual Homecare Services,chesterfield,"",0
+278,0.999137,wins,4,2728.535714285714,practice,RO,ENLIFE SOLUTIONS SRL,clinceni,9693687,EURODIAGONAL S.R.L.,clinceni,9693687,0
+279,0.6574556,wins,2,9647.382352941177,practice,DE,Heumann Pharma GmbH & Co. KG,nurnberg,"",Heumann Pharma GmbH & Co. Generica KG,nurnberg,"",1
+280,0.0055085733,wins,0,39379.0,practice,FR,est automobiles,la chapelle st luc,443500574,SAMA Automobile,colmar,"",0
+281,0.9186113,wins,3,11388.566666666668,practice,FR,Process cuisine blanchisserie,bruz,"",Process Cuisines,bruz,"",1
+282,0.029397767,wins,0,39379.0,practice,HR,Chromos Agro d.o.o.,zagreb,82790074844,Chromos-Svjetlost d.o.o.,luzani,72579903288,0
+283,0.96856886,wins,4,2728.535714285714,practice,PL,Petro Jet,pionki,7962909473,"PETROJET sp. z o.o. Kieszek 52, 26-670 PionkI",pionki,7962909473,1
+284,0.9983281,wins,4,2728.535714285714,practice,CZ,Apis – Pontex – Topcon – Geotec,praha,61853267,"Ateliér projektování inženýrských staveb, s.r.o",praha,61853267,0
+285,0.9059524,wins,3,11388.566666666668,practice,DE,Projektbau GmbH Mathias Regner,furth im wald,"",Projektbau Matthias Regner GmbH,furth im wald,"",1
+286,0.5250918,wins,2,9647.382352941177,practice,IT,Euro & Promos FM S.p.A.,udine,"",RTI EURO & PROMOS FM S.P.A. (GIÀ EURO & PROMOS FM SOC. COOP. P.A.) – MIORELLI SERVICE S.P.A,udine,"",0
+287,0.6716629,wins,2,9647.382352941177,practice,ES,REDDY PHARMA SAU,barcelona,"","REDDY PHARMA IBERIA, S.A.U",barcelona,A84702844,1
+288,0.07653199,wins,1,13349.411764705883,practice,FR,Pro Energies Services,mareuil,"",pro Services,propriano,"",0
+289,0.34321344,wins,1,13349.411764705883,practice,FR,Librairie Chantelivre (Cotraitant),paris,300570231,Librairie Chantepages,tulle,"",0
+290,0.016234549,wins,0,39379.0,practice,IT,INGEGNERIA ITALIA SRL,na,01675590440,QUANTICA INGEGNERIA SRL,napoli,"",0
+291,0.48880056,wins,2,9647.382352941177,practice,FR,SARL Eni France,lyon,"",SAS SENI,cesson sevigne,662032234,0
+292,0.35744157,wins,1,13349.411764705883,practice,FR,Groupement Evea/Lgp Jardin,la ciotat,"",Groupement Mediterranée Environnement / Lgp Jardins,ollioules,"",0
+293,0.017644215,wins,0,39379.0,practice,GB,Livingston Mechanical Services Ltd,livingston,"",R D Mechanical,bt   pe,"",0
+294,0.7727105,wins,2,9647.382352941177,practice,IT,R.T.I. Technital S.p.A. (Mandataria),verona,"",Technital S.p.A.,verona,"",1
+295,0.7651498,wins,2,9647.382352941177,practice,FR,Nexter,versailles,"",nexter training,versailles,"",0
+296,0.0964825,wins,1,13349.411764705883,practice,FR,emc du jura,lons le saunier,"",sarl emc pro,saucats,"",0
+297,0.08961887,wins,1,13349.411764705883,practice,GB,The Cornforth Partnership,west cornforth,"",Partnership Training Ltd,stockport,"",0
+298,0.48685777,wins,2,9647.382352941177,practice,DE,Hoffmann Göppingen Qualitätswerkzeuge GmbH,goppingen,"",Hoffmann GmbH Qualitätswerkzeuge,munchen,"",0
+299,0.38411012,wins,1,13349.411764705883,practice,FI,Lekola-Printel Oy,helsinki,15463438,Lekolar Oy,helsinki,15463438,1
+300,0.28876284,buyers,1,3873.5588235294117,test,PL,Aquanet S.A. oraz Miasto Poznań - Zarząd Dróg Miejskich reprezentowani przez Inwestora Zastępczego: Zarząd Komunalnych Zasobów Lokalowych Sp. z o.o.,poznan,"",Aquanet Ostroróg Spółka z o.o.,ostrorog,"",0
+301,0.8951651,buyers,3,2145.366666666667,test,GB,High Speed Two (HS2) Ltd,birmingham,06791686,High Speed Two (HS2) Limited (and in addition the Contracting Bodies listed in VI.3 below),birmingham,"",1
+302,0.7744353,buyers,2,1990.0294117647059,test,GB,NHS Commissioning Board (NHS England and NHS Improvement South East and South West),southampton,"",NHS England and NHS Improvement South East and South West,southampton,"",1
+303,0.35320222,buyers,1,3873.5588235294117,test,PL,Gmina Skwierzyna,skwierzyna,210966929,Skarb Państwa PGL Lasy Państwowe Nadleśnictwo Skwierzyna,skwierzyna,"",0
+304,0.9988578,buyers,4,536.5714285714286,test,FI,KYSTERI,kuopio,01714953,Pohjois-Savon sairaanhoitopiirin kuntayhtymä,kuopio,01714953,0
+305,0.9989378,buyers,4,536.5714285714286,test,PL,Zakład Wodociągów i Kanalizacji sp. z o.o. w imieniu i na rzecz którego działają Łódzkie Inwestycje sp. z o.o.,lodz,7251801126,ZWiK Sp. z o.o.,lodz,7251801126,1
+306,0.9591174,buyers,4,536.5714285714286,test,RO,Centrul Național Clinic de Recuperare Neuropsihomotorie Copii „Dr. Nicolae Robănescu”,bucuresti,21101334,Centrul NationalClinic de Recuperare Neuropsihomotorie Copii Dr. Nicolae Robanescu,bucuresti,21101334,1
+307,0.8842841,buyers,3,2145.366666666667,test,ES,Concejalía Delegada de Medio Ambiente; Juventud y Movilidad Sostenible; Accesibilidad y Transporte Público del Ayuntamiento de Burgos,burgos,P0906100C,Consejo de Administración de la Gerencia de Servicios Sociales del Ayuntamiento de Burgos,burgos,P0906100C,1
+308,0.11748932,buyers,1,3873.5588235294117,test,PL,Szkoła Podstawowa nr 1 im. B. Prusa w Gorze,gora,6991687862,Szkoła Podstawowa nr 1 im. Bolesława Prusa,zielonka,"",0
+309,0.00038310725,buyers,0,6137.291666666667,test,IT,UNIACQUE SPA,bergamo,8855517,UNIACQUE SPA,bergamo,"",1
+310,0.9405851,buyers,3,2145.366666666667,test,IT,Azienda Ospedaliero Universitaria di Parma in qualità di Azienda Capofila dell’Unione d’Acquisto fra le Aziende dell’Area Vasta Emilia Nord e Area Vasta Emilia Centro,parma,"",Azienda USL di Parma in qualità di Azienda Capofila dell’Unione d’Acquisto fra le Aziende dell’Area Vasta Emilia Nord,parma,"",0
+311,0.041712835,buyers,0,6137.291666666667,test,PL,Zespół Szkolno-Przedszkolny w Maszkienicach,biadoliny szlacheckie,"",Zespół Szkolno-Przedszkolny nr 3,brzeg dolny,386507949,0
+312,0.7458511,buyers,2,1990.0294117647059,test,DE,"Stadtwerke Bad Oldesloe, Eigenbetrieb der Stadt Bad Oldesloe",bad oldesloe,"",Stadtwerke Bad Oldesloe Grundstücks-GmbH & Co.KG,bad oldesloe,"",0
+313,0.7704411,buyers,2,1990.0294117647059,test,AT,A.ö. Bezirkskranenhaus Lienz (Gemeindeverband Bezirkskrankenhaus Lienz),lienz,"",A.ö. Bezirkskrankenhaus Lienz,lienz,"",1
+314,0.86668146,buyers,3,2145.366666666667,test,DK,Region Nordjylland,aalborg o,"",Region Norjylland,aalborg o,29190941,1
+315,0.7478357,buyers,2,1990.0294117647059,test,NL,Stichting Regionaal Inkoopbureau IJmond & Kennemerland,heemstede,262273306,Stichting RIJK,heemstede,262273306,1
+316,0.16557749,buyers,1,3873.5588235294117,test,DE,Amt für Gebäudemanagement,leipzig,"",Landkreis Oder-Spree; Der Landrat; Dezernat III; Amt für Infrastruktur und Gebäudemanagement; SG Gebäudemanagement,beeskow,"",0
+317,0.70821714,buyers,2,1990.0294117647059,test,BE,Brecht,brecht,207500321,Gemeente Brecht,brecht,"",1
+318,0.95314074,buyers,4,536.5714285714286,test,SE,Hässelby-Vällingby stadsdelsförvaltning,hasselby,2120000142,"Stockholms stad, Hässelby-Vällingby stadsdelsförvaltning",hasselby,2120000142,1
+319,0.075343005,buyers,1,3873.5588235294117,test,FR,Direction Opérations Achats TP-IT - Département Immobilier,euralille,"",EDF SA Direction des Achats Groupe - Direction des Opérations Achat - TP-IT,paris,552081317,1
+320,0.040362906,buyers,0,6137.291666666667,test,FR,cias Moselle et Madon,chaligny,"",Communauté de communes Mad et Moselle,thiaucourt regnieville,"",0
+321,0.001339903,buyers,0,6137.291666666667,test,IT,Milano Serravalle - Milano Tangenziali S.P.A. a socio unico,assago mi,00772070157,MILANO SERRAVALLE - MILANO TANGENZIALI SpA A SOCIO UNICO,assago,"",1
+322,0.9138706,buyers,3,2145.366666666667,test,FR,CA du Saint-Quentinois,saint quentin,49903,Communauté d'agglo du Saint-Quentinois,saint quentin,"",1
+323,0.00051982165,buyers,0,6137.291666666667,test,PL,Gmina Tyczyn,tyczyn,690582163,Gmina Tyczyn,tyczyn,8133304080,1
+324,0.7523973,buyers,2,1990.0294117647059,test,FR,Senlis,senlis,216006031,Ville de Senlis,senlis,"",1
+325,0.15912788,buyers,1,3873.5588235294117,test,DE,Landesbetrieb Liegenschafts- und Baubetreuung; Niederlassung Trier,trier,"","Landesbetrieb Liegenschafts- und Baubetreuung, Zentrale Mainz",mainz,"",1
+326,0.885276,buyers,3,2145.366666666667,test,BE,La Région de Bruxelles-Capitale,bruxelles,316381039,"Région de Bruxelles-Capitale, Service public régional de Bruxelles, Bruxelles Mobilité, direction stratégie",bruxelles,316381039,1
+327,0.0003531169,buyers,0,6137.291666666667,test,IT,COMUNE DI GROTTAGLIE,grottaglie,0000154561,Comune di Grottaglie,grottaglie,"",1
+328,0.85492384,buyers,3,2145.366666666667,test,FR,Commune de Gétigné,getigne,214400632,ville de Gétigne,getigne,214400632,1
+329,0.96128935,buyers,4,536.5714285714286,test,PL,26. Grodkowskie Wodociągi i Kanalizacja Sp. z o.o.,grodkow,7530000796,Grodkowskie Wodociągi i Kanalizacja Sp. z o.o,grodkow,7530000796,1
+330,0.0004907366,buyers,0,6137.291666666667,test,HU,A.K.S.D. PLUSZ Környezetgazdálkodási Nonprofit Korlátolt Felelősségű Társaság,debrecen,19168362,A.K.S.D. PLUSZ Környezetgazdálkodási Nonprofit Korlátolt Felelősségű Társaság,debrecen,26085856209,1
+331,0.9635361,buyers,4,536.5714285714286,test,FI,Helsingin kaupungin kaupunkiympäristön toimialan asuntotuotanto,helsinki,02012566,Helsingin kaupungin kaupunkiympäristön toimialan asuntotuotantopalvelu,helsinki,02012566,1
+332,0.91920114,buyers,3,2145.366666666667,test,FR,Imagine — institut des maladies génétiques,paris,"",Imagine instituts des maladies génétiques Necker,paris,499166510,1
+333,0.10985849,buyers,1,3873.5588235294117,test,HU,IdomSoft Informatikai Zártkörűen Működő Részvénytársaság,budapest,24417,MPSoft Informatikai Zártkörűen Működő Részvénytársaság,budapest,23448577441,0
+334,0.95005053,buyers,4,536.5714285714286,test,PL,Centrum Informatyki Statystycznej,warszawa,"","Główny Urząd Statystyczny, al. Niepodległości 208, 00-925 Warszawa, w imieniu i na rzecz którego działa: Centrum Informatyki Statystycznej",warszawa,"",0
+335,0.47643647,buyers,2,1990.0294117647059,test,DE,Stadt Grevenbroich - Fachbereich Schulen,grevenbroich,21044,"Stadt Grevenbroich, Stadtbetriebe Grevenbroich AöR",grevenbroich,"",0
+336,0.94590956,buyers,3,2145.366666666667,test,PL,1.15. Polskie Radio – Regionalna Rozgłośnia w Szczecinie „PR Szczecin” Spółka Akcyjna;,szczecin,"","Polskie Radio - Regionalna Rozgłośnia w Szczecinie ""PR Szczecin"" Spółka Akcyjna",szczecin,81048317000000,1
+337,0.9731901,buyers,4,536.5714285714286,test,AT,"Bundesministerium für Bildung, Wissenschaft und Forschung",wien,9110007849487,"Republik Österreich (Bund) vertreten durch den Bundesminister für Bildung, Wissenschaft und Forschung, im Vergabeverfahren vertreten durch die Bundesbeschaffung GmbH",wien,9110007849487,1
+338,0.15006189,buyers,1,3873.5588235294117,test,PL,Powiat Krasnostawski - Zarząd Dróg Powiatowych w Krasnymstawie,krasnystaw,"",Zarząd Dróg Powiatowych w Kraśniku,krasnik,431029369,0
+339,0.93809676,buyers,3,2145.366666666667,test,BG,"Държавно горско стопанство Свиленград, ТП към ЮИДП Сливен",svilengrad,2016176540027,Държавно горско стопанство Свиленград ТП на ЮИДП ДП Сливен,svilengrad,2016176540027,1
+340,0.5591694,buyers,2,1990.0294117647059,test,PL,Wspólnota Mieszkaniowa przy ul. Gen. Andersa 1 w Piekarach Śląskich,"","",Wspólnota Mieszkaniowa przy ul. Gen. Okulickiego 1 w Piekarach Śląskich,"","",0
+341,0.7901685,buyers,2,1990.0294117647059,test,DE,"Europäische Kommission, JRC – Joint Research Centre, Karlsruhe",karlsruhe,"",Europäsche Kommission; Gemeinsame Forschungsstelle; JRC (Joint Research Centre) Karlsruhe,karlsruhe,"",1
+342,0.025907286,buyers,0,6137.291666666667,test,DK,Nyt Aalborg Universitetshospital (NAU),gistrup,"",Projekt Universitetshospital Køge,koge,"",0
+343,0.73100036,buyers,2,1990.0294117647059,test,BE,MRMP-I/A - Algemene Directie Material Resources - Divisie Overheidsopdrachten - Sectie Infrastructuur - Ondersectie Verwerving,evere,308357555,MRMP-C/A - Algemene Directie Material Resources - Divisie Overheidsopdrachten - Sectie CIS - Ondersectie Verwerving,evere,308357555,1
+344,0.01755897,buyers,0,6137.291666666667,test,FR,commune de Arveyres,arveyres,"",Commune d'Arvert,arvert,"",0
+345,0.77061385,buyers,2,1990.0294117647059,test,RO,S.C. Transurbis S.A.,zalau,"",TRANSURBIS,zalau,10683385,1
+346,0.9067555,buyers,3,2145.366666666667,test,FR,Commune de Doué-en-Anjou,doue en anjou,"",Ville de Doué-en-Anjou,doue en anjou,"",1
+347,0.00029225048,buyers,0,6137.291666666667,test,FR,Minarm/DGA/DO/S2A,toulon,150000222,Minarm/DGA/DO/S2A,toulon,150000451,1
+348,0.96342784,buyers,4,536.5714285714286,test,PL,KKomenda Wojewódzka Państwowej Straży Pożarnej w Białymstoku,bialystok,"",Komenda Wojewódzka Państwowej Straży Pożarnej w Białymstoku,bialystok,5420211195,1
+349,0.02615206,buyers,0,6137.291666666667,test,FR,Centre hospitalier de Digne-les-Bains,digne les bains,260403589,Centre Hospitalier — Le Mans,le mans,"",0
+350,0.9410539,buyers,3,2145.366666666667,test,FR,Communauté urbaine de l'agglomération havraise; du canton de Criquetot-Esneval,le havre,200084952,CU de l'agglomération havraise Cant Criquetot Esneval,le havre,200084952,1
+351,0.5345884,buyers,2,1990.0294117647059,test,PL,Biuro Wystaw Artystycznych w Kielcach,kielce,9590829973,BIURO WYSTAW ARTYSTYCZNYCH W RZESZOWIE,"","",0
+352,0.385728,buyers,1,3873.5588235294117,test,FR,communaute de l ouest rhodanien,tarare,200040566,Cté cnes de l'ouest Rhodanien,tarare,"",1
+353,0.99925745,buyers,4,536.5714285714286,test,FR,Eau17 (17),saintes,251701819,rese de la Charente-Maritime,saintes,251701819,1
+354,0.104473524,buyers,1,3873.5588235294117,test,ES,"Consejera de Desarrollo Rural, Medio Ambiente y Administración Local",pamplona,"",Consejería de Agricultura; Medio Ambiente; Cambio Climático y Desarrollo Rural,valencia,S4611001A,0
+355,0.0676573,buyers,1,3873.5588235294117,test,DE,GASCADE Gastransport GmbH,kassel,815216431,ONTRAS Gastransport GmbH,leipzig,"",0
+356,0.019858934,buyers,0,6137.291666666667,test,SK,Ministerstvo hospodárstva Slovenskej republiky,bratislava mestska cast ruzinov,00686832,Ministerstvo životného prostredia Slovenskej republiky,bratislava mestska cast stare mesto,42181810,0
+357,0.95098144,buyers,4,536.5714285714286,test,BE,EFSA,parma,"",EFSA — Autorité européenne de sécurité des aliments,parme,"",1
+358,0.96897304,buyers,4,536.5714285714286,test,DE,Berliner Stadtreinigungsbetriebe,berlin,1000002267,Berliner Stadtreinigungsbetriebe AöR,berlin,136630343,1
+359,0.0005367253,buyers,0,6137.291666666667,test,FR,Commune de Brignoles,brignoles,218300234,Commune de Brignoles,brignoles,"",1
+360,0.9279101,buyers,3,2145.366666666667,test,FR,Communauté de Communes Vallee Des Baux-Alpilles (cc Vba),srp,241300375,Communautée de communes Vallée des Baux-Alpilles,srp,241300375,1
+361,0.9594138,buyers,4,536.5714285714286,test,DE,Klinikum St. Marien Amberg Anstalt des öffentlichen Rechts der Stadt Amberg,amberg,"",Klinikum St. Marien Anstalt des öffentlichen Rechts der Stadt Amberg,amberg,13811,1
+362,0.9044071,buyers,3,2145.366666666667,test,PL,Wojskowy Ośrodek Farmacj i Techniki Medycznej-Celestynów,celestynow,"",Wojskowy Ośrodek Farmacji i Techniki Medycznej - Celestynów,celestynow,"",1
+363,0.9794491,buyers,4,536.5714285714286,test,FR,"Direction régionale de l'environnement, de l'aménagement et du logement",caen,130006265,DREAL NORMANDIE,rouen,130006265,1
+364,0.9594259,buyers,4,536.5714285714286,test,ES,Pleno del Consell Insular d'Eivissa,ibiza,S0733001B,Presidencia del Consell Insular d'Eivissa,ibiza,S0733001B,1
+365,0.00085747434,buyers,0,6137.291666666667,test,CZ,Ředitelství silnic a dálnic ČR,hradec kralove,65993390,Ředitelství silnic a dálnic ČR,praha,65993390,1
+366,0.53947014,buyers,2,1990.0294117647059,test,IT,CENTRALE UNICA DI COMMITTENZA COMUNI DI CARUGATE E PESSANO CON BORNAGO,carugate,"",COMUNE DI CARUGATE,carugate,02182060158,0
+367,0.7320931,buyers,2,1990.0294117647059,test,ES,Dirección General de Presidencia y Gobierno Abierto,pamplona,S3100000C,Dirección General de Presupuestos y Patrimonio,pamplona,S3100000C,0
+368,0.8946493,buyers,3,2145.366666666667,test,FR,Ville de BALARUC-LES-BAINS,balaruc les bains,26782,ville de Balaruc-Les-Bains : Service Marchés Publics,balaruc les bains,"",1
+369,0.5425896,buyers,2,1990.0294117647059,test,PL,Gmina Dobre Miasto (wraz z podległymi jednostkami organizacyjnymi nieposiadającymi osobowości prawnej wymienionymi w załącznikach do SWZ),"","",Powiat Olsztyński (wraz z podległymi jednostkami organizacyjnymi nieposiadającymi osobowości prawnej wymienionymi w załącznikach do SWZ),olsztyn,7393851648,0
+370,0.04140343,buyers,0,6137.291666666667,test,GB,Lancashire Fire and Rescue Service,fulwood,"",North West Fire and Rescue Services,lancashire,"",0
+371,0.6693246,buyers,2,1990.0294117647059,test,GB,Liverpool Women's NHS Foundation Trust,liverpool,"",Liverpool Womens Hospital,liverpool,"",1
+372,0.052355856,buyers,1,3873.5588235294117,test,PL,Instytut Rybactwa Śródlądowego im. Stanisława Sakowicza – Państwowy Instytut Badawczy,olsztyn,000080192,Morski Instytut Rybacki - Państwowy Instytut Badawczy,gdynia,"",0
+373,0.97181857,buyers,4,536.5714285714286,test,ES,Ayuntamiento de Colmenar Viejo,colmenar viejo,P2804500C,Junta de Gobierno Local del Ayuntamiento de Colmenar Viejo,colmenar viejo,P2804500C,1
+374,0.43079406,buyers,2,1990.0294117647059,test,ES,Gobierno de Aragón,zaragoza,S5011001D,Servicio Aragonés de Salud,zaragoza,Q5000442C,0
+375,0.8213741,buyers,3,2145.366666666667,test,DE,Kommunales Vergabezentrum Kreis Groß-Gerau,gross gerau,0643300032,Kommunales Vergabezentrum Kreis Groß-Gerau für die Stadt Riedstadt,gross gerau,0643300032,1
+376,0.8649677,buyers,3,2145.366666666667,test,DE,Landkreis Konstanz,konstanz,0904903275,Landkreis Konstanz – Landratsamt,konstanz,"",1
+377,0.062320318,buyers,1,3873.5588235294117,test,RO,ASOCIATIA DE DEZVOLTARE INTERCOMUNITARA PENTRU GESTIONAREA INTEGRATA A DESEURILOR MUNICIPALE IN MUNICIPIUL BUCURESTI,bucuresti,46199077,Asociatia de Dezvoltare Intercomunitara Sistem Integrat de Gestionare a Deseurilor Judetul Arad,arad,24975720,0
+378,0.10861081,buyers,1,3873.5588235294117,test,PL,45. Szkoła Podstawowa nr 5 im. Władysława Broniewskiego,plock,"",Gmina Władysławowo,wladyslawowo,191675416,0
+379,0.0008082578,buyers,0,6137.291666666667,test,IE,Personal Injuries Assessment Board,dublin,"",Personal Injuries Assessment Board,tallaght,"",1
+380,0.7583993,buyers,2,1990.0294117647059,test,DE,Senatsverwaltung für Stadtentwicklung und Wohnen,berlin,21202009030405,Senatsverwaltung für Stadtentwicklung und Wohnen (V M 1-5),berlin,"",1
+381,0.5176482,buyers,2,1990.0294117647059,test,DE,Große Kreisstadt Giengen an der Brenz,giengen an der brenz,"",Stadt Giengen an der Brenz,giengen,"",1
+382,0.068926714,buyers,1,3873.5588235294117,test,DE,Baden-Württemberg Stiftung gGmbH,stuttgart,"",Landesanstalt für Umwelt Baden-Württemberg (LUBW),karlsruhe,"",0
+383,0.81619793,buyers,3,2145.366666666667,test,DE,MVV RHE,mannheim,"",MVV Umwelt Asset GmbH,mannheim,213122330,0
+384,0.93248093,buyers,3,2145.366666666667,test,AT,Krankenfürsorgeanstalt der Bediensteten der Stadt Wien,wien,"",Krankenfürsorgeanstalt für Bedienstete der Stadt Wien (KFA); vertreten durch die Bundesbeschaffung GmbH,wien,"",1
+385,0.5681049,buyers,2,1990.0294117647059,test,NL,NRG PALLAS B.V.,petten,121687893,PALLAS,petten,59456302,0
+386,0.88633347,buyers,3,2145.366666666667,test,FR,Commune Thorigny-sur-Marne,thorigny sur marne,"",mairie De Thorigny Sur Marne,thorigny sur marne,"",1
+387,0.42145145,buyers,2,1990.0294117647059,test,PL,Miasto Józefów – Miejskie Przedszkole nr 1,jozefow,5320016896,Miasto Józefów – Szkoła Podstawowa nr 1,jozefow,5320016896,0
+388,0.95685005,buyers,4,536.5714285714286,test,BG,„Специализирана болница за активно лечение за онкологични заболявания „Проф. д-р Марин Мушмов“ ЕООД,sofiya,000693654,„Специализирана болница за активвно лечение на онкологични заболявания „Проф. д-р Марин Мушмов“ ЕООД,sofiya,000693654,1
+389,0.019028002,buyers,0,6137.291666666667,test,HU,Fővárosi Önkormányzat Gödöllői Idősek Otthona,godollo,15492911213,Fővárosi Önkormányzat Kútvölgyi Úti Idősek Otthona,budapest,95689276,0
+390,0.769019,buyers,2,1990.0294117647059,test,PL,Gmina Stolno,stolno,"",Zespół Szkolno-Przedszkolny nr 3,brzeg dolny,386507949,0
+391,0.93558806,buyers,3,2145.366666666667,test,IT,Comune di Reggio nell'Emilia — Istituzione Scuole e Nidi d'Infanzia,reggio nell emilia,"",Scuole e Nidi d'Infanzia Istituzione del comune di Reggio nell'Emilia,reggio nell emilia,"",1
+392,0.03201334,buyers,0,6137.291666666667,test,DK,Psykiatrien i Region Syddanmark,sonderborg,"","Region Midtjylland, Psykiatrien",viborg,29190925,0
+393,0.9780581,buyers,4,536.5714285714286,test,DE,Abfallwirtschaft Lahn-Dill (AWLD),wetzlar,"",Eigenbetrieb Abfallwirtschaft Lahn-Dill (AWLD),wetzlar,"",1
+394,0.90028155,buyers,3,2145.366666666667,test,AT,"ZWT Accelerator GmbH, Auenbruggerplatz 2, 8036 Graz vertreten durch die Bundesimmobiliengesellschaft mbH.",graz,9110015233841,ZWT Accellerator GmbH,graz,"",1
+395,0.70870584,buyers,2,1990.0294117647059,test,DE,Stadt Lörrach,lorrach,"","Stadt Lörrach, Stadtwerke",lorrach,"",1
+396,0.508939,buyers,2,1990.0294117647059,test,FR,CCAS de Lomme,lomme,"",centre communal d''action sociale (Ccas) de Lomme,lomme,"",1
+397,0.7131103,buyers,2,1990.0294117647059,test,DE,Klinikum Rechts der Isar der Technischen Universität München A.Ö.R.,munchen,"",Klinikum der Universität München AöR,munchen,"",0
+398,0.9523117,buyers,4,536.5714285714286,test,PT,Direção-Geral da Política da Justiça,lisboa,"",Direção-Geral da Política de Justiça,lisboa,600011712,1
+399,0.1672659,buyers,1,3873.5588235294117,test,DE,Magistrat der Stadt Flörsheim am Main,florsheim am main,04322602181,Stadt Florstadt,florstadt,"",0
+400,0.058396377,buyers,1,3873.5588235294117,test,BE,AESA — Agence de l’Union européenne pour la sécurité aérienne,cologne,"",AESM — Agence européenne pour la sécurité maritime,lisbonne,"",0
+401,0.69446766,buyers,2,1990.0294117647059,test,FR,ccas de Châtillon,chatillon,"",centre Communal d''action Social (Ccas) de Châtillon,chatillon,"",1
+402,0.113631,buyers,1,3873.5588235294117,test,FI,Kiinteistö Oy Mäntsälän Toimistotalo,mantsala,24172034,Mäntsälän kunta,mantsala,"",0
+403,0.00033326005,buyers,0,6137.291666666667,test,PL,Eksploatator Sp. z o. o.,rotmanka,193119760,"""Eksploatator"" Sp. z o.o.",rotmanka,"",1
+404,0.055732075,buyers,1,3873.5588235294117,test,HU,Alsó-Duna-völgyi Vízügyi Igazgatóság,"","",Nyugat-dunántúli Vízügyi Igazgatóság,szombathely,15308421218,0
+405,0.79519016,buyers,2,1990.0294117647059,test,NL,Gemeente Dordrecht | Bedrijfsvoering Drechtsteden,dordrecht,111720547,"De gemeenten Alblasserdam, Dordrecht, Hardinxveld-Giessendam, Hendrik-Ido-Ambacht, Papendrecht, Sliedrecht en Zwijndrecht.",dordrecht,111720547,0
+406,0.959039,buyers,4,536.5714285714286,test,DE,St. Marien- und Annastiftskrankenhaus,ludwigshafen,"",St. Marien- und St. Annastiftskrankenhaus,ludwigshafen,"",1
+407,0.15255794,buyers,1,3873.5588235294117,test,GB,Blackpool Borough Council,blackpool,"",Blackpool Coastal Housing,blackpool,"",0
+408,0.95707613,buyers,4,536.5714285714286,test,FR,ccas de la Commune de Colomiers et son Ccas : Ccas de la Commune de Colomiers et son Ccas,colomiers,"",Ville et CCAS,bry sur marne,219400157,0
+409,0.52933955,buyers,2,1990.0294117647059,test,ES,Ineco-Comité de Dirección,madrid,A28220168,Ineco-Presidencia,madrid,A28220168,1
+410,0.41885954,buyers,2,1990.0294117647059,test,HU,II. kerületi Önkormányzat Értelmi Fogyatékosok Nappali Otthona,budapest,24240,TERÉZVÁROSI ÉRTELMI FOGYATÉKOSSÁGGAL ÉLŐK NAPKÖZI OTTHONA,budapest,15506227142,0
+411,0.2105451,buyers,1,3873.5588235294117,test,FI,Sipoon kunta Sibbo kommun,sipoo,02035338,Sipoon seurakuntayhtymä,sipoo,02035311,0
+412,0.80570054,buyers,3,2145.366666666667,test,AT,Österreichische Rundfunksender GmbH & Co KG + ORS comm GmbH & Co KG + simpli services GmbH & Co KG,wien,256454,simpli services GmbH & Co KG,wien,9110017965641,0
+413,0.23997085,buyers,1,3873.5588235294117,test,DE,DRK gemeinnützige Krankenhausgesellschaft mbH Saarland,saarlouis,"",Ketteler Krankenhaus gemeinnützige GmbH,offenbach am main,"",0
+414,0.9939007,buyers,4,536.5714285714286,test,DK,The Danish Parliament,kobenhavn k,55494312,Folketinget,kobenhavn k,55494312,1
+415,0.9955521,buyers,4,536.5714285714286,test,NO,ABAKUS AS,engerdal,983335543,Os kommune,engerdal,983335543,0
+416,0.7739966,buyers,2,1990.0294117647059,test,HU,Karolina Kórház- Rendelőintézet,mosonmagyarovar,47956133,Mosonmagyaróvári Karolina Kórház- Rendelőintézet,mosonmagyarovar,15367417208,1
+417,0.8669283,buyers,3,2145.366666666667,test,CH,Baudirektion Kanton Zürich Immobilienamt Facilitymanagement & Entwicklung,zurich,"","Baudirektion Kanton Zürich Immobilienamt, Propertymanagement",zurich,"",1
+418,0.09327714,buyers,1,3873.5588235294117,test,HR,KB Dubrava,grad zagreb,32206148371,Osnovna škola Dubrava,dubrava,79101135706,0
+419,0.00023716985,buyers,0,6137.291666666667,test,SK,Univerzitná nemocnica Bratislava,bratislava mestska cast ruzinov,31813861,Univerzitná nemocnica Bratislava,bratislava mestska cast ruzinov,"",1
+420,0.3965452,buyers,1,3873.5588235294117,test,CH,"Hochbauamt, Baubereich 3",zurich,"",Hochbauamt Kanton Zürich Baubereich D,zurich,"",1
+421,0.6380686,buyers,2,1990.0294117647059,test,DE,VBK - Verkehrsbetriebe Karlsruhe GmbH (VBK),karlsruhe,"",VBK - Verkehrsbetriebe Karlsruhe GmbH und Zentralwerkstatt VU Karlsruhe GbR,karlsruhe,"",1
+422,0.96879464,buyers,4,536.5714285714286,test,DE,HIL Heeresinstandsetzungslogistik GmbH,bonn,9928001314,HIL Heeresinstandsetzungslogistk GmbH,bonn,"",1
+423,0.07122731,buyers,1,3873.5588235294117,test,FR,Commune de Gourdon,gourdon,214601270,mairie de Saint-Romain-Sous-Gourdon,saint romain sous gourdon,"",0
+424,0.9464812,buyers,3,2145.366666666667,test,PL,Miasto Poznań Zarząd Geodezji i Katastru Miejskiego GEOPOZ,poznan,2090001400,"ZARZĄD GEODEZJI I KATASTRU MIEJSKIEGO ""GEOPOZ""",poznan,630003930,1
+425,0.93363637,buyers,3,2145.366666666667,test,FR,cc des portes eureliennes d idf,epernon,"",cc portes eureliennes idf,epernon,"",1
+426,0.81539094,buyers,3,2145.366666666667,test,NL,Stichting Forum Groningen,groningen,272233610,Stichting Groninger Forum,groningen,272233610,1
+427,0.20334099,buyers,1,3873.5588235294117,test,FR,caisse des Ecoles Mairie Saint-Pierre,saint pierre,"",caisses Des Ecoles,le tampon,"",0
+428,0.13929309,buyers,1,3873.5588235294117,test,FR,CPAM du Cher,bourges,"",CPAM Rennes,rennes,"",0
+429,0.29012614,buyers,1,3873.5588235294117,test,PL,Ministerstwo Rolnictwa i Rozwoju Wsi,warszawa,000063880,Ministerstwo Rozwoju i Technologii,warszawa,"",0
+430,0.09241799,buyers,1,3873.5588235294117,test,IT,Azienda Sanitaria Locale AL,alessandria,"",Azienda Sanitaria Locale TA,taranto,"",0
+431,0.43714023,buyers,2,1990.0294117647059,test,PL,Instytut Podstawowych Problemów Techniki Polskiej Akademii Nauk w Warszawie,warszawa,"",Instytut Sztuki Polskiej Akademii Nauk w Warszawie,warszawa,"",0
+432,0.00039078694,buyers,0,6137.291666666667,test,RO,Serviciul Public Piețe Oboare,calarasi,14198936,Serviciul Public Piețe Oboare,calarasi,"",1
+433,0.9802617,buyers,4,536.5714285714286,test,DE,Landesbetrieb Straßenwesen Brandenburg Dienststätte Eberswalde,eberswalde,121000,Planungsamt der Bundeswehr Referat I 1 (4),berlin,121000,0
+434,0.7960724,buyers,2,1990.0294117647059,test,FR,EESC HEC Paris,jouy en josas,"",HEC,jouy en josas,"",1
+435,0.958394,buyers,4,536.5714285714286,test,BE,ECDC – European Centre for Disease Prevention and Control,stockholm,"",European Centre for Disease Prevention and Control (ECDC),stockholm,"",1
+436,0.9198593,buyers,3,2145.366666666667,test,IT,"European Commission, JRC — Joint Research Centre, JRC.G — Nuclear Safety and Security, JRC.G.III.9 — JRC Nuclear Decommissioning",ispra va,"",European Commission; JRC — Joint Research Centre; JRC.G — Nuclear Safety and Security (Karlsruhe); JRC.G.III.9 — JRC Nuclear Decommissioning (Ispra),ispra va,"",1
+437,0.9803218,buyers,4,536.5714285714286,test,AT,Die Republik Österreich (Bund); sowie alle ausgegliederten Rechtsträger des Bundes zu 100 % im Eigentum des Bundes; die Bundesrechenzentrum GmbH und die Bundesbeschaffung GmbH; im Vergabeverfahren alle vertreten durch die Bundesbeschaffung GmbH,wien,210220,"Die Republik Österreich (Bund) sowie die Bundesagentur für Betreuungs- und Unterstützungsleistungen GmbH (BBU), im Vergabeverfahren alle vertreten durch die Bundesbeschaffung GmbH",wien,210220,1
+438,0.20033187,buyers,1,3873.5588235294117,test,GR,ΔΗΜΟΣ ΑΓΡΙΝΙΟΥ,agrinio,"",Κοινωφελής Επιχείρηση Δήμου Αγρινίου (Κ.Ε.Δ.Α.),agrinio,"",0
+439,0.2624681,buyers,1,3873.5588235294117,test,IT,"Centrale unica di committenza Moncalieri, Trofarello e La Loggia per conto Comune di La Loggia",la loggia,"",CUC MONCALIERI - LA LOGGIA - TROFARELLO,moncalieri,"",1
+440,0.8314968,buyers,3,2145.366666666667,test,RO,Municipiul Moinesti,moinesti,4591490,UAT MUNICIPIUL MOINESTI,moinesti,4591490,1
+441,0.9665295,buyers,4,536.5714285714286,test,IT,Tecnomed - Fondazione dell'Università degli Studi di Milano - Bicocca,monza,"",Tecnomed — Fondazione dell'Università degli studi di Milano–Biococca,monza,"",1
+442,0.11003675,buyers,1,3873.5588235294117,test,DE,antonius : gemeinsam wachsen gGmbH,fulda,1825056555,Antoniushaus gGmbH,hochheim am main,"",0
+443,0.0251973,buyers,0,6137.291666666667,test,GB,Hampshire Fire and Rescue Service,eastleigh,"",Kent Fire and Rescue Service,maidstone,"",0
+444,0.14889833,buyers,1,3873.5588235294117,test,DE,"Regierungspräsidium Tübingen, Referat 42",tubingen,"","Regierungspräsidium Tübingen, Referat 44",tubingen,084000,1
+445,0.019605303,buyers,0,6137.291666666667,test,FR,CNRS Délégation Alpes,grenoble,180089013,CNRS — Délégation Occitanie Ouest,toulouse,180089013,1
+446,0.7654592,buyers,2,1990.0294117647059,test,DE,Stadt Brühl,bruhl,202395,Stadt Brühl - Zentrale Vergabestelle,bruhl,"",1
+447,0.09989317,buyers,1,3873.5588235294117,test,PT,"Centro Hospitalar da Póvoa de Varzim/Vila do Conde, E. P. E.",povoa de varzim,508741823,Município da Póvoa de Varzim,povoa de varzim,506741400,0
+448,0.044775233,buyers,0,6137.291666666667,test,FR,CROUS de Versailles,versailles,187800081,mairie de Versailles,versailles,"",0
+449,0.90663564,buyers,3,2145.366666666667,test,GB,Dudley Metropolitan Borough Council,dudley,"",Dudley Metropolitan Borough Dudley,dudley,"",1
+450,0.20478635,wins,1,13349.411764705883,test,FR,Interm'Aides Côte d'Opale,le portel,"",Sarl opale,cournanel,"",0
+451,0.021635886,wins,0,39379.0,test,FR,Valdec,hallennes lez haubourdin,"",Valderun,sainte marie,"",0
+452,0.00027411402,wins,0,39379.0,test,FR,COGIT,quincy sous senart,433658168,COGIT,quincy sous senart,"",1
+453,0.6275585,wins,2,9647.382352941177,test,BE,IBM ~ INTERNATIONAL BUSINESS MACHINES OFBELGIUM,bruxelles,405912336,International Business Machines (IBM) of Belgium BV/SRL,brussels,"",1
+454,0.019020593,wins,0,39379.0,test,GB,Quarriers,bridge of weir,"",W and M Thompson (quarries) Ltd,low prudhoe,"",0
+455,0.99795043,wins,4,2728.535714285714,test,PL,Bialmed Sp. z o.o.,lublin,060722206,FULL-MED Jakub Sidorowicz,lublin,060722206,0
+456,0.08786405,wins,1,13349.411764705883,test,FR,Groupama Méditerranée,montpellier,"",ING méditerranée SARL,montpellier,"",0
+457,0.55427444,wins,2,9647.382352941177,test,PL,"EP-P Sp. z o. o., Sp. k., ul. Lipowa 1c, 55-200 Oława",olawa,"","EP-P Sp. z o.o. S. k., adres: Lipowa 1c, 55-200 Oława",olawa,"",1
+458,0.99862057,wins,4,2728.535714285714,test,RO,DIRECT HOME SERVICES DISTRIBUTION,pitesti,33457778,JOSI LOGISTIC SRL,pitesti,33457778,0
+459,0.9584003,wins,4,2728.535714285714,test,RO,BIO EEL S.R.L.,bucuresti,8955860,BIOEEL,bucuresti,8955860,1
+460,0.051364683,wins,1,13349.411764705883,test,FR,Aquarese Industries,billy berclau,"",sas le du industrie,chatelaudren,"",0
+461,0.9998176,wins,4,2728.535714285714,test,IT,Mehos s.r.l.,foggia,02868350733,STERIS Italy S.r.l.,foggia,02868350733,0
+462,0.19761029,wins,1,13349.411764705883,test,NL,Gray Dawes Travel B.V.,amsterdam,34073512,VCK Travel B.V.,amsterdam,34073512,1
+463,0.006034494,wins,0,39379.0,test,SK,Factory 4 Solutions a.s.,bratislava,35925116,MED - solutions s. r. o.,bratislava mestska cast raca,50434900,0
+464,0.7631115,wins,2,9647.382352941177,test,??,"Merck Sharp & Dohme, Lda.","","","Merck Sharp & Dohme de España, S. A.","","",0
+465,0.99970317,wins,4,2728.535714285714,test,CZ,"INEL - Technik, s.r.o.",plzen bolevec,49196812,OMEXOM GA Energo s.r.o.,plzen,49196812,0
+466,0.0064393473,wins,0,39379.0,test,DE,Belu Tec Vertriebsgesellschaft mbH,lingen,"",Hager Vertriebsgesellschaft mbH & Co. KG,blieskastel,"",0
+467,0.057727665,wins,1,13349.411764705883,test,FR,Weneo,reze,1662928111,Wenger,les paroches,"",0
+468,0.5583373,wins,2,9647.382352941177,test,PL,NexOne Spółka z ograniczoną odpowiedzialnością,warszawa,7252196644,Nexone Sp. z o.o. sp. j.,lodz,7252196644,1
+469,0.1795618,wins,1,13349.411764705883,test,IT,"Coassicurazione Generali Italia S.p.A. (Delegataria), Unipol Assicurazioni S.P.A. (Delegante), Aig Europe S.A. Rappresentanza Generale per L’italia (Delegante), XL Insurance Company Se (Delegante)",via marocchesa   mogliano veneto tv,00885351007,XL Insurance Company S.E. Rappresentanza Generale per l'Italia (Delegante)),milano,"",0
+470,0.062416397,wins,1,13349.411764705883,test,PL,"Rafał Ślaski, prowadzący jednoosobową działalność gospodarczą RAFAŁ ŚLASKI,",warszawa,"","Rafał Śliwa prowadzący działalność gospodarczą pod firmą Zakład Usług Leśnych s.c. Śliwa Rafał, Śliwa Przemysław",wschowa,9251950956,0
+471,0.48685223,wins,2,9647.382352941177,test,ES,"S. E. de Carburos Metálicos, S. A.",cornella de llobregat,"",SOCIEDAD ESPAÑOLA DE CARBUROS METALICOS SA,cornella de llobregat,"",1
+472,0.87898725,wins,3,11388.566666666668,test,FR,MBI SAS Motorop BRM industries,riorges,"",MOTOROP BRM INDUSTRIES,riorges,399228311,1
+473,0.9997268,wins,4,2728.535714285714,test,BE,GUY LOSSEAU FERME DU CHATEAU,rochefort,845832377,Sotraplant Travaux Routiers S.A.,rochefort,845832377,0
+474,0.9997351,wins,4,2728.535714285714,test,ES,"Becton Dickinson, S. A.",san agustin del guadalix,A50140706,Laboratorios Farmacéuticos Guerbet S.A.,san agustin del guadalix,A50140706,0
+475,0.5851018,wins,2,9647.382352941177,test,PL,Firma Handlowo-Usługowa Ewa i Remigiusz Bogacz Spółka cywilna,rybnik,"","Remigiusz Bogacz, Ewa Bogacz, prowadzący wspólnie działalność gospodarczą pod firmą Firma Handlowo-Usługowa Bogacz Ewa i Remigiusz Spółka Cywilna",rybnik,6423225471,1
+476,0.9755548,wins,4,2728.535714285714,test,FR,CIS Bio International,gif sur yvette,"",CISBIO International SAS,gif sur yvette,"",1
+477,0.0017738738,wins,0,39379.0,test,GB,Aspin International Limited,london,"",PAL International Ltd,lutterworth,3272370,0
+478,0.7077954,wins,2,9647.382352941177,test,GR,INSIDE ΙΑΤΡΙΚΕΣ ΤΕΧΝΟΛΟΓΙΕΣ Μ.ΙΚΕ,athina,"",Inside Μονοπρόσωπη Ι.Κ.Ε.,athina,"",1
+479,0.49782228,wins,2,9647.382352941177,test,FR,Le Bohec Armor Électricité,tremuson,"",Le Bohec électricité,landivisiau,"",0
+480,0.79799396,wins,2,9647.382352941177,test,FR,Ingénierie sportive et culturelle (ISC) — mandataire,saint germain en laye,"",Ingénierie sportive et culturelle (sigle ISC),saint germain en laye,"",1
+481,0.9365417,wins,3,11388.566666666668,test,RO,Caraivan Bogdan-Cornel Expert Evaluator,zarnesti,34714578,S.C. Citadelle Expert S.R.L.,zarnesti,34714578,0
+482,0.122340105,wins,1,13349.411764705883,test,FR,Société Boissonnade SAS,onet le chateau,"",Société France boissons,gigean,"",0
+483,0.48329756,wins,2,9647.382352941177,test,FI,Dansac and Hollister Scandinavia Inc,helsinki,10336173,Dansac and Hollister Inc. Suomen sivuliike,helsinki,10336173,1
+484,0.79228455,wins,2,9647.382352941177,test,FR,Livanova France SAS,clamart,"",Livanova France SAS — Microport,clamart,477828412,1
+485,0.8488385,wins,3,11388.566666666668,test,IT,Pini Swiss Engineers S.r.l.,como,"",Pini Swiss Engineers S.r.l – ora denominata Pini Group S.r.l. (Mandante),como,"",1
+486,0.8639661,wins,3,11388.566666666668,test,GR,BIOMERIEUX ΕΛΛΑΣ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ ΕΙΣΑΓΩΓΗΣ ΕΜΠΟΡΙΑΣ ΚΑΙ ΔΙΑΝΟΜΗΣ ΙΑΤΡΙΚΩΝ ΚΑΙ ΔΙΑΓΝΩΣΤΙΚΩΝ ΠΡΟΪΟΝΤΩΝ,chalandri attikis,"",Biomerieux Ελλάς Α.Ε. Εισαγωγή Εμπορία και Διανομή Ιατρικών και Διαγνωστικών Προϊόντων,chalandri attikis,"",1
+487,0.0141683975,wins,0,39379.0,test,GB,Elvet Construction Consultants,annfield plain,"",TCS Construction Consultants,kilmarnock,"",0
+488,0.48499456,wins,2,9647.382352941177,test,PL,Jan Borkowski prowadzący działalność gospodarczą pod firmą Borkowski Jan Zakład Usług Leśnych.,turzystwo,"",Zakład Usług Leśnych Jan Borkowski,krzywda,8251720233,0
+489,0.2425074,wins,1,13349.411764705883,test,PL,Tomasz Augustyniak Market Elit,warszawa,5272533747,Zakład Usług Leśnych Stanisław Augustyniak,jozefow,"",0
+490,0.0002145133,wins,0,39379.0,test,SE,Sweco,stockholm,5567679849,Sweco,malmo,5569491698,0
+491,0.64467245,wins,2,9647.382352941177,test,LT,UAB Eksortus,vilnius,300912631,UAB Sortus,vilnius,304257372,0
+492,0.96710765,wins,4,2728.535714285714,test,FR,Alpbus fournier,saint pierre de faucigny,"",Société Alpbus Fournier,saint pierre en faucigny,"",1
+493,0.8391172,wins,3,11388.566666666668,test,IT,REALE MUTUA DI ASSICURAZIONI,torino,11998320011,Società Reale Mutua di Assicurazione,torino,"",1
+494,0.00016395454,wins,0,39379.0,test,FR,EHTP,saint leonard,"",EHTP,sautron,"",1
+495,0.056015976,wins,1,13349.411764705883,test,FR,cci De Toulouse,toulouse,"",on-X Toulouse,toulouse,"",0
+496,0.9996553,wins,4,2728.535714285714,test,BG,"ВиК ООД, гр. Кърджали",k rdzhali,000225011,„Водоснабдяване и канализация“ ООД,k rdzhali,000225011,1
+497,0.00013627678,wins,0,39379.0,test,FR,PLURIELS NORMANDIE,mont saint aignan,197600968,pluriels normandie,dieppe,"",1
+498,0.038455095,wins,0,39379.0,test,FR,pro a pro martinique,le lamentin,"",SAS Pro à Pro,montauban,"",0
+499,0.9093734,wins,3,11388.566666666668,test,FR,Assystem energy et infrastructure,courbevoie,"",Assystem Energy et Infrastructures,courbevoie,"",1
+500,0.84843224,wins,3,11388.566666666668,test,IT,"AmTrust International Underwriters DAC, succ. ITALIA",milano mi,"",AmTrust International Underwriters di Milano,milano,"",1
+501,0.083881736,wins,1,13349.411764705883,test,DE,Carl Zeiss Jena GmbH,jena,811120323,Carl Zeiss Meditec AG,jena,"",0
+502,0.45999485,wins,2,9647.382352941177,test,IT,A.T.I. Dusty S.r.l. - Ambiente 2.0 S.c.a.r.l.,catania,"",Dusty S.r.l.,catania,"",0
+503,0.03487343,wins,0,39379.0,test,FR,Colas Nord Picardie,senlis,"",NORD PICARDIE JOINTS,beauchamps,006620124,0
+504,0.0002891841,wins,0,39379.0,test,PL,Usługi Robót Leśnych Wioletta Ciapka-Jaworska,rajcza,"",Usługi Robót Leśnych Wioletta Ciapka-Jaworska,sol kiczora,"",1
+505,0.40017092,wins,2,9647.382352941177,test,PL,Maxto sp. z o.o.,modlniczka,"",Maxto Spółka z ograniczoną odpowiedzialnością S.K.A.,modlniczka,"",0
+506,0.7743925,wins,2,9647.382352941177,test,IT,"Dussmann Service srl (82 % — mandatario RTI) con sede in via San Gregorio 55, 20124 Milano — CF e.P. IVA: 00124140211",milano,"",Dussmann Service srl – PI: 00124140211,milano,"",1
+507,0.92374635,wins,3,11388.566666666668,test,PL,"""DIASORIN Poland sp. z o.o. 02-231 Warszawa ul. Jutrzenki 137a""",warszawa,"",DiaSorin Poland sp. z o.o. Ul. Jutrzenki 137 02-231 Warszawa,warszawa,361289647,1
+508,0.7094592,wins,2,9647.382352941177,test,IT,EY SPA,milano,"",EY ADISORY SPA,milano,"",0
+509,0.9992947,wins,4,2728.535714285714,test,RO,SELGROS CASH&CARRY SRL,bacau,5994229,STRUNGARIU & CO RIGAMS LM SNC,bacau,5994229,0
+510,0.8023694,wins,3,11388.566666666668,test,FR,CONFOGAZ,neuilly sur marne,"",confogaz idf s.a.s,neuilly sur marne,"",1
+511,0.9999001,wins,4,2728.535714285714,test,CZ,ILABO s.r.o.,pardubice,45539928,"MERCI, s.r.o.",pardubice,45539928,0
+512,0.99856424,wins,4,2728.535714285714,test,RO,LUAN VISION,bucuresti,32761476,MEDICA ADVANCED SOLUTIONS (M.A.S.) S.R.L.,bucuresti,32761476,0
+513,0.79349935,wins,2,9647.382352941177,test,FR,smed,carnoux en provence,"",SMED étanchéité,carnoux en provence,"",1
+514,0.074539095,wins,1,13349.411764705883,test,GB,Choice Teachers (South) Limited,welwyn garden city,"",Choices Care Limited,peterborough,"",0
+515,0.13053237,wins,1,13349.411764705883,test,DE,Compakt-Technik,rellingen,"",GM Kompetenz Kompakt GmbH,hannover,"",0
+516,0.05354858,wins,1,13349.411764705883,test,GB,Aqua Clear SC Ltd,edinburgh,368881,A J Aqua jet Ltd,ellesmere port,06970269,0
+517,0.9775849,wins,4,2728.535714285714,test,IT,Sancilio,molfetta,"","SANCILIO di SANCILIO FRANCESCO, sede legale in Molfetta (BA), Piazza M. di Savoia 26",molfetta ba,"",1
+518,0.8739427,wins,3,11388.566666666668,test,GR,CMT ΠΡΟΟΠΤΙΚΗ CONSULTING MANAGEMENT TRAINING ΕΠΕ,athina,"",C.M.T. Προοπτική Consulting - Management - Training Εταιρεία Περιορισμένης Ευθύνης,athina,"",1
+519,0.544835,wins,2,9647.382352941177,test,FR,LEARNING CONCEPT,paris,"",Learning Tribes,paris,"",0
+520,0.86137885,wins,3,11388.566666666668,test,PL,Analityk Genetyka Unrug Wójtowicz Spółka Komandytowa,warszawa,9512472959,"Analityk Genetyka Unrug Wójtowicz sp. k.,",warszawa,9512472959,1
+521,0.8507409,wins,3,11388.566666666668,test,DE,Firma HK Montagebau GmbH,freyung,"",HK Montagebau GmbH,freyung,"",1
+522,0.01215644,wins,0,39379.0,test,ES,"CONTRATAS VILOR, S.L. - LÓPEZ INSTALACIONES ELÉCTRICAS, S.L.",valencia,"","Montajes de Instalaciones Eléctricas Hnos. Lopez, S. L.",mos,B36059699,0
+523,0.9999078,wins,4,2728.535714285714,test,FR,GSF PLUTON,valenciennes,304349277,VITASERVICES,valenciennes,304349277,0
+524,0.5304192,wins,2,9647.382352941177,test,FR,cfppa de die,die,"",cfppa macon davaye,davaye,"",0
+525,0.95127106,wins,4,2728.535714285714,test,FR,Société mutuelle d'assurance du bâtiment et des travaux publics,paris,"",Société Mutuelle d’Assurance du Bâtiment et des Travaux Publics (S.M.A.B.T.P),paris,775684764,1
+526,0.04591339,wins,0,39379.0,test,IT,Compagnia AIG,milano,"",Compagnia Generali,belluno,"",0
+527,0.0002054037,wins,0,39379.0,test,FR,BET BOULARD,bretteville sur odon,"",Bet Boulard,le mans,"",1
+528,0.8270165,wins,3,11388.566666666668,test,FR,Sogelis (cotraitant),le perray en yvelines,811692698,SOGELIS (co-traitant),le perray en yvelines,811692698,1
+529,0.034792505,wins,0,39379.0,test,FR,Gobe,montrouge,"",Gobert SAS,marquette en ostrevant,"",0
+530,0.0116056595,wins,0,39379.0,test,IT,S&Y s.r.l.,napoli,"",S.IN.T.E.C. SRL,pozzuoli na,07789120636,0
+531,0.92207885,wins,3,11388.566666666668,test,GR,ΚΩΣΤΑΣ Α ΠΑΠΑΕΛΛΗΝΑΣ ΕΛΛΑΣ ΑΕΒΕ,athina,"",ΚΩΣΤΑΣ Α. ΠΑΠΑΕΛΛΗΝΑΣ (ΕΛΛΑΣ) Ανώνυμη Εμπορική & Βιομηχανική εταιρεία,athina,094075360,1
+532,0.00879142,wins,0,39379.0,test,GB,Lutley Windows Ltd,halesowen,"",N & P Windows Ltd,hitchin,"",0
+533,0.99699616,wins,4,2728.535714285714,test,IT,DIMMS control s.r.l.,vimodrone mi,01872430648,SOCOTEC ITALIA S.r.l. (impresa singola),lainate mi,01872430648,0
+534,0.8896673,wins,3,11388.566666666668,test,BG,„Консорциум Сигурни граници Телесек“ ДЗЗД,sofiya,177158206,СИГУРНИ ГРАНИЦИ ТЕЛЕСЕК,sofiya,177158206,1
+535,0.9986797,wins,4,2728.535714285714,test,PL,BECONCEPT Sp. z o.o.,gdynia,5842019994,"Smartco, Wojciech Orlik",gdynia,5842019994,0
+536,0.06421772,wins,1,13349.411764705883,test,PL,Hadel i Usługi Mirosław Korabik,cekcyn,"",Usługi Leśne Mirosłw Korabik,zalesie,5611001238,1
+537,0.76525396,wins,2,9647.382352941177,test,PL,Konsorcjum firm: OPA-ROW Sp. z o.o.- lider,rybnik,"",OPA-ROW Sp. z o.o. uczesnik,rybnik,"",1
+538,0.6084732,wins,2,9647.382352941177,test,FR,cabinet De Courtage Frand Et Associes / Monceau,strasbourg,"",Monceau via Cabinet Frand et associés,strasbourg,"",1
+539,0.8740562,wins,3,11388.566666666668,test,FR,société du Canal de Provence et d'aménagement de la région provençale,aix en provence,"",Société du Canal de Provence et d'aménagement de la région Provence,aix en provence,"",1
+540,0.99879074,wins,4,2728.535714285714,test,RO,EURAS,pitesti,40127349,NOMA ROOF EXPERT,pitesti,40127349,0
+541,0.91199315,wins,3,11388.566666666668,test,FR,Bulle architecte,bordeaux,"",Bulle Architectes,bordeaux,"",1
+542,0.81299007,wins,3,11388.566666666668,test,DE,Elektroplanung Künzel,chemnitz,"",Elektroplanungsbüro Künzel,chemnitz,"",1
+543,0.99991745,wins,4,2728.535714285714,test,SE,Expertkyl AB,goteborg,5564749371,Hansson & Jakobsson Storkök AB,goteborg,5564749371,0
+544,0.22750741,wins,1,13349.411764705883,test,DE,ARCUS Bauplanungsgesellschaft GmbH,cottbus,"",Arcus Planung- und Beratungsgesellschaft mbH,de,"",1
+545,0.9998987,wins,4,2728.535714285714,test,RO,INTER CONECTER S.R.L.,soimus,5740921,ROMICS,soimus,5740921,0
+546,0.16107087,wins,1,13349.411764705883,test,DE,WPW GmbH,saarbrucken,"",WPW Leipzig GmbH,leipzig,"",0
+547,0.99993193,wins,4,2728.535714285714,test,RO,ROPHARMA S.A.,bucuresti,17551047,S.C. DELTAMED S.R.L.,bucuresti,17551047,0
+548,0.9993411,wins,4,2728.535714285714,test,RO,FARMACEUTICA REMEDIA DISTRIBUTION & LOGISTICS S.R.L.,deva,3572074,TORUS PHARMA COMPANY SRL,deva,3572074,0
+549,0.78293145,wins,2,9647.382352941177,test,PT,"Timestamp, Everis, Compta, MEO/Hydra, Accenture",ver contrato,"","Timestamp, Everis, Con. NOS+5, Compta, MEO/Hydra, Accenture",ver contrato,"",0
+550,0.7958097,wins,2,9647.382352941177,test,FR,demouselle,outreau,"",SAS Demouselle — SEGD,outreau,343433660,1
+551,0.29332316,wins,1,13349.411764705883,test,ES,"GESA, S. L.",madrid,B60566627,UTE Ingesa,madrid,"",0
+552,0.91729367,wins,3,11388.566666666668,test,DE,Institut für Weltwirtschaft,kiel,"",Institut für Weltwirtschaft/Kiel Institute for the World Econmoy,kiel,"",1
+553,0.00022552865,wins,0,39379.0,test,FR,Caldic France,cournon d auvergne,353782501,CALDIC FRANCE,roissy charles de gaulle,"",1
+554,0.056540158,wins,1,13349.411764705883,test,DE,Hausmeisterservice M. Scheuner,salzwedel ot langenapel,"",Hausmeisterservice Trommer,plauen,"",0
+555,0.855836,wins,3,11388.566666666668,test,PL,KINETIC MEDICAL Sp. z o. o.,piaseczno,146755060,KINETIC MEDICAL PRO Sp. z o.o.,piaseczno,"",0
+556,0.25495738,wins,1,13349.411764705883,test,ES,"CALZADO ROBUSTA, S.L.",arnedo la rioja,B26291260,"FAL Calzados de Seguridad, S. A. y Calzados Robusta, S. L.",arnedo,"",0
+557,0.0002660468,wins,0,39379.0,test,FR,CAP TP,saint martin du bois,"",CAP TP,st martin du bois,"",1
+558,0.25789014,wins,1,13349.411764705883,test,PL,MG Engineering Sp. z.o.o.,warszawa,387988980,Value Engineering Sp. z o.o.,warszawa,"",0
+559,0.90454656,wins,3,11388.566666666668,test,FR,Kestler Collectivites Entreprises,chalons en champagne,349791921,MMA Kestler Collectivités Entreprises,chalons en champagne,"",1
+560,0.9989537,wins,4,2728.535714285714,test,FI,MV-Jäähdytys Oy,vantaa,24876613,Vakkakylmä Oy,vantaa,24876613,0
+561,0.90216774,wins,3,11388.566666666668,test,IT,La Lumaca Società' Coop.va Sociale,modena,"",La Lumaca Società' Coop.va Sociale – €,modena,"",1
+562,0.8163894,wins,3,11388.566666666668,test,GB,Kent Pharma Ltd,heathrow,11576098,Kent Pharma (UK) Ltd,heathrow,"",1
+563,0.89695144,wins,3,11388.566666666668,test,BE,Kuwait Petroleam,antwerpen,"",Kuwait Petroleum Belgium nv,antwerpen,404584525,1
+564,0.42549947,wins,2,9647.382352941177,test,PL,Lider Konsorcjum: Trakt Sp. z o.o.,gliwice,"",Partner konsorcjum – Trakt Sp. z o.o.,katowice,"",1
+565,0.7563754,wins,2,9647.382352941177,test,FR,compagnie la sauvegarde - gMF,levallois perret,"",sa la sauvegarde - gMF,levallois perret,612007674,1
+566,0.2568179,wins,1,13349.411764705883,test,GB,Phoenix Dosimetry Ltd,berkshire,"",Phoenix Homes (T/A) Phoenix Futures,london,"",0
+567,0.54739875,wins,2,9647.382352941177,test,NO,DNB,oslo,"",DNB Bank ASA,oslo,984851006,1
+568,0.97037417,wins,4,2728.535714285714,test,ES,ILERQUADS SEGRIA S.L,lleida,B25591611,LERQUADS SEGRIA S.L,llleida,B25591611,1
+569,0.6697549,wins,2,9647.382352941177,test,ES,"EMURTEL, S.A.",murcia,A73012569,"EMURTEL, S.A. - HIDROGESTION UTE",el palmar murcia,"",0
+570,0.80851126,wins,3,11388.566666666668,test,BE,Atelier d'architecture Daniel Delgoffe SCPRL,chaudfontaine,"",Atelier d'Architecture Delgoffe Daniel,chaudfontaine,"",1
+571,0.9750492,wins,4,2728.535714285714,test,DE,Südwest deutsche Salzwerke AG,heilbronn,"",Südwestdeutsche Salzwerke AG,heilbronn,"",1
+572,0.1420649,wins,1,13349.411764705883,test,AT,Leyrer + Graf Bau-GmbH,wien,17993704,Leyrer + Graf BaugmbH,gmund,"",1
+573,0.8622781,wins,3,11388.566666666668,test,PL,Centrum Medyczne Medica Sp. z o.o. Oddział PROF-MED we Włocławku,wloclawek,"","Centrum Medyczne Medica Sp. z o.o. Płock, oddział PROF-MED we Włocławku",wloclawek,"",1
+574,0.15832974,wins,1,13349.411764705883,test,FR,Cabinet Pierre Grillet,prunay sur essonne,"",SARL CABINET BARRE,la roche sur yon,"",0
+575,0.25304005,wins,1,13349.411764705883,test,FR,commercial@rcifrance.com,tournon sur rhone,"",Commercité,villeurbanne,"",0
+576,0.6760362,wins,2,9647.382352941177,test,FR,SFR Business (mandataire du groupement),la plaine saint denis,"",SFR Business Team,la plaine saint denis,"",1
+577,0.021111932,wins,0,39379.0,test,ES,"CUSÓ ENGINYERS, S.L.",barcelona,"",Enginyeria Marsal,lleida,"",0
+578,0.45361206,wins,2,9647.382352941177,test,BE,Televic NV,izegem,405314795,TELEVIC EDUCATION SA,izegem,"",0
+579,0.05150644,wins,1,13349.411764705883,test,PL,"Citonet Szczecin Sp. z o.o. ul. Rolna 4, 71-730 Szczecin, TZMO SA ul. Żółkiewskiego 20/26, 87-100 Toruń","","","Konsorcjum firm: Citonet Śląski Sp. z o.o. oraz TZMO S.A. ul. Żółkiewskiego 20/26, 87-100 Toruń",czeladz,6252455022,0
+580,0.9162143,wins,3,11388.566666666668,test,PL,Zakład Usług Leśnych Marczakowski Paweł,pierzchnica,"",Zakład Usług Leśnych Paweł Marczakowski,pierzchnica,6572790319,1
+581,0.9981041,wins,4,2728.535714285714,test,NL,Talenter,utrecht,30155427,Wyzer BV,utrecht,30155427,0
+582,0.6958931,wins,2,9647.382352941177,test,LT,UAB Labochema LT,vilnius,304686877,UAB „Labohema LT“,vilnius,300670772,0
+583,0.09925354,wins,1,13349.411764705883,test,LT,nSoft,vilnius,300079869,UAB „Insoft“,vilnius,302294870,0
+584,0.87962323,wins,3,11388.566666666668,test,PL,"Konsorcjum Firm: Urtica Sp. z o.o. (lider), 54-613 Wrocław, ul. Krzemieniecka 120 i PGF S.A., 91-342 Łódź, ul. Zbąszyńska 3",wroclaw lodz,"","Konsorcjum firm: URTICA Sp. z o.o. (lider) Wrocław, ul. Krzemieniecka 120 i PGF S.A. Łódź, ul. Zbąszyńska 3",wroclaw,"",1
+585,0.00013852805,wins,0,39379.0,test,RO,MEDITECH S.R.L.,baia mare,14779840,MEDITECH S.R.L.,rediu,23773102,0
+586,0.05268353,wins,1,13349.411764705883,test,DE,Forstwirtschaftliche Dienstleistung Kirchner,velgast ot altenhagen,"",Land-und Forstwirtschaftliche Dienstleistungen,gaissach,"",0
+587,0.068992734,wins,1,13349.411764705883,test,IT,Carrozzeria Nuova S. Leonardo S.r.l.,salerno,"",LEONARDO S.p.A. (mandataria),roma,"",0
+588,0.22363175,wins,1,13349.411764705883,test,FR,sa Société d'assistance Pyrotechnie,saint martin de crau,"",Stellar Pyrotechnie,castelnau montratier,"",0
+589,0.17210223,wins,1,13349.411764705883,test,GB,MacDonald Joinery & Construction LTD,killamarsh,"",Messrs Donald Macdonald Ltd,thurso,"",0
+590,0.9355429,wins,3,11388.566666666668,test,GB,Sanctuary Home Care t/a Sanctuary Supported Living,worcester,"",Santuary Home Care t/a Sanctuary Supported Living,worcester,"",1
+591,0.8872046,wins,3,11388.566666666668,test,PL,"Przedsiębiorstwo Handlowe ""MEDRES"" Zbigniew Majcher",rzeszow,8131162322,Przedsiębiorstwo Handlowe Zbigniew Majcher,rzeszow,"",1
+592,0.4205849,wins,2,9647.382352941177,test,PL,Formed Spółka z ograniczoną odpowiedzilnością Spółka komandytowa,zywiec,5532487519,Sinmed Spółka z ograniczoną odpowiedzilnością,przyszowice,"",0
+593,0.20298055,wins,1,13349.411764705883,test,DE,Deutsches Rotes Kreuz Kreisverband Kassel-Wolfhagen e.V.,kassel,"",Deutsches Rotes Kreuz Kreisverband Schwerin e.V.,schwerin,"",0
+594,0.43455103,wins,2,9647.382352941177,test,FR,Cars Coulom COULOM,albi,"",SAS Coulom Autocars,albi,"",1
+595,0.95968175,wins,4,2728.535714285714,test,FR,360 Maker,villeurbanne,"",360maker,villeurbanne,"",1
+596,0.49757403,wins,2,9647.382352941177,test,PL,Usługi Leśne Kuczmera Piotr,pobadz,6721012232,Zakład Usług Leśnych i Transportowych Kuczmera Michał,pobadz,6722081347,0
+597,0.11687146,wins,1,13349.411764705883,test,FR,Garage Alin Gros,sebrazac,"",garage gros flandre,massieu,"",0
+598,0.13551937,wins,1,13349.411764705883,test,FR,Hopcar SCP Nice,nice,843012634,Hopcar SCC Cannes,mougins,843047994,0
+599,0.00013941727,wins,0,39379.0,test,GB,Tarmac Trading Ltd,birmingham,00453791,Tarmac Trading Ltd,birmingham,"",1

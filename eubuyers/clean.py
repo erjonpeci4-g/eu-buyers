@@ -10,6 +10,7 @@ wins      one row per notice and winning company. `linked` says how we know whic
 Only files whose raw source is newer are redone.
 """
 import concurrent.futures as cf
+import datetime as dt
 import gzip
 import json
 import statistics
@@ -134,7 +135,7 @@ def write(tables, stem):
         path.parent.mkdir(parents=True, exist_ok=True)
         if name == 'notices':
             for r in rows:
-                r['day'] = __import__('datetime').date.fromisoformat(r['day'])
+                r['day'] = dt.date.fromisoformat(r['day'])
         pq.write_table(pa.Table.from_pylist(rows, SCHEMA[name]), path.with_suffix('.part'), compression='zstd')
         path.with_suffix('.part').replace(path)
 
@@ -221,6 +222,67 @@ def clean_csv(year):
     return rows
 
 
+OPEN = pa.schema([('notice_id', T), ('day', D), ('notice_type', T), ('procedure_id', T), ('procedure', T), ('country', T), ('buyer', T),
+                  ('buyer_national_id', T), ('buyer_town', T), ('buyer_country', T), ('cpv', T), ('cpvs', pa.list_(T)), ('kind', T),
+                  ('title', T), ('headline', T), ('deadline', D), ('last_deadline', D), ('value', F), ('currency', T), ('framework', B),
+                  ('n_lots', I), ('languages', pa.list_(T)), ('sme_friendly', B), ('gpa', B), ('documents', T), ('snapshot', D)])
+
+
+def clean_open(path):
+    """Tenders still open on the day of the snapshot. A corrected notice replaces the earlier one of the same procedure."""
+    snapshot = dt.date.fromisoformat(path.name.split('.')[0])
+    rows = {}
+    with gzip.open(path) as lines:
+        for line in lines:
+            for n in json.loads(line)['notices']:
+                ends = [dt.date.fromisoformat(d[:10]) for k in ('deadline-receipt-tender-date-lot', 'deadline-receipt-request-date-lot')
+                        for d in n.get(k) or []]
+                ends = [d for d in ends if d >= snapshot]
+                if not ends:
+                    continue
+                names, countries = one_language(n.get('buyer-name')), n.get('buyer-country') or [None]
+                k = len(names)
+                value, currency = number(n.get('estimated-value-proc')), n.get('estimated-value-cur-proc')
+                lots = [number(v) for v in n.get('estimated-value-lot') or []]
+                if value is None and lots and None not in lots:
+                    value, currency = sum(lots), n.get('estimated-value-cur-lot')
+                currency = currency[0] if isinstance(currency, list) and currency else currency or None
+                frame, cpvs = n.get('framework-agreement-lot') or [], n.get('classification-cpv') or []
+                docs = n.get('document-url-lot') or [None]
+                docs = docs if isinstance(docs, list) else one_language(docs)
+                rows.setdefault(n.get('procedure-identifier') or n['publication-number'], []).append(dict(
+                    notice_id=n['publication-number'], day=dt.date.fromisoformat(n['publication-date'][:10]),
+                    notice_type=n.get('notice-type'), procedure_id=n.get('procedure-identifier'), procedure=n.get('procedure-type'),
+                    country=iso2(countries[0]), buyer=text(names[0]) if names else None,
+                    buyer_national_id=text(at(n.get('buyer-identifier'), 0, k), 60), buyer_town=text(at(one_language(n.get('buyer-city')), 0, k), 80),
+                    buyer_country=iso2(countries[0]), cpv=cpvs[0] if cpvs else None, cpvs=list(dict.fromkeys(cpvs)),
+                    kind=(n.get('contract-nature-main-lot') or [None])[0], title=text((one_language(n.get('title-proc')) or [None])[0]),
+                    headline=text((one_language(n.get('notice-title')) or [None])[0]), deadline=min(ends), last_deadline=max(ends),
+                    value=value, currency=currency, framework=any(f != 'none' for f in frame) if frame else None,
+                    n_lots=len(set(n.get('identifier-lot') or [])), languages=sorted(set(n.get('submission-language') or [])),
+                    sme_friendly=any(str(x).lower() == 'true' for x in n.get('sme-lot') or []) if n.get('sme-lot') else None,
+                    gpa=any(str(x).lower() == 'true' for x in n.get('gpa-lot') or []) if n.get('gpa-lot') else None,
+                    documents=text(docs[0], 500) if docs else None, snapshot=snapshot))
+    latest = [max(v, key=lambda r: (r['day'], int(r['notice_id'].split('-')[0]))) for v in rows.values()]
+    out = CLEAN / 'open'
+    out.mkdir(parents=True, exist_ok=True)
+    pq.write_table(pa.Table.from_pylist(latest, OPEN), out / 'latest.part', compression='zstd')
+    (out / 'latest.part').replace(out / 'latest.parquet')
+    return len(latest)
+
+
+def clean_rates():
+    with zipfile.ZipFile(RAW / 'ecb/eurofxref-hist.zip') as z:
+        head, *lines = [x.split(',') for x in z.read(z.namelist()[0]).decode().splitlines() if x]
+    rows = [dict(day=dt.date.fromisoformat(r[0]), currency=c.strip(), rate=number(v)) for r in lines
+            for c, v in zip(head[1:], r[1:]) if c.strip() and number(v)]
+    CLEAN.mkdir(parents=True, exist_ok=True)
+    pq.write_table(pa.Table.from_pylist(rows, pa.schema([('day', D), ('currency', T), ('rate', F)])), CLEAN / 'rates.parquet')
+    db = duckdb.connect()
+    db.execute(f"copy (select * from read_csv('{(RAW / 'cpv/cpv_en.csv').as_posix()}', header=true)) to '{(CLEAN / 'cpv.parquet').as_posix()}'")
+    return len(rows)
+
+
 def newer(raw, stem):
     out = CLEAN / 'wins' / f'{stem}.parquet'
     return not out.exists() or out.stat().st_mtime < raw.stat().st_mtime
@@ -246,6 +308,10 @@ def run(again=False, log=print):
         for n in pool.map(clean_day, todo, chunksize=4):
             total += n
     log(f'eForms: {len(todo)} of {len(days)} days cleaned, {total} notices')
+    log(f'rates: {clean_rates()} rows')
+    snapshots = sorted((RAW / 'ted_api/open').glob('*/*.jsonl.gz'))
+    if snapshots:
+        log(f'open tenders: {clean_open(snapshots[-1])} from {snapshots[-1].name[:10]}')
     return len(todo), total
 
 

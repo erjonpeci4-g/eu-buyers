@@ -11,3 +11,6 @@ dbt/dbt_packages/
 logs/
 .user.yml
 models/
+dbt/target/
+dbt/logs/
+logs/

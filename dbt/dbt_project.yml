@@ -1,0 +1,14 @@
+name: eu_buyers
+version: "1.0"
+profile: eu_buyers
+model-paths: [models]
+test-paths: [tests]
+macro-paths: [macros]
+models:
+  eu_buyers:
+    staging: {+materialized: view}
+    middle: {+materialized: table}
+    publish: {+materialized: table}
+vars:
+  lake: "{{ env_var('EUBUYERS_LAKE', '../lake') }}"
+  since: "2020-01-01"      # the app looks at awards from here on; older years stay in the lake

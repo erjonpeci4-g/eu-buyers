@@ -1,0 +1,13 @@
+.venv*/
+lake/
+dist/
+__pycache__/
+*.pyc
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+.dagster/*
+!.dagster/dagster.yaml
+logs/
+.user.yml
+models/

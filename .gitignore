@@ -10,7 +10,7 @@ dbt/dbt_packages/
 !.dagster/dagster.yaml
 logs/
 .user.yml
-models/
+/models/
 dbt/target/
 dbt/logs/
 logs/

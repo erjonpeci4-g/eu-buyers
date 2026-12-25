@@ -1,0 +1,36 @@
+version: 2
+models:
+  - name: stg_notices
+    columns:
+      - {name: notice_id, data_tests: [unique, not_null]}
+      - {name: day, data_tests: [not_null]}
+      - {name: source, data_tests: [{accepted_values: {arguments: {values: [csv, eforms]}}}]}
+  - name: stg_wins
+    columns:
+      - {name: linked, data_tests: [{accepted_values: {arguments: {values: [given, single, lists, xml, unclear]}}}]}
+      - {name: notice_id, data_tests: [{relationships: {arguments: {to: ref('stg_notices'), field: notice_id}}}]}
+  - name: win_values
+    columns:
+      - {name: company, data_tests: [not_null]}
+      - {name: value_check, data_tests: [{accepted_values: {arguments: {values: [ok, missing, framework ceiling, placeholder, too large]}}}]}
+  - name: tenders
+    columns:
+      - {name: notice_id, data_tests: [unique, not_null]}
+      - {name: buyer, data_tests: [not_null]}
+  - name: p_buyers
+    columns:
+      - {name: id, data_tests: [unique, not_null]}
+      - {name: buyer, data_tests: [unique]}
+      - {name: country, data_tests: [not_null]}
+  - name: p_tenders
+    columns:
+      - {name: notice_id, data_tests: [unique]}
+      - {name: buyer, data_tests: [not_null, {relationships: {arguments: {to: ref('p_buyers'), field: id}}}]}
+  - name: p_wins_abroad
+    columns:
+      - {name: notice_id, data_tests: [{relationships: {arguments: {to: ref('p_tenders'), field: notice_id}}}]}
+      - {name: company_country, data_tests: [not_null]}
+  - name: p_open
+    columns:
+      - {name: notice_id, data_tests: [unique]}
+      - {name: deadline, data_tests: [not_null]}

@@ -67,8 +67,8 @@ def fetch_day(kind, day, again=False):
     """results: everything published that day. open: everything still open on that day, one snapshot.
     Returns the number of notices, or None if the day was already here."""
     path = file_for(kind, day)
-    if path.exists() and not again:
-        return None
+    if path.exists() and not again and (kind == 'open' or dt.date.fromtimestamp(path.stat().st_mtime) > day):
+        return None  # a day fetched on the day itself may still grow, so it is fetched once more later
     query = f'publication-date={day:%Y%m%d} AND {ONLY_EFORMS}' if kind == 'results' else STILL_OPEN.format(day)
     rows = list(pages(query, FIELDS[kind]))
     path.parent.mkdir(parents=True, exist_ok=True)

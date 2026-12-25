@@ -19,7 +19,8 @@ for kind, words in {
         FORMS.setdefault(w, kind)
 LONG = [(re.compile(p), r) for p, r in [
     (r'\bspolka z ograniczona odpowiedzialnoscia\b', 'spzoo'), (r'\bspolka akcyjna\b', 'sa'), (r'\bspolka jawna\b', 'spj'),
-    (r'\bspolka komandytowa\b', 'spk'), (r'\bsp z ?o ?o\b', 'spzoo'), (r'\bspol s ?r ?o\b', 'sro'), (r'\bs r o\b', 'sro'),
+    (r'\bspolka komandytowa\b', 'spk'), (r'\bsp(olka)? z ?o ?o\b', 'spzoo'), (r'\bsp(olka)? k(omandytowa)?\b', 'spk'), (r'\bsp(olka)? j\b', 'spj'),
+    (r'\bsh ?p ?k\b', 'shpk'), (r'\bspol s ?r ?o\b', 'sro'), (r'\bs r o\b', 'sro'),
     (r'\bsociedad anonima unipersonal\b', 'sau'), (r'\bsociedad anonima\b', 'sa'), (r'\bsociedad limitada( unipersonal)?\b', 'sl'),
     (r'\bs a u\b', 'sau'), (r'\bs l u\b', 'slu'), (r'\bs a\b', 'sa'), (r'\bs l\b', 'sl'), (r'\ba s\b', 'as'), (r'\bd o o\b', 'doo'),
     (r'\bd d\b', 'dd'), (r'\bs p a\b', 'spa'), (r'\bs r l\b', 'srl'), (r'\bb v\b', 'bv'), (r'\bn v\b', 'nv'), (r'\bz s\b', 'zs'),

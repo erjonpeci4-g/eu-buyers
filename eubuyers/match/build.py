@@ -240,6 +240,11 @@ def run(side, log=print):
         entity=(pl.lit('B-' if side == 'buyers' else 'W-') + pl.col('country').first().over('g') + '-' +
                 pl.struct(pl.col('core').first().over('g'), pl.col('k').first().over('g')).hash(1).cast(pl.String)),
         entity_name=pl.col('name').first().over('g')).sort('p')
+    # shown name: the spelling used most, with a small preference for short ones ("Rai" over "Rai - Direzione Acquisti/...")
+    shown = (df.join(p.select('p', 'entity'), on='p').group_by('entity', 'name').agg(pl.col('n').sum())
+             .with_columns(v=pl.col('n') / pl.col('name').str.len_chars().clip(25).cast(pl.Float64).sqrt())
+             .sort(['v', 'name'], descending=[True, False]).group_by('entity', maintain_order=True).agg(best=pl.col('name').first()))
+    p = p.join(shown, on='entity', how='left').with_columns(entity_name='best').drop('best').sort('p')
     MATCH.mkdir(parents=True, exist_ok=True)
     out = df.join(p.select('p', 'entity', 'entity_name'), on='p').select('country', 'name', 'town', 'national_id', 'entity', 'entity_name', 'n')
     out.write_parquet(MATCH / f'{side}.parquet')

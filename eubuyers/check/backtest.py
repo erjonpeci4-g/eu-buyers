@@ -28,7 +28,7 @@ def score(db, train, test, prior, how):
       s as (select past.*, coalesce(n2, 0) n2, coalesce(f2, 0) f2, {how.replace('PRIOR', str(prior))} as s
             from past join m using (div) join mc using (div, country) left join later using (buyer, div) where past.n >= {NEED})
       select *, row_number() over (partition by div order by s desc, n desc, buyer) as rk from s where n2 > 0""")
-    return db.execute(f'select sum(f2), sum(n2), count(*) from h where rk <= {LIST}').fetchone()
+    return db.execute(f'select sum(f2), sum(n2), count(*), sum((f2 > 0)::int) from h where rk <= {LIST}').fetchone()
 
 
 HOW = {
@@ -61,9 +61,9 @@ def run(log=print):
         where not eu_body and day between {b}""").fetchone()
     out = {'prior': prior, 'all_2026_tenders': {'abroad': every[0], 'tenders': every[1], 'share': every[0] / every[1]}}
     for name, how in HOW.items():
-        f, n, k = score(db, a, b, prior, how)
-        out[name] = {'buyers': k, 'abroad': int(f), 'tenders': int(n), 'share': round(f / n, 4), 'range': interval(db)}
-        log(f'{name:32} {k:5} buyers {n:7} tenders in 2026, abroad {f:6}  {f / n:.1%}  {out[name]["range"]}')
+        f, n, k, some = score(db, a, b, prior, how)
+        out[name] = {'buyers': k, 'bought_abroad_again': int(some), 'abroad': int(f), 'tenders': int(n), 'share': round(f / n, 4), 'range': interval(db)}
+        log(f'{name:32} {k:5} buyers {n:7} tenders in 2026, abroad {f:6}  {f / n:.1%}  {out[name]["range"]}  {some} buyers bought abroad')
     (HERE / 'data' / 'backtest.json').write_text(json.dumps(out, indent=1, default=float))
     return out
 

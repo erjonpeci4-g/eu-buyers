@@ -57,6 +57,7 @@ nav b{font-size:24px;letter-spacing:-.02em;margin-right:auto}
 .row{display:grid;grid-template-columns:minmax(230px,1.3fr) minmax(0,1.2fr) 230px 150px 84px;gap:4px 28px;align-items:center;width:100%;padding:15px 0;border-top:1px solid var(--line)}
 .row .name{font-size:19px;line-height:1.22;font-weight:600;overflow-wrap:anywhere}
 .row:hover .name{text-decoration:underline;text-underline-offset:4px}
+.only{display:none;font-style:normal}
 .row small,.small{font-size:15px;color:var(--soft);font-weight:400;display:block}
 .row big{font-size:25px;font-weight:600;white-space:nowrap;line-height:1.1}
 .top{border:0;padding:0 0 6px;color:var(--soft);font-size:15px}
@@ -77,7 +78,7 @@ td,th{padding:10px 18px 10px 0;border-top:1px solid var(--line);text-align:left;
 th{color:var(--soft);font-size:15px;border:0}
 .text{max-width:46em}.text p{margin-bottom:12px}
 @media(max-width:900px){
- .row{grid-template-columns:1fr auto;padding:16px 0}.row .marks{grid-column:1/-1;grid-row:2;margin:6px 0}.row .far{grid-column:1}.row .r2{grid-row:1;grid-column:2;text-align:right}
+ .row{grid-template-columns:minmax(0,1fr) 122px;gap:4px 16px;padding:16px 0}nav b{width:100%}.row .marks{grid-column:1/-1;grid-row:2;margin:6px 0}.row .far{grid-column:1}.row .far big{font-size:19px}.row .far small{display:inline;margin-left:8px}.row .far:last-child{grid-column:2;grid-row:3;text-align:right}.row .only{display:inline}.row .r2{grid-row:1;grid-column:2;text-align:right}
  .row.top{display:none}.item{grid-template-columns:1fr auto}.item>:nth-child(2){grid-column:1/-1;grid-row:1}.item .r{text-align:left}
  .demo{--h:44px;--w:3px;--g:3px}.say .main,.say label{width:100%;flex-basis:100%}.say label:first-child{flex-basis:auto}
  .scroll{overflow-x:auto}
@@ -149,7 +150,7 @@ async function sell(stem){
   ${x.rows.length?`<div class="row top"><span>Buyer</span><span>One mark per tender, newest on the right. <span class="abroad">Tall: went abroad</span></span><span>Went abroad</span><span>Usual value and bids</span><span>Open now</span></div>`:'<p>Try the wider line of business, or another country.</p>'}
   ${x.rows.map(b=>`<button class="row" data-go="#/buyer/${b.buyer}/${stem}"><span class="name">${esc(b.name)}<small>${esc([b.town,land(b.country)].filter(Boolean).join(', '))}</small></span>
    ${marks(b.strip)}<span class="r2"><big><span class="abroad">${b.f}</span> of ${b.n}</big><small>${(b.countries||[]).slice(0,3).map(land).join(', ')}</small></span>
-   <span class="far"><big>${b.eur?eur(b.eur):'not given'}</big><small>${b.bids?many(Math.round(b.bids),'bid'):'bids not given'}</small></span><span class="far"><big>${b.open||''}</big></span></button>`).join('')}
+   <span class="far"><big>${b.eur?eur(b.eur):'not given'}</big><small>${b.bids?many(Math.round(b.bids),'bid'):'bids not given'}</small></span><span class="far"><big>${b.open||''}${b.open?'<i class="only"> open now</i>':''}</big></span></button>`).join('')}
   ${x.rows.length&&x.rows[0].total>x.rows.length?`<p class="soft" style="margin-top:14px">The first ${x.rows.length} of ${num(x.rows[0].total)}. Choose a country to see others.</p>`:''}
   ${r?`<p class="note">${r[0]} <a href="${r[1]}" target="_blank" rel="noopener">Source</a></p>`:''}
   <p class="note">Only companies that bid from abroad under their own address are counted. A foreign company that bids through a local branch looks like a home company here.</p><div class="end"></div></div>`)
@@ -164,7 +165,7 @@ async function buyer(id,stem){
   <h1>${esc(b.name)}</h1><p>${esc([b.town,land(b.country)].filter(Boolean).join(', '))}${b.eu_body?'. An EU or international body, so most of its suppliers count as foreign':''}</p>
   <div style="--h:70px;--w:5px;--g:4px;margin-top:22px">${marks(s.strip)}</div>
   <div class="big"><div><b><span class="abroad">${s.f}</span> of ${s.n}</b>${stem?`tenders for ${esc(l)}`:'tenders'} went abroad</div>
-  <div><b>${s.small}</b>went to small companies abroad</div><div><b>${s.bids?Math.round(s.bids):'?'}</b>bids in a usual tender</div>${s.eur?`<div><b>${eur(s.eur)}</b>usual value per winner</div>`:''}</div>
+  <div><b>${s.small}</b>known to have gone to small companies abroad</div><div><b>${s.bids?Math.round(s.bids):'?'}</b>bids in a usual tender</div>${s.eur?`<div><b>${eur(s.eur)}</b>usual value per winner</div>`:''}</div>
   ${stem&&x.every.n>s.n?`<p style="margin-top:14px"><button class="link" data-go="#/buyer/${id}">See everything it bought: ${num(x.every.f)} of ${num(x.every.n)} went abroad</button></p>`:''}</div>
   <div class="wrap">${x.open.length?`<section><h2>Open now</h2>${x.open.map(tender).join('')}</section>`:''}
   <section><h2>${x.abroad.length?'Contracts that went abroad':'Nothing went abroad'}</h2>${x.abroad.length?'':`<p>None of these ${s.n} tenders went to a company in another country.</p>`}${x.abroad.map(contract).join('')}</section>

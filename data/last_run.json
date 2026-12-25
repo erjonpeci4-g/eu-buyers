@@ -1,0 +1,24 @@
+{
+ "started": "2026-12-25T20:35:45",
+ "seconds": {
+  "fetch": 215,
+  "clean": 28,
+  "match buyers": 68,
+  "match wins": 316,
+  "models and tests": 170,
+  "publish": 38
+ },
+ "not_reached": [],
+ "cleaned": {
+  "days": 1,
+  "notices": 0
+ },
+ "published": {
+  "p_buyers": 94138,
+  "p_tenders": 1914378,
+  "p_wins_abroad": 93778,
+  "p_open": 37380,
+  "p_cpv": 9454,
+  "names_hidden": 2969
+ }
+}

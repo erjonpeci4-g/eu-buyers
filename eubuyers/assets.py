@@ -6,6 +6,9 @@
 import datetime as dt
 import json
 import os
+import subprocess
+import sys
+from pathlib import Path
 
 import dagster as dg
 from dagster_dbt import DbtCliResource, DbtProject, dbt_assets
@@ -17,7 +20,9 @@ from .paths import HERE, LAKE
 
 os.environ.setdefault('EUBUYERS_LAKE', LAKE.as_posix())
 dbt = DbtProject(project_dir=HERE / 'dbt', profiles_dir=HERE / 'dbt')
-dbt.prepare_if_dev()
+DBT = str(Path(sys.executable).with_name('dbt.exe' if sys.platform == 'win32' else 'dbt'))
+if not dbt.manifest_path.exists():  # first use: dbt lists its models, so Dagster can show them
+    subprocess.run([DBT, 'parse', '--project-dir', str(HERE / 'dbt'), '--profiles-dir', str(HERE / 'dbt')], check=True)
 days = dg.DailyPartitionsDefinition(start_date='2023-10-02', end_offset=1)  # first eForms with winners
 years = dg.StaticPartitionsDefinition([str(y) for y in range(2018, 2024)])
 
@@ -96,4 +101,4 @@ defs = dg.Definitions(
     jobs=[daily], schedules=[dg.build_schedule_from_partitioned_job(
         dg.define_asset_job('fetch_yesterday', [raw_ted_results], partitions_def=days), hour_of_day=9),
         dg.ScheduleDefinition(job=daily, cron_schedule='30 9 * * 1-5')],
-    resources={'dbt_cli': DbtCliResource(project_dir=dbt)})
+    resources={'dbt_cli': DbtCliResource(project_dir=dbt, dbt_executable=DBT)})

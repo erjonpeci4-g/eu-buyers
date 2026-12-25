@@ -24,19 +24,27 @@ LIMITS = [
     'We see who won, not who tried. A buyer with nothing abroad may never have had a foreign bid.']
 
 
-FIRM = re.compile('compan|kompan|group|consult|institut|universit|agenc|cent(er|re|ar|rum)|servi|studio|syst|tech|media|solution|associa|hotel')
+# Parts of words that mark an organisation, in the main languages of the notices.
+FIRM = re.compile('compan|kompan|group|grupp|grupo|consult|conseil|institut|universi|agenc|agenz|agentur|cent(er|re|ar|rum|ro)|zentrum|servi|studi|syst|sistem'
+                  '|tech|techn|tehn|media|solution|soluc|associa|asocia|hotel|architect|architek|arkitekt|arquitec|engineer|ingenie|ingeni|industr|product|produkt'
+                  '|international|internacional|logist|pharma|farma|medic|medizin|health|clinic|klini|laborator|research|foundation|fondation|fundac|stiftung'
+                  '|energ|electr|elektr|software|digital|data|network|telecom|partner|consorti|konsorti|bank|insur|assur|versicher|recruit|school|academ|akadem'
+                  '|colleg|museum|govern|minist|council|kommun|transport|travel|marine|maritim|automat|robot|instrument|equipment|scientific|biotech|print|verlag'
+                  '|publish|design|construct|konstru|bau$|bau |maschin|freight|security|safety|aviation|aero|europe|deutschland|france|italia|espana|polska|nederland'
+                  '|austria|schweiz|switzerland|usa$|holding|trading|supplies|management|communicat|kommunikat|creativ|atelier|filiale|branch|oddzial|sucursal')
+PERSON = re.compile(r'\b(mr|mrs|ms|dr|dipl|mag|herr|frau|einzelunternehm\w*|freelance\w*|restaurat\w*|self employed|sole trader|osvc|ddg|jdg)\b')
 
 
 def people(db):
-    """Winner names that may belong to a private person: two to four words, no company form, no word that companies use."""
-    names = [r[0] for r in db.execute('select distinct company_name from p_wins_abroad where company_name is not null').fetchall()]
-    seen = {}
-    for (n,) in db.execute("select distinct company_name from win_values using sample 300000 rows (reservoir, 1)").fetchall():
-        if split_name(n)[1]:
-            for w in set(flat(n).split()):
-                seen[w] = seen.get(w, 0) + 1
-    return [n for n in names if not split_name(n)[1] and 2 <= len(flat(n).split()) <= 4 and not any(c.isdigit() for c in n)
-            and not FIRM.search(flat(n)) and all(seen.get(w, 0) < 40 for w in flat(n).split())]
+    """Winner names that may belong to a private person. A name is shown only when something marks a company: a legal form,
+    a digit, a single word, more than four words or a word that organisations use. Leaves out some companies too: that is the safe side."""
+    out = []
+    for (n,) in db.execute('select distinct company_name from p_wins_abroad where company_name is not null').fetchall():
+        words, form = flat(n).split(), split_name(n)[1]
+        plain = 2 <= len(words) <= 4 and not any(c.isdigit() for c in n) and not FIRM.search(flat(n))
+        if not form and (plain or PERSON.search(flat(n))):
+            out.append(n)
+    return sorted(out)
 
 
 def checks():

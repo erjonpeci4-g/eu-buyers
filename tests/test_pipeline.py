@@ -132,3 +132,14 @@ def test_xml_follows_lot_to_bidder_to_company():
            f'<efac:Organizations>{org("O2", "Heim AG", "DEU")}{org("O1", "Kos Sh.p.k.", "XKX")}{org("O3", "Not a winner", "FRA")}</efac:Organizations></x>')
     got = {r['name']: (r['country'], r['value'], r['lots']) for r in parse(xml.encode())}
     assert got == {'Kos Sh.p.k.': ('XK', 50.0, ['LOT-1']), 'Heim AG': ('DE', 70.0, ['LOT-2'])}
+
+
+def test_private_people_are_not_named():
+    import duckdb
+    from eubuyers.export import people
+    db = duckdb.connect()
+    db.execute("create table p_wins_abroad (company_name varchar)")
+    persons = ['Anna Example', 'Dr. Jan Example', 'Eva Maria Example', 'Max Example, MBA, Einzelunternehmer']
+    firms = ['Example Consulting', 'Example GmbH', 'EDISOFT', 'University of Example']
+    db.executemany('insert into p_wins_abroad values (?)', [[n] for n in persons + firms])
+    assert people(db) == sorted(persons)

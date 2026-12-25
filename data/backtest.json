@@ -7,52 +7,57 @@
  },
  "any buyer in the trade": {
   "buyers": 882,
+  "bought_abroad_again": 95,
   "abroad": 236,
   "tenders": 4228,
   "share": 0.0558,
   "range": [
-   0.0434,
-   0.0693
+   0.0435,
+   0.0695
   ]
  },
  "biggest buyers in the trade": {
   "buyers": 882,
+  "bought_abroad_again": 205,
   "abroad": 1142,
   "tenders": 32540,
   "share": 0.0351,
   "range": [
-   0.0269,
-   0.0448
+   0.0267,
+   0.0447
   ]
  },
  "best country in the trade": {
   "buyers": 882,
+  "bought_abroad_again": 300,
   "abroad": 1064,
   "tenders": 4864,
   "share": 0.2188,
   "range": [
-   0.1855,
-   0.2561
+   0.1857,
+   0.2553
   ]
  },
  "raw share abroad": {
   "buyers": 882,
+  "bought_abroad_again": 408,
   "abroad": 1191,
   "tenders": 4388,
   "share": 0.2714,
   "range": [
-   0.2249,
-   0.3199
+   0.2255,
+   0.3184
   ]
  },
  "our ranking": {
   "buyers": 882,
+  "bought_abroad_again": 420,
   "abroad": 1405,
   "tenders": 3881,
   "share": 0.362,
   "range": [
-   0.325,
-   0.3995
+   0.3243,
+   0.3994
   ]
  }
 }

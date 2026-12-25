@@ -13,4 +13,4 @@ with named as (
   where n.day >= '{{ var("since") }}'
 )
 select * exclude (result) from named
-qualify procedure_id is null or row_number() over (partition by result order by day desc, notice_id desc) = 1
+qualify procedure_id is null or row_number() over (partition by result order by day desc, notice_id desc, country, size, bids, currency, linked) = 1

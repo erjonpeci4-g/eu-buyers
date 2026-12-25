@@ -2,7 +2,7 @@
 
 python start.py
 
-First start: installs one Python package (DuckDB, about 25 MB) in this folder, then opens the page.
+First start: installs one Python package (DuckDB, 16 MB on Windows, up to 38 MB elsewhere) in this folder, then opens the page.
 The data is already in the folder, so it works without internet after that.
 """
 import subprocess, sys, threading, time, urllib.request, venv, webbrowser

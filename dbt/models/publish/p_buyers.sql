@@ -1,7 +1,7 @@
 -- Organisations the app can show. EU institutions are marked: for them "abroad" means little.
 with every as (
   select b.buyer, any_value(b.buyer_name) as name, count(distinct b.as_written) as spellings,
-    mode(n.country) as country, mode(s.town) as town,
+    mode(n.country order by n.country) as country, mode(s.town order by s.town) as town,
     avg((b.type in ('5', '5A', 'eu-ins-bod-ag', 'eu-int-org', 'int-org'))::int) > 0.5
       or regexp_matches(any_value(b.buyer_name), '(?i)^(the )?european (union|commission|parliament|council|court|central bank|investment|external|agency|centre|medicines|environment|training|space|defence|food|chemicals)')
       as eu_body

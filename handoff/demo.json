@@ -1,0 +1,4929 @@
+{
+ "note": "Real answers of the app and real measurements, 2026-12-25. Misses are included.",
+ "from": "XK",
+ "lines": {
+  "48": {
+   "buyers": {
+    "line": {
+     "stem": "48",
+     "label": "Software package and information systems",
+     "tenders": 37024,
+     "wider": null
+    },
+    "rows": [
+     {
+      "buyer": 70816,
+      "country": "LI",
+      "eu_body": false,
+      "n": 10,
+      "f": 9,
+      "small": 1,
+      "bids": 1.5,
+      "last": "2026-11-19",
+      "priced": 10,
+      "eur": 937681.5,
+      "strip": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "score": 0.8195054309489309,
+      "name": "Stabsstelle für staatliche Liegenschaften (SSL)",
+      "town": "Vaduz",
+      "countries": [
+       "CH",
+       "DE",
+       "IE"
+      ],
+      "open": 0,
+      "total": 542
+     },
+     {
+      "buyer": 32788,
+      "country": "EE",
+      "eu_body": false,
+      "n": 9,
+      "f": 9,
+      "small": 5,
+      "bids": 2.0,
+      "last": "2026-08-18",
+      "priced": 9,
+      "eur": 327261.0,
+      "strip": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "score": 0.8044114659886549,
+      "name": "E-riigi Akadeemia Sihtasutus",
+      "town": "Tallinn",
+      "countries": [
+       "LV",
+       "UA"
+      ],
+      "open": 2,
+      "total": 542
+     },
+     {
+      "buyer": 60274,
+      "country": "HR",
+      "eu_body": false,
+      "n": 9,
+      "f": 9,
+      "small": 5,
+      "bids": 1.0,
+      "last": "2025-02-18",
+      "priced": 4,
+      "eur": 159362.5,
+      "strip": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "score": 0.7735412700798778,
+      "name": "Nacionalna i sveučilišna knjižnica u Zagrebu",
+      "town": "Zagreb",
+      "countries": [
+       "DE",
+       "CH",
+       "US",
+       "GB",
+       "NL"
+      ],
+      "open": 0,
+      "total": 542
+     },
+     {
+      "buyer": 31883,
+      "country": "DK",
+      "eu_body": false,
+      "n": 18,
+      "f": 15,
+      "small": 6,
+      "bids": 17.0,
+      "last": "2026-10-01",
+      "priced": 17,
+      "eur": 572700.0,
+      "strip": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       0
+      ],
+      "score": 0.7533748959002086,
+      "name": "Staten og Kommunernes Indkøbsservice A/S",
+      "town": "Valby",
+      "countries": [
+       "SE",
+       "GB",
+       "NO",
+       "NL",
+       "SG"
+      ],
+      "open": 2,
+      "total": 542
+     },
+     {
+      "buyer": 62700,
+      "country": "IE",
+      "eu_body": false,
+      "n": 12,
+      "f": 10,
+      "small": 5,
+      "bids": 3.0,
+      "last": "2026-11-10",
+      "priced": 8,
+      "eur": 379009.0,
+      "strip": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "score": 0.7486462703708742,
+      "name": "Trinity College Dublin the University of Dublin",
+      "town": "Dublin",
+      "countries": [
+       "GB",
+       "US",
+       "CH",
+       "AU"
+      ],
+      "open": 0,
+      "total": 542
+     },
+     {
+      "buyer": 3076,
+      "country": "BE",
+      "eu_body": false,
+      "n": 5,
+      "f": 5,
+      "small": 1,
+      "bids": 1.0,
+      "last": "2026-05-29",
+      "priced": 4,
+      "eur": 444235.5,
+      "strip": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "score": 0.709530012388746,
+      "name": "Vrije Universiteit Brussel",
+      "town": "Brussel",
+      "countries": [
+       "DE",
+       "US",
+       "NL",
+       "IE"
+      ],
+      "open": 0,
+      "total": 542
+     },
+     {
+      "buyer": 4185,
+      "country": "BE",
+      "eu_body": false,
+      "n": 5,
+      "f": 5,
+      "small": 1,
+      "bids": 1.0,
+      "last": "2026-10-15",
+      "priced": 2,
+      "eur": 570272.5,
+      "strip": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "score": 0.709530012388746,
+      "name": "Universiteit Hasselt",
+      "town": "Hasselt",
+      "countries": [
+       "NL",
+       "CA",
+       "SE"
+      ],
+      "open": 0,
+      "total": 542
+     },
+     {
+      "buyer": 120,
+      "country": "AT",
+      "eu_body": false,
+      "n": 5,
+      "f": 5,
+      "small": 3,
+      "bids": 1.0,
+      "last": "2026-12-18",
+      "priced": 4,
+      "eur": 343604.5,
+      "strip": [
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "score": 0.7063343309166823,
+      "name": "Wirtschaftsuniversität Wien",
+      "town": "Wien",
+      "countries": [
+       "DE",
+       "NL",
+       "GB"
+      ],
+      "open": 0,
+      "total": 542
+     },
+     {
+      "buyer": 62405,
+      "country": "IE",
+      "eu_body": false,
+      "n": 12,
+      "f": 9,
+      "small": 1,
+      "bids": 1.0,
+      "last": "2026-03-31",
+      "priced": 5,
+      "eur": 73569.0,
+      "strip": [
+       0,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "score": 0.6819796037042074,
+      "name": "University of Galway",
+      "town": "Galway",
+      "countries": [
+       "GB",
+       "DE",
+       "US",
+       "AU",
+       "NL"
+      ],
+      "open": 0,
+      "total": 542
+     },
+     {
+      "buyer": 62212,
+      "country": "IE",
+      "eu_body": false,
+      "n": 12,
+      "f": 9,
+      "small": 2,
+      "bids": 3.0,
+      "last": "2025-09-18",
+      "priced": 11,
+      "eur": 49000.0,
+      "strip": [
+       1,
+       1,
+       0,
+       1,
+       0,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1
+      ],
+      "score": 0.6819796037042074,
+      "name": "University of Limerick",
+      "town": "Limerick",
+      "countries": [
+       "GB",
+       "DK",
+       "NL"
+      ],
+      "open": 0,
+      "total": 542
+     },
+     {
+      "buyer": 62866,
+      "country": "IE",
+      "eu_body": false,
+      "n": 19,
+      "f": 13,
+      "small": 3,
+      "bids": 3.0,
+      "last": "2026-09-03",
+      "priced": 19,
+      "eur": 289800.0,
+      "strip": [
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       1
+      ],
+      "score": 0.6468042752528688,
+      "name": "Education Procurement Service (EPS)",
+      "town": "Limerick",
+      "countries": [
+       "GB",
+       "NL",
+       "SE",
+       "CA"
+      ],
+      "open": 0,
+      "total": 542
+     },
+     {
+      "buyer": 62269,
+      "country": "IE",
+      "eu_body": false,
+      "n": 10,
+      "f": 7,
+      "small": 4,
+      "bids": 4.0,
+      "last": "2026-10-02",
+      "priced": 10,
+      "eur": 159500.0,
+      "strip": [
+       1,
+       0,
+       1,
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "score": 0.6330533888894702,
+      "name": "Office of Public Works (OPW)",
+      "town": "Trim",
+      "countries": [
+       "GB",
+       "US"
+      ],
+      "open": 0,
+      "total": 542
+     }
+    ],
+    "all": {
+     "tenders": 36938,
+     "abroad": 2313,
+     "buyers": 9611
+    },
+    "places": [
+     {
+      "country": "AT",
+      "n": 33
+     },
+     {
+      "country": "BE",
+      "n": 25
+     },
+     {
+      "country": "BG",
+      "n": 9
+     },
+     {
+      "country": "CH",
+      "n": 12
+     },
+     {
+      "country": "CY",
+      "n": 2
+     },
+     {
+      "country": "CZ",
+      "n": 25
+     },
+     {
+      "country": "DE",
+      "n": 135
+     },
+     {
+      "country": "DK",
+      "n": 3
+     },
+     {
+      "country": "EE",
+      "n": 15
+     },
+     {
+      "country": "ES",
+      "n": 30
+     },
+     {
+      "country": "FI",
+      "n": 15
+     },
+     {
+      "country": "FR",
+      "n": 10
+     },
+     {
+      "country": "GR",
+      "n": 6
+     },
+     {
+      "country": "HR",
+      "n": 12
+     },
+     {
+      "country": "HU",
+      "n": 8
+     },
+     {
+      "country": "IE",
+      "n": 20
+     },
+     {
+      "country": "IS",
+      "n": 1
+     },
+     {
+      "country": "IT",
+      "n": 9
+     },
+     {
+      "country": "LI",
+      "n": 1
+     },
+     {
+      "country": "LT",
+      "n": 30
+     },
+     {
+      "country": "LU",
+      "n": 5
+     },
+     {
+      "country": "LV",
+      "n": 7
+     },
+     {
+      "country": "MD",
+      "n": 1
+     },
+     {
+      "country": "MK",
+      "n": 1
+     },
+     {
+      "country": "MT",
+      "n": 2
+     },
+     {
+      "country": "NL",
+      "n": 29
+     },
+     {
+      "country": "NO",
+      "n": 6
+     },
+     {
+      "country": "PL",
+      "n": 34
+     },
+     {
+      "country": "PT",
+      "n": 6
+     },
+     {
+      "country": "RO",
+      "n": 9
+     },
+     {
+      "country": "SE",
+      "n": 17
+     },
+     {
+      "country": "SI",
+      "n": 15
+     },
+     {
+      "country": "SK",
+      "n": 9
+     }
+    ],
+    "home": {
+     "n": 0,
+     "buyers": 0,
+     "ever": 9
+    },
+    "open": 706
+   },
+   "open": {
+    "line": {
+     "stem": "48",
+     "label": "Software package and information systems",
+     "tenders": 37024,
+     "wider": null
+    },
+    "rows": [
+     {
+      "notice_id": "883887-2026",
+      "title": "Procurement of an Authorization Management System, a File Security Control Solution, and Servers (Moldova)",
+      "headline": "Estonia – Security software package – Procurement of an Authorization Management System, a File Security Control Solution, and Servers (Moldova)",
+      "buyer": 32788,
+      "buyer_name": "E-riigi Akadeemia Sihtasutus",
+      "country": "EE",
+      "town": "Tallinn",
+      "deadline": "2027-01-19",
+      "languages": [
+       "ENG",
+       "EST"
+      ],
+      "eur": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/883887-2026",
+      "n": 9,
+      "f": 9,
+      "score": 0.8044114659886549,
+      "total": 706
+     },
+     {
+      "notice_id": "893408-2026",
+      "title": "Veebirakenduste tulemüüri (WAF) tarkvaralahendus koos tootetoega",
+      "headline": "Estonia – Security software package – Veebirakenduste tulemüüri (WAF) tarkvaralahendus koos tootetoega",
+      "buyer": 32788,
+      "buyer_name": "E-riigi Akadeemia Sihtasutus",
+      "country": "EE",
+      "town": "Tallinn",
+      "deadline": "2027-01-26",
+      "languages": [
+       "EST"
+      ],
+      "eur": 2580000,
+      "url": "https://ted.europa.eu/en/notice/-/detail/893408-2026",
+      "n": 9,
+      "f": 9,
+      "score": 0.8044114659886549,
+      "total": 706
+     },
+     {
+      "notice_id": "540341-2026",
+      "title": "02.06 Standardsoftware (2026)",
+      "headline": "Denmark – Software package and information systems – 02.06 Standardsoftware (2026)",
+      "buyer": 31883,
+      "buyer_name": "Staten og Kommunernes Indkøbsservice A/S",
+      "country": "DK",
+      "town": "Valby",
+      "deadline": "2051-08-17",
+      "languages": [
+       "DAN",
+       "ENG"
+      ],
+      "eur": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/540341-2026",
+      "n": 18,
+      "f": 15,
+      "score": 0.7533748959002086,
+      "total": 706
+     },
+     {
+      "notice_id": "306606-2026",
+      "title": "02.03 Servere og storage (DIS)",
+      "headline": "Denmark – Servers – 02.03 Servere og storage (DIS)",
+      "buyer": 31883,
+      "buyer_name": "Staten og Kommunernes Indkøbsservice A/S",
+      "country": "DK",
+      "town": "Valby",
+      "deadline": "2051-08-31",
+      "languages": [
+       "DAN",
+       "ENG"
+      ],
+      "eur": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/306606-2026",
+      "n": 18,
+      "f": 15,
+      "score": 0.7533748959002086,
+      "total": 706
+     },
+     {
+      "notice_id": "881414-2026",
+      "title": "10184 Provision of CIÉ Legal Department Case Management System",
+      "headline": "Ireland – Software package and information systems – 10184 Provision of CIÉ Legal Department Case Management System",
+      "buyer": 62391,
+      "buyer_name": "Coras Iompair Eireann (CIE Utility)",
+      "country": "IE",
+      "town": "Dublin",
+      "deadline": "2027-01-28",
+      "languages": [
+       "ENG"
+      ],
+      "eur": 500000,
+      "url": "https://ted.europa.eu/en/notice/-/detail/881414-2026",
+      "n": 1,
+      "f": 1,
+      "score": 0.5574235138907782,
+      "total": 706
+     },
+     {
+      "notice_id": "841415-2026",
+      "title": "AI Fracture Detection Software",
+      "headline": "Finland – Software package and information systems – AI Fracture Detection Software",
+      "buyer": 39877,
+      "buyer_name": "HUS Group",
+      "country": "FI",
+      "town": "Vantaa",
+      "deadline": "2027-01-08",
+      "languages": [
+       "ENG"
+      ],
+      "eur": 750000,
+      "url": "https://ted.europa.eu/en/notice/-/detail/841415-2026",
+      "n": 3,
+      "f": 3,
+      "score": 0.5565293249439103,
+      "total": 706
+     },
+     {
+      "notice_id": "838225-2026",
+      "title": "HSM-seadmed koos tootetoega",
+      "headline": "Estonia – Network servers – HSM-seadmed koos tootetoega",
+      "buyer": 32582,
+      "buyer_name": "Siseministeeriumi infotehnoloogia- ja arenduskeskus",
+      "country": "EE",
+      "town": "Tallinn",
+      "deadline": "2027-01-05",
+      "languages": [
+       "EST"
+      ],
+      "eur": 200000,
+      "url": "https://ted.europa.eu/en/notice/-/detail/838225-2026",
+      "n": 28,
+      "f": 15,
+      "score": 0.5049334707052858,
+      "total": 706
+     },
+     {
+      "notice_id": "858426-2026",
+      "title": "Serveri ja tootetoe ostmine",
+      "headline": "Estonia – Servers – Serveri ja tootetoe ostmine",
+      "buyer": 32582,
+      "buyer_name": "Siseministeeriumi infotehnoloogia- ja arenduskeskus",
+      "country": "EE",
+      "town": "Tallinn",
+      "deadline": "2027-01-12",
+      "languages": [
+       "EST"
+      ],
+      "eur": 145000,
+      "url": "https://ted.europa.eu/en/notice/-/detail/858426-2026",
+      "n": 28,
+      "f": 15,
+      "score": 0.5049334707052858,
+      "total": 706
+     }
+    ],
+    "as_of": "2026-12-25"
+   },
+   "buyer": {
+    "buyer": {
+     "id": 70816,
+     "name": "Stabsstelle für staatliche Liegenschaften (SSL)",
+     "country": "LI",
+     "town": "Vaduz",
+     "eu_body": false,
+     "spellings": 7
+    },
+    "line": {
+     "stem": "48",
+     "label": "Software package and information systems",
+     "tenders": 37024,
+     "wider": null
+    },
+    "sum": {
+     "n": 10,
+     "f": 9,
+     "small": 1,
+     "bids": 1.5,
+     "eur": 937681.5,
+     "first": "2024-07-16",
+     "last": "2026-11-19",
+     "strip": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "every": {
+     "n": 227,
+     "f": 52
+    },
+    "abroad": [
+     {
+      "notice_id": "805025-2026",
+      "day": "2026-11-19",
+      "title": "Server inklusive Wartung und Support sowie Lizenzen und Dienstleistungen",
+      "cpv": 48820000,
+      "company_name": "Bechtle Schweiz AG",
+      "company_country": "CH",
+      "size": "small",
+      "eur": 16830866,
+      "value_check": "ok",
+      "bids": 4.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/805025-2026"
+     },
+     {
+      "notice_id": "794924-2026",
+      "day": "2026-11-16",
+      "title": "Autodesk-Nutzungsrechte",
+      "cpv": 48000000,
+      "company_name": "NTI Deutschland GmbH",
+      "company_country": "DE",
+      "size": "large",
+      "eur": 788890,
+      "value_check": "ok",
+      "bids": 1.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/794924-2026"
+     },
+     {
+      "notice_id": "438324-2026",
+      "day": "2026-06-25",
+      "title": "Prozessmanagement Software",
+      "cpv": 48000000,
+      "company_name": "GBTEC Software AG",
+      "company_country": "DE",
+      "size": null,
+      "eur": 547806,
+      "value_check": "ok",
+      "bids": 2.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/438324-2026"
+     },
+     {
+      "notice_id": "209479-2026",
+      "day": "2026-03-26",
+      "title": "Publikationssystem für Rechtsvorschriften",
+      "cpv": 48000000,
+      "company_name": "Sitrox AG",
+      "company_country": "CH",
+      "size": null,
+      "eur": 1924598,
+      "value_check": "ok",
+      "bids": 1.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/209479-2026"
+     },
+     {
+      "notice_id": "191234-2025",
+      "day": "2025-03-25",
+      "title": "Neue Fachapplikation APA für das Ausländer- und Passamt der Liechtensteinischen Landesverwaltung «APA-FA»",
+      "cpv": 48000000,
+      "company_name": "Mühlbauer ID Services GmbH",
+      "company_country": "DE",
+      "size": null,
+      "eur": 858109,
+      "value_check": "ok",
+      "bids": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/191234-2025"
+     },
+     {
+      "notice_id": "773853-2024",
+      "day": "2024-12-18",
+      "title": "M365 Template Engine",
+      "cpv": 48000000,
+      "company_name": "Online Consulting AG",
+      "company_country": "CH",
+      "size": null,
+      "eur": 483053,
+      "value_check": "ok",
+      "bids": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/773853-2024"
+     },
+     {
+      "notice_id": "769776-2024",
+      "day": "2024-12-16",
+      "title": "Digitales Langzeitarchiv (DLZA) inkl. digitaler Lesesaal",
+      "cpv": 48000000,
+      "company_name": null,
+      "company_country": "DE",
+      "size": null,
+      "eur": 723136,
+      "value_check": "ok",
+      "bids": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/769776-2024"
+     },
+     {
+      "notice_id": "664241-2024",
+      "day": "2024-10-31",
+      "title": "eHandelsregister",
+      "cpv": 48000000,
+      "company_name": "Enterprise Registry Solutions",
+      "company_country": "IE",
+      "size": null,
+      "eur": 6666224,
+      "value_check": "ok",
+      "bids": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/664241-2024"
+     },
+     {
+      "notice_id": "424788-2024",
+      "day": "2024-07-16",
+      "title": "Firewall and Security Management Tool",
+      "cpv": 48214000,
+      "company_name": "ensec AG",
+      "company_country": "CH",
+      "size": null,
+      "eur": 1017254,
+      "value_check": "ok",
+      "bids": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/424788-2024"
+     }
+    ],
+    "home": [
+     {
+      "notice_id": "191608-2025",
+      "day": "2025-03-25",
+      "cpv": 48000000,
+      "label": "Software package and information systems",
+      "bids": null,
+      "eur": 3346997
+     }
+    ],
+    "open": [
+     {
+      "notice_id": "847725-2026",
+      "title": "Schulzentrum Unterland II, Ruggell (SZU II) - BKP 903.3 Sportgeräte Sporthalle",
+      "headline": "Liechtenstein – Gymnasium equipment – Schulzentrum Unterland II, Ruggell (SZU II) - BKP 903.3 Sportgeräte Sporthalle",
+      "deadline": "2027-01-15",
+      "languages": [
+       "DEU"
+      ],
+      "eur": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/847725-2026",
+      "cpv": 37420000
+     },
+     {
+      "notice_id": "849427-2026",
+      "title": "Schulzentrum Unterland II, Ruggell (SZU II) - BKP 903.0 Sportgeräte Kraftraum",
+      "headline": "Liechtenstein – Fitness equipments – Schulzentrum Unterland II, Ruggell (SZU II) - BKP 903.0 Sportgeräte Kraftraum",
+      "deadline": "2027-01-15",
+      "languages": [
+       "DEU"
+      ],
+      "eur": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/849427-2026",
+      "cpv": 37440000
+     },
+     {
+      "notice_id": "850333-2026",
+      "title": "Schulzentrum Unterland II, Ruggell (SZU II) / BKP 278.0 Baureinigung",
+      "headline": "Liechtenstein – Building-cleaning services – Schulzentrum Unterland II, Ruggell (SZU II) / BKP 278.0 Baureinigung",
+      "deadline": "2027-01-15",
+      "languages": [
+       "DEU"
+      ],
+      "eur": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/850333-2026",
+      "cpv": 90911200
+     }
+    ]
+   }
+  },
+  "7934": {
+   "buyers": {
+    "line": {
+     "stem": "7934",
+     "label": "Advertising and marketing services",
+     "tenders": 11221,
+     "wider": {
+      "stem": "793",
+      "label": "Market and economic research; polling and statistics"
+     }
+    },
+    "rows": [
+     {
+      "buyer": 62405,
+      "country": "IE",
+      "eu_body": false,
+      "n": 19,
+      "f": 18,
+      "small": 8,
+      "bids": 8.5,
+      "last": "2025-01-23",
+      "priced": 17,
+      "eur": 46533.0,
+      "strip": [
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "score": 0.8479552657080748,
+      "name": "University of Galway",
+      "town": "Galway",
+      "countries": [
+       "GB",
+       "IN",
+       "CN",
+       "MY",
+       "NG"
+      ],
+      "open": 0,
+      "total": 64
+     },
+     {
+      "buyer": 4561,
+      "country": "BE",
+      "eu_body": false,
+      "n": 15,
+      "f": 14,
+      "small": 7,
+      "bids": 6.0,
+      "last": "2025-07-18",
+      "priced": 9,
+      "eur": 232330.0,
+      "strip": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "score": 0.7962186057463758,
+      "name": "European Travel Commission",
+      "town": "Brussels",
+      "countries": [
+       "US",
+       "CN",
+       "GB",
+       "CA",
+       "DE"
+      ],
+      "open": 0,
+      "total": 64
+     },
+     {
+      "buyer": 61947,
+      "country": "HU",
+      "eu_body": false,
+      "n": 13,
+      "f": 12,
+      "small": 11,
+      "bids": 1.0,
+      "last": "2024-04-15",
+      "priced": 13,
+      "eur": 180000.0,
+      "strip": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0
+      ],
+      "score": 0.7686314345440293,
+      "name": "CED Közép-európai Gazdaságfejlesztési Hálózat Nonprofit Korlátolt Felelősségű Társaság",
+      "town": "Budapest",
+      "countries": [
+       "SK",
+       "RO",
+       "UA",
+       "RS",
+       "HR"
+      ],
+      "open": 0,
+      "total": 64
+     },
+     {
+      "buyer": 1090,
+      "country": "AT",
+      "eu_body": false,
+      "n": 55,
+      "f": 43,
+      "small": 0,
+      "bids": 1.0,
+      "last": "2026-12-24",
+      "priced": 40,
+      "eur": 96319.0,
+      "strip": [
+       0,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       0,
+       1,
+       1,
+       1
+      ],
+      "score": 0.7492790391321194,
+      "name": "Österreich Werbung",
+      "town": "Wien",
+      "countries": [
+       "DE",
+       "IE",
+       "NL",
+       "CZ",
+       "GB"
+      ],
+      "open": 0,
+      "total": 64
+     },
+     {
+      "buyer": 53179,
+      "country": "FR",
+      "eu_body": false,
+      "n": 35,
+      "f": 27,
+      "small": 8,
+      "bids": 1.0,
+      "last": "2026-05-04",
+      "priced": 31,
+      "eur": 383000.0,
+      "strip": [
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "score": 0.7197482481962103,
+      "name": "INTERRHONE",
+      "town": "Avignon",
+      "countries": [
+       "US",
+       "CA",
+       "CN",
+       "GB",
+       "BE"
+      ],
+      "open": 0,
+      "total": 64
+     },
+     {
+      "buyer": 23746,
+      "country": "DE",
+      "eu_body": false,
+      "n": 20,
+      "f": 15,
+      "small": 10,
+      "bids": 2.0,
+      "last": "2026-11-04",
+      "priced": 1,
+      "eur": 600000.0,
+      "strip": [
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       0
+      ],
+      "score": 0.658126813407198,
+      "name": "Deutsches Weininstitut GmbH",
+      "town": "Bodenheim",
+      "countries": [
+       "US",
+       "SE",
+       "PL",
+       "GB",
+       "NO"
+      ],
+      "open": 0,
+      "total": 64
+     },
+     {
+      "buyer": 53481,
+      "country": "FR",
+      "eu_body": false,
+      "n": 9,
+      "f": 7,
+      "small": 3,
+      "bids": 3.0,
+      "last": "2025-01-08",
+      "priced": 9,
+      "eur": 244000.0,
+      "strip": [
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1
+      ],
+      "score": 0.6125361192879991,
+      "name": "cons interprofessionnel vins provence",
+      "town": "Les Arcs/Argens",
+      "countries": [
+       "GB",
+       "DE",
+       "HK",
+       "JP",
+       "US"
+      ],
+      "open": 2,
+      "total": 64
+     },
+     {
+      "buyer": 63262,
+      "country": "IE",
+      "eu_body": false,
+      "n": 13,
+      "f": 9,
+      "small": 6,
+      "bids": 3.5,
+      "last": "2026-08-18",
+      "priced": 12,
+      "eur": 640000.0,
+      "strip": [
+       0,
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0
+      ],
+      "score": 0.6034384903486028,
+      "name": "Bord Bia (Irish Food Board)",
+      "town": "Ballsbridge, Dublin 4",
+      "countries": [
+       "GB",
+       "FR",
+       "CN",
+       "ES",
+       "DE"
+      ],
+      "open": 1,
+      "total": 64
+     },
+     {
+      "buyer": 49799,
+      "country": "FR",
+      "eu_body": false,
+      "n": 8,
+      "f": 6,
+      "small": 5,
+      "bids": 10.0,
+      "last": "2026-10-19",
+      "priced": 8,
+      "eur": 215000.0,
+      "strip": [
+       1,
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      "score": 0.5773121301323626,
+      "name": "Comite Interprofessionnel Vin d'Alsace",
+      "town": "COLMAR",
+      "countries": [
+       "CA",
+       "TW",
+       "JP",
+       "GB",
+       "DE"
+      ],
+      "open": 0,
+      "total": 64
+     },
+     {
+      "buyer": 45368,
+      "country": "FR",
+      "eu_body": false,
+      "n": 50,
+      "f": 30,
+      "small": 15,
+      "bids": 3.0,
+      "last": "2026-11-26",
+      "priced": 48,
+      "eur": 270000.0,
+      "strip": [
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       0,
+       1,
+       1,
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       0,
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       0,
+       0,
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       1,
+       1
+      ],
+      "score": 0.5726496873859621,
+      "name": "CIVB",
+      "town": "BORDEAUX",
+      "countries": [
+       "US",
+       "HK",
+       "CN",
+       "JP",
+       "GB"
+      ],
+      "open": 6,
+      "total": 64
+     },
+     {
+      "buyer": 49461,
+      "country": "FR",
+      "eu_body": false,
+      "n": 15,
+      "f": 9,
+      "small": 8,
+      "bids": 2.5,
+      "last": "2026-06-10",
+      "priced": 14,
+      "eur": 338500.0,
+      "strip": [
+       0,
+       1,
+       0,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       1
+      ],
+      "score": 0.5194685239697772,
+      "name": "Inter Beaujolais",
+      "town": "VILLEFRANCHE SUR SAONE",
+      "countries": [
+       "HK",
+       "CA",
+       "US",
+       "JP"
+      ],
+      "open": 0,
+      "total": 64
+     },
+     {
+      "buyer": 71107,
+      "country": "LT",
+      "eu_body": false,
+      "n": 23,
+      "f": 13,
+      "small": 5,
+      "bids": 3.0,
+      "last": "2025-03-24",
+      "priced": 23,
+      "eur": 244975.0,
+      "strip": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0
+      ],
+      "score": 0.5098464636910683,
+      "name": "Viešoji įstaiga „Keliauk Lietuvoje“",
+      "town": "Vilnius",
+      "countries": [
+       "GB",
+       "IT",
+       "JP",
+       "DE",
+       "BE"
+      ],
+      "open": 0,
+      "total": 64
+     }
+    ],
+    "all": {
+     "tenders": 11125,
+     "abroad": 607,
+     "buyers": 3717
+    },
+    "places": [
+     {
+      "country": "AT",
+      "n": 3
+     },
+     {
+      "country": "BE",
+      "n": 3
+     },
+     {
+      "country": "BG",
+      "n": 2
+     },
+     {
+      "country": "CZ",
+      "n": 1
+     },
+     {
+      "country": "DE",
+      "n": 5
+     },
+     {
+      "country": "EE",
+      "n": 1
+     },
+     {
+      "country": "ES",
+      "n": 11
+     },
+     {
+      "country": "FI",
+      "n": 1
+     },
+     {
+      "country": "FR",
+      "n": 13
+     },
+     {
+      "country": "HU",
+      "n": 1
+     },
+     {
+      "country": "IE",
+      "n": 3
+     },
+     {
+      "country": "LT",
+      "n": 2
+     },
+     {
+      "country": "LV",
+      "n": 2
+     },
+     {
+      "country": "MT",
+      "n": 1
+     },
+     {
+      "country": "NL",
+      "n": 1
+     },
+     {
+      "country": "PL",
+      "n": 8
+     },
+     {
+      "country": "PT",
+      "n": 2
+     },
+     {
+      "country": "SE",
+      "n": 3
+     },
+     {
+      "country": "SI",
+      "n": 1
+     }
+    ],
+    "home": {
+     "n": 0,
+     "buyers": 0,
+     "ever": 9
+    },
+    "open": 179
+   },
+   "open": {
+    "line": {
+     "stem": "7934",
+     "label": "Advertising and marketing services",
+     "tenders": 11221,
+     "wider": {
+      "stem": "793",
+      "label": "Market and economic research; polling and statistics"
+     }
+    },
+    "rows": [
+     {
+      "notice_id": "828415-2026",
+      "title": "APPEL D'OFFRES 2027 - 2030 AGENCE DE COMMUNICATION",
+      "headline": "France – Marketing services – APPEL D'OFFRES 2027 - 2030 AGENCE DE COMMUNICATION",
+      "buyer": 53481,
+      "buyer_name": "cons interprofessionnel vins provence",
+      "country": "FR",
+      "town": "LES ARCS SUR ARGENS",
+      "deadline": "2026-12-28",
+      "languages": [
+       "FRA"
+      ],
+      "eur": 470000,
+      "url": "https://ted.europa.eu/en/notice/-/detail/828415-2026",
+      "n": 9,
+      "f": 7,
+      "score": 0.6125361192879991,
+      "total": 179
+     },
+     {
+      "notice_id": "893557-2026",
+      "title": "APPEL D'OFFRES 2027 - 2029 AGENCE MEDIA",
+      "headline": "France – Marketing services – APPEL D'OFFRES 2027 - 2029 AGENCE MEDIA",
+      "buyer": 53481,
+      "buyer_name": "cons interprofessionnel vins provence",
+      "country": "FR",
+      "town": "LES ARCS SUR ARGENS",
+      "deadline": "2027-01-20",
+      "languages": [
+       "FRA"
+      ],
+      "eur": 2970000,
+      "url": "https://ted.europa.eu/en/notice/-/detail/893557-2026",
+      "n": 9,
+      "f": 7,
+      "score": 0.6125361192879991,
+      "total": 179
+     },
+     {
+      "notice_id": "872331-2026",
+      "title": "The provision of a three-year Information and Promotional Campaign for EU GI spirits, with Irish Whiskey GI as the flagship product, in Japan and India",
+      "headline": "Ireland – Advertising campaign services – The provision of a three-year Information and Promotional Campaign for EU GI spirits, with Irish Whiskey GI as the flagship product, in Japan and India",
+      "buyer": 63262,
+      "buyer_name": "Bord Bia (Irish Food Board)",
+      "country": "IE",
+      "town": "Ballsbridge, Dublin 4",
+      "deadline": "2027-01-27",
+      "languages": [
+       "ENG"
+      ],
+      "eur": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/872331-2026",
+      "n": 13,
+      "f": 9,
+      "score": 0.6034384903486028,
+      "total": 179
+     },
+     {
+      "notice_id": "820409-2026",
+      "title": "BORDEAUX FETE LE VIN - Pavillon de l'Ecole du Vin de Bordeaux 2027-2029",
+      "headline": "France – Advertising and marketing services – BORDEAUX FETE LE VIN - Pavillon de l'Ecole du Vin de Bordeaux 2027-2029",
+      "buyer": 45368,
+      "buyer_name": "CIVB",
+      "country": "FR",
+      "town": "BORDEAUX",
+      "deadline": "2027-01-04",
+      "languages": [
+       "FRA"
+      ],
+      "eur": 660000,
+      "url": "https://ted.europa.eu/en/notice/-/detail/820409-2026",
+      "n": 50,
+      "f": 30,
+      "score": 0.5726496873859621,
+      "total": 179
+     },
+     {
+      "notice_id": "834771-2026",
+      "title": "PRESS RELATIONS SERVICES UNITED KINGDOM 2027-2029",
+      "headline": "France – Advertising and marketing services – PRESS RELATIONS SERVICES UNITED KINGDOM 2027-2029",
+      "buyer": 45368,
+      "buyer_name": "CIVB",
+      "country": "FR",
+      "town": "BORDEAUX",
+      "deadline": "2027-01-05",
+      "languages": [
+       "ENG",
+       "FRA"
+      ],
+      "eur": 430916,
+      "url": "https://ted.europa.eu/en/notice/-/detail/834771-2026",
+      "n": 50,
+      "f": 30,
+      "score": 0.5726496873859621,
+      "total": 179
+     },
+     {
+      "notice_id": "870577-2026",
+      "title": "Activation Trade Marketing Belgique 2027-2028",
+      "headline": "France – Advertising and marketing services – Activation Trade Marketing Belgique 2027-2028",
+      "buyer": 45368,
+      "buyer_name": "CIVB",
+      "country": "FR",
+      "town": "BORDEAUX",
+      "deadline": "2027-01-27",
+      "languages": [
+       "FRA"
+      ],
+      "eur": 630000,
+      "url": "https://ted.europa.eu/en/notice/-/detail/870577-2026",
+      "n": 50,
+      "f": 30,
+      "score": 0.5726496873859621,
+      "total": 179
+     },
+     {
+      "notice_id": "873480-2026",
+      "title": "MARKETING SERVICES UNITED KINGDOM 2027-2029",
+      "headline": "France – Advertising and marketing services – MARKETING SERVICES UNITED KINGDOM 2027-2029",
+      "buyer": 45368,
+      "buyer_name": "CIVB",
+      "country": "FR",
+      "town": "BORDEAUX",
+      "deadline": "2027-01-28",
+      "languages": [
+       "FRA"
+      ],
+      "eur": 947726,
+      "url": "https://ted.europa.eu/en/notice/-/detail/873480-2026",
+      "n": 50,
+      "f": 30,
+      "score": 0.5726496873859621,
+      "total": 179
+     },
+     {
+      "notice_id": "877541-2026",
+      "title": "SERVICES DE CONSEIL EN PUBLICITE pour les Vins de Bordeaux, FRANCE 2027-2029",
+      "headline": "France – Advertising and marketing services – SERVICES DE CONSEIL EN PUBLICITE pour les Vins de Bordeaux, FRANCE 2027-2029",
+      "buyer": 45368,
+      "buyer_name": "CIVB",
+      "country": "FR",
+      "town": "BORDEAUX",
+      "deadline": "2027-01-29",
+      "languages": [
+       "FRA"
+      ],
+      "eur": 1425000,
+      "url": "https://ted.europa.eu/en/notice/-/detail/877541-2026",
+      "n": 50,
+      "f": 30,
+      "score": 0.5726496873859621,
+      "total": 179
+     }
+    ],
+    "as_of": "2026-12-25"
+   },
+   "buyer": {
+    "buyer": {
+     "id": 62405,
+     "name": "University of Galway",
+     "country": "IE",
+     "town": "Galway",
+     "eu_body": false,
+     "spellings": 6
+    },
+    "line": {
+     "stem": "7934",
+     "label": "Advertising and marketing services",
+     "tenders": 11221,
+     "wider": {
+      "stem": "793",
+      "label": "Market and economic research; polling and statistics"
+     }
+    },
+    "sum": {
+     "n": 19,
+     "f": 18,
+     "small": 8,
+     "bids": 8.5,
+     "eur": 46533.0,
+     "first": "2022-05-06",
+     "last": "2025-01-23",
+     "strip": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "every": {
+     "n": 257,
+     "f": 112
+    },
+    "abroad": [
+     {
+      "notice_id": "605502-2023",
+      "day": "2023-10-04",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "Converge Edutech Private Limited",
+      "company_country": "IN",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 6.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/605502-2023"
+     },
+     {
+      "notice_id": "605502-2023",
+      "day": "2023-10-04",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "SmartA Consulting and Training Joint Stock Company",
+      "company_country": "VN",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 6.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/605502-2023"
+     },
+     {
+      "notice_id": "605502-2023",
+      "day": "2023-10-04",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "Uniserv Ltd",
+      "company_country": "KE",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 6.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/605502-2023"
+     },
+     {
+      "notice_id": "605502-2023",
+      "day": "2023-10-04",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "Unied Smart Study Centre Sdn Bhd (trading as AUG)",
+      "company_country": "MY",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 8.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/605502-2023"
+     },
+     {
+      "notice_id": "605502-2023",
+      "day": "2023-10-04",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "Global Reach (Aus) Pty Ltd",
+      "company_country": "AU",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 6.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/605502-2023"
+     },
+     {
+      "notice_id": "605502-2023",
+      "day": "2023-10-04",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "OH! Study Education Consulting Center Co., Ltd.",
+      "company_country": "TW",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 8.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/605502-2023"
+     },
+     {
+      "notice_id": "605976-2023",
+      "day": "2023-10-04",
+      "title": "Invitation to Tender for Internationalisation Representative in Provision of International Student Recruitment Services, North America and Canada",
+      "cpv": 79342200,
+      "company_name": "Cecilia Lopez Consultancy Services",
+      "company_country": "US",
+      "size": "small",
+      "eur": 46680,
+      "value_check": "ok",
+      "bids": 2.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/605976-2023"
+     },
+     {
+      "notice_id": "608653-2023",
+      "day": "2023-10-04",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "Sharz Borderless Study Consults",
+      "company_country": "UG",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 14.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/608653-2023"
+     },
+     {
+      "notice_id": "608653-2023",
+      "day": "2023-10-04",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "Expertos en Educación, S.A.",
+      "company_country": "CO",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 14.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/608653-2023"
+     },
+     {
+      "notice_id": "608653-2023",
+      "day": "2023-10-04",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "Beijing Bright Future International Management Consultants Co.,Ltd",
+      "company_country": "CN",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 14.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/608653-2023"
+     },
+     {
+      "notice_id": "608653-2023",
+      "day": "2023-10-04",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "KnN Consultants LLP",
+      "company_country": "IN",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 14.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/608653-2023"
+     },
+     {
+      "notice_id": "608653-2023",
+      "day": "2023-10-04",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "QS StudentApply Ltd",
+      "company_country": "GB",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 14.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/608653-2023"
+     },
+     {
+      "notice_id": "608653-2023",
+      "day": "2023-10-04",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "The Combine Company",
+      "company_country": "IN",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 14.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/608653-2023"
+     },
+     {
+      "notice_id": "608653-2023",
+      "day": "2023-10-04",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": null,
+      "company_country": "NG",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 14.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/608653-2023"
+     },
+     {
+      "notice_id": "608653-2023",
+      "day": "2023-10-04",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "HIMANSHU DEV EDUASSOCIATES",
+      "company_country": "IN",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 14.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/608653-2023"
+     },
+     {
+      "notice_id": "608653-2023",
+      "day": "2023-10-04",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "Financial Forensic Studies & Diagnostic Ltd",
+      "company_country": "NG",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 14.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/608653-2023"
+     },
+     {
+      "notice_id": "602838-2023",
+      "day": "2023-10-03",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "Hsin Fei International Co., Ltd",
+      "company_country": "TW",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 21.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/602838-2023"
+     },
+     {
+      "notice_id": "602838-2023",
+      "day": "2023-10-03",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "Unteched Private Limited",
+      "company_country": "IN",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 21.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/602838-2023"
+     },
+     {
+      "notice_id": "602838-2023",
+      "day": "2023-10-03",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "Astolinks Company Limited",
+      "company_country": "GH",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 21.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/602838-2023"
+     },
+     {
+      "notice_id": "602838-2023",
+      "day": "2023-10-03",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "Edvoy Educational Services Ltd.",
+      "company_country": "GB",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 21.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/602838-2023"
+     },
+     {
+      "notice_id": "602838-2023",
+      "day": "2023-10-03",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": null,
+      "company_country": "ZA",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 21.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/602838-2023"
+     },
+     {
+      "notice_id": "602838-2023",
+      "day": "2023-10-03",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "BUSLA FOR SERVICES AND CONSULTANCY",
+      "company_country": "AE",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 21.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/602838-2023"
+     },
+     {
+      "notice_id": "602838-2023",
+      "day": "2023-10-03",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "Collab International Inc.",
+      "company_country": "CA",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 21.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/602838-2023"
+     },
+     {
+      "notice_id": "602838-2023",
+      "day": "2023-10-03",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "Studyportals BV",
+      "company_country": "NL",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 21.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/602838-2023"
+     },
+     {
+      "notice_id": "602838-2023",
+      "day": "2023-10-03",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "Global Education Services Company Limited ( Trading name: GSE)",
+      "company_country": "VN",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 21.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/602838-2023"
+     },
+     {
+      "notice_id": "602838-2023",
+      "day": "2023-10-03",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "Winplus International",
+      "company_country": "CN",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 21.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/602838-2023"
+     },
+     {
+      "notice_id": "602838-2023",
+      "day": "2023-10-03",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "ALIFF OVERSEAS PVT LTD",
+      "company_country": "IN",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 21.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/602838-2023"
+     },
+     {
+      "notice_id": "602838-2023",
+      "day": "2023-10-03",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "Onebounce Study Abroad Consultants LLP",
+      "company_country": "IN",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 21.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/602838-2023"
+     },
+     {
+      "notice_id": "602838-2023",
+      "day": "2023-10-03",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "Visawebs",
+      "company_country": "IN",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 21.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/602838-2023"
+     },
+     {
+      "notice_id": "602838-2023",
+      "day": "2023-10-03",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "ISC EDUCATION JOINT STOCK COMPANY",
+      "company_country": "VN",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 21.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/602838-2023"
+     },
+     {
+      "notice_id": "602838-2023",
+      "day": "2023-10-03",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "CollegeConnect",
+      "company_country": "IN",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 21.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/602838-2023"
+     },
+     {
+      "notice_id": "602838-2023",
+      "day": "2023-10-03",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": null,
+      "company_country": "SA",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 21.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/602838-2023"
+     },
+     {
+      "notice_id": "602838-2023",
+      "day": "2023-10-03",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of University of Galway",
+      "cpv": 79342200,
+      "company_name": "Alfa Beta Institute Pvt. Ltd.",
+      "company_country": "NP",
+      "size": "small",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 21.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/602838-2023"
+     },
+     {
+      "notice_id": "37031-2023",
+      "day": "2023-01-16",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Kerry Collins Recruiting",
+      "company_country": "US",
+      "size": "large",
+      "eur": 282000,
+      "value_check": "ok",
+      "bids": 2.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/37031-2023"
+     },
+     {
+      "notice_id": "35089-2023",
+      "day": "2023-01-13",
+      "title": "Invitation to Tender for Internationalisation Representative in Provision of International Student Recruitment Services, Middle East",
+      "cpv": 79342200,
+      "company_name": "DNJS for services",
+      "company_country": "QA",
+      "size": "large",
+      "eur": 48624,
+      "value_check": "ok",
+      "bids": 5.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/35089-2023"
+     },
+     {
+      "notice_id": "30068-2023",
+      "day": "2023-01-12",
+      "title": "RFT - Invitation to Tender for Partnership Engagement Representative in Provision of International Student Recruitment Services Worldwide",
+      "cpv": 79342200,
+      "company_name": "J&P Brady Ltd",
+      "company_country": "GB",
+      "size": "large",
+      "eur": 17450,
+      "value_check": "ok",
+      "bids": 1.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/30068-2023"
+     },
+     {
+      "notice_id": "30803-2023",
+      "day": "2023-01-12",
+      "title": "Invitation to Tender Student Engagement Platform for Student Services",
+      "cpv": 79342200,
+      "company_name": "The Ambassador Platform Ltd",
+      "company_country": "GB",
+      "size": "large",
+      "eur": 60040,
+      "value_check": "ok",
+      "bids": 5.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/30803-2023"
+     },
+     {
+      "notice_id": "31402-2023",
+      "day": "2023-01-12",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Beijing YouFirst Education and Technology Co., Ltd",
+      "company_country": "CN",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 24.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/31402-2023"
+     },
+     {
+      "notice_id": "31402-2023",
+      "day": "2023-01-12",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "UOEC CONSULTANTS (OPC) PVT. LTD.",
+      "company_country": "IN",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 24.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/31402-2023"
+     },
+     {
+      "notice_id": "31402-2023",
+      "day": "2023-01-12",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Jinzhou Giant Oversea Studying Service Center",
+      "company_country": "CN",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 24.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/31402-2023"
+     },
+     {
+      "notice_id": "31402-2023",
+      "day": "2023-01-12",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "PT Asa Global Edukasi",
+      "company_country": "ID",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 24.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/31402-2023"
+     },
+     {
+      "notice_id": "31402-2023",
+      "day": "2023-01-12",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "High Times Education Wuhan Co., Ltd",
+      "company_country": "CN",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 24.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/31402-2023"
+     },
+     {
+      "notice_id": "31402-2023",
+      "day": "2023-01-12",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Australia Education Victoria Pty Ltd/TA: AECC Global",
+      "company_country": "AU",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 24.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/31402-2023"
+     },
+     {
+      "notice_id": "31402-2023",
+      "day": "2023-01-12",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "VASUDHAIVA KUTUMBAKAM LIMITED",
+      "company_country": "GB",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 24.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/31402-2023"
+     },
+     {
+      "notice_id": "31402-2023",
+      "day": "2023-01-12",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Applyboard Inc",
+      "company_country": "CA",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 24.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/31402-2023"
+     },
+     {
+      "notice_id": "31402-2023",
+      "day": "2023-01-12",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Global Education Alliance Limited",
+      "company_country": "HK",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 24.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/31402-2023"
+     },
+     {
+      "notice_id": "31402-2023",
+      "day": "2023-01-12",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Unifrog Education Limited",
+      "company_country": "GB",
+      "size": "large",
+      "eur": 3815,
+      "value_check": "ok",
+      "bids": 24.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/31402-2023"
+     },
+     {
+      "notice_id": "31402-2023",
+      "day": "2023-01-12",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Golden Arrow Overseas Consulting",
+      "company_country": "CN",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 24.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/31402-2023"
+     },
+     {
+      "notice_id": "31402-2023",
+      "day": "2023-01-12",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": null,
+      "company_country": "GB",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 24.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/31402-2023"
+     },
+     {
+      "notice_id": "31402-2023",
+      "day": "2023-01-12",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": null,
+      "company_country": "CA",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 24.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/31402-2023"
+     },
+     {
+      "notice_id": "31402-2023",
+      "day": "2023-01-12",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Al Ahlam Higher Education Services",
+      "company_country": "OM",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 24.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/31402-2023"
+     },
+     {
+      "notice_id": "31402-2023",
+      "day": "2023-01-12",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Imperial Educational Services - Pave",
+      "company_country": "NG",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 24.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/31402-2023"
+     },
+     {
+      "notice_id": "31402-2023",
+      "day": "2023-01-12",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Maryland Consultancy & Academy Pvt Ltd .",
+      "company_country": "LK",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 24.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/31402-2023"
+     },
+     {
+      "notice_id": "31402-2023",
+      "day": "2023-01-12",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Study Hub Student Advisory Sdn Bhd",
+      "company_country": "MY",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 24.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/31402-2023"
+     },
+     {
+      "notice_id": "31402-2023",
+      "day": "2023-01-12",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Baocheng Weier Group Co., Ltd.",
+      "company_country": "CN",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 24.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/31402-2023"
+     },
+     {
+      "notice_id": "31402-2023",
+      "day": "2023-01-12",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Abroad Education Consultants",
+      "company_country": "IN",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 24.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/31402-2023"
+     },
+     {
+      "notice_id": "31402-2023",
+      "day": "2023-01-12",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Beijing Aoji Education Consulting Co., Ltd.",
+      "company_country": "CN",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 24.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/31402-2023"
+     },
+     {
+      "notice_id": "31402-2023",
+      "day": "2023-01-12",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Eduworld Uluslararasi Hizmetler Yurtdisi Egitim Turizm Danismanlik Ter. ve Tic. Limited",
+      "company_country": "TR",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 24.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/31402-2023"
+     },
+     {
+      "notice_id": "31402-2023",
+      "day": "2023-01-12",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Vermilion Group Limited",
+      "company_country": "PT",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 24.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/31402-2023"
+     },
+     {
+      "notice_id": "31402-2023",
+      "day": "2023-01-12",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": null,
+      "company_country": "AE",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 24.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/31402-2023"
+     },
+     {
+      "notice_id": "26576-2023",
+      "day": "2023-01-11",
+      "title": "Invitation to Tender for Internationalisation Representative in Provision of International Student Recruitment Services in South Asia",
+      "cpv": 79342200,
+      "company_name": "A S Consultancy Services",
+      "company_country": "IN",
+      "size": "large",
+      "eur": 50000,
+      "value_check": "ok",
+      "bids": 11.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/26576-2023"
+     },
+     {
+      "notice_id": "26879-2023",
+      "day": "2023-01-11",
+      "title": "Invitation to Tender for Internationalisation Representative in Provision of International Student Recruitment Services, Latin America",
+      "cpv": 79342200,
+      "company_name": null,
+      "company_country": "MX",
+      "size": "large",
+      "eur": 41880,
+      "value_check": "ok",
+      "bids": 5.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/26879-2023"
+     },
+     {
+      "notice_id": "27007-2023",
+      "day": "2023-01-11",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Belford international",
+      "company_country": "IN",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 15.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/27007-2023"
+     },
+     {
+      "notice_id": "27007-2023",
+      "day": "2023-01-11",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "BRIDGEU",
+      "company_country": "GB",
+      "size": "large",
+      "eur": 30351,
+      "value_check": "ok",
+      "bids": 17.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/27007-2023"
+     },
+     {
+      "notice_id": "27007-2023",
+      "day": "2023-01-11",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": null,
+      "company_country": "TH",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 15.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/27007-2023"
+     },
+     {
+      "notice_id": "27007-2023",
+      "day": "2023-01-11",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Global Opportunities Private Limited",
+      "company_country": "IN",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 15.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/27007-2023"
+     },
+     {
+      "notice_id": "27007-2023",
+      "day": "2023-01-11",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Xiangfei Education Technology (Shenzhen) Co., ltd.",
+      "company_country": "CN",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 15.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/27007-2023"
+     },
+     {
+      "notice_id": "27007-2023",
+      "day": "2023-01-11",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Liu Cheng International Group Limited",
+      "company_country": "HK",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 15.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/27007-2023"
+     },
+     {
+      "notice_id": "27007-2023",
+      "day": "2023-01-11",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "International Learning Warehouse",
+      "company_country": "IN",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 15.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/27007-2023"
+     },
+     {
+      "notice_id": "27007-2023",
+      "day": "2023-01-11",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": null,
+      "company_country": "MY",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 15.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/27007-2023"
+     },
+     {
+      "notice_id": "27007-2023",
+      "day": "2023-01-11",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Study Me Pty Ltd",
+      "company_country": "AU",
+      "size": "large",
+      "eur": 25750,
+      "value_check": "ok",
+      "bids": 15.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/27007-2023"
+     },
+     {
+      "notice_id": "27007-2023",
+      "day": "2023-01-11",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Amber Education Holding Limited",
+      "company_country": "CN",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 15.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/27007-2023"
+     },
+     {
+      "notice_id": "27007-2023",
+      "day": "2023-01-11",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Beijing Yinggeli Educational Technology Co., Ltd.",
+      "company_country": "CN",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 15.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/27007-2023"
+     },
+     {
+      "notice_id": "27007-2023",
+      "day": "2023-01-11",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Craydel Inc",
+      "company_country": "US",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 15.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/27007-2023"
+     },
+     {
+      "notice_id": "27007-2023",
+      "day": "2023-01-11",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Yathapu Consulting Private Limited",
+      "company_country": "IN",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 15.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/27007-2023"
+     },
+     {
+      "notice_id": "27007-2023",
+      "day": "2023-01-11",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Akademiks Egitim Danismanlik Tic Ltd Sti",
+      "company_country": "TR",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 15.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/27007-2023"
+     },
+     {
+      "notice_id": "27007-2023",
+      "day": "2023-01-11",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "ONEDU YURTDISI EGITIM DANISMANLIGI LIMITED SIRKETI",
+      "company_country": "TR",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 15.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/27007-2023"
+     },
+     {
+      "notice_id": "28074-2023",
+      "day": "2023-01-11",
+      "title": "Invitation to Tender for Partnership Engagement Representative in  Provision of International Student Recruitment Services in East Asia  and South East Asia",
+      "cpv": 79342200,
+      "company_name": "Qi Consulting Ltd",
+      "company_country": "GB",
+      "size": "large",
+      "eur": 23267,
+      "value_check": "ok",
+      "bids": 13.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/28074-2023"
+     },
+     {
+      "notice_id": "28074-2023",
+      "day": "2023-01-11",
+      "title": "Invitation to Tender for Partnership Engagement Representative in  Provision of International Student Recruitment Services in East Asia  and South East Asia",
+      "cpv": 79342200,
+      "company_name": "IDEALEDU.LIMITED",
+      "company_country": "GB",
+      "size": "large",
+      "eur": 69800,
+      "value_check": "ok",
+      "bids": 13.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/28074-2023"
+     },
+     {
+      "notice_id": "598094-2022",
+      "day": "2022-10-25",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "International Placewell Consultants FZ-LLC",
+      "company_country": "AE",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 19.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/598094-2022"
+     },
+     {
+      "notice_id": "598094-2022",
+      "day": "2022-10-25",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "HECUK Limited",
+      "company_country": "GB",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 19.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/598094-2022"
+     },
+     {
+      "notice_id": "598094-2022",
+      "day": "2022-10-25",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Latino Australia Education SAS",
+      "company_country": "CO",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 19.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/598094-2022"
+     },
+     {
+      "notice_id": "598094-2022",
+      "day": "2022-10-25",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "IEG HONGKONG LIMITED",
+      "company_country": "CN",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 19.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/598094-2022"
+     },
+     {
+      "notice_id": "598094-2022",
+      "day": "2022-10-25",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": null,
+      "company_country": "NG",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 19.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/598094-2022"
+     },
+     {
+      "notice_id": "598094-2022",
+      "day": "2022-10-25",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Shanxi Dandelion Education Consulting Co,Ltd",
+      "company_country": "CN",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 19.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/598094-2022"
+     },
+     {
+      "notice_id": "598094-2022",
+      "day": "2022-10-25",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Study Options Ltd",
+      "company_country": "KE",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 19.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/598094-2022"
+     },
+     {
+      "notice_id": "598094-2022",
+      "day": "2022-10-25",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Idiomas Travel World S.L.",
+      "company_country": "ES",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 19.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/598094-2022"
+     },
+     {
+      "notice_id": "598094-2022",
+      "day": "2022-10-25",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Inquota Education Services (IES) Sdn Bhd",
+      "company_country": "MY",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 19.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/598094-2022"
+     },
+     {
+      "notice_id": "598094-2022",
+      "day": "2022-10-25",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "RECRUITNET CONSULTANCY SERVICES PVT LTD.",
+      "company_country": "IN",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 19.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/598094-2022"
+     },
+     {
+      "notice_id": "598094-2022",
+      "day": "2022-10-25",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "TRAVELMATE INTERCAMBIO & TURISMO FRANCHSIGING LTDA.",
+      "company_country": "BR",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 19.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/598094-2022"
+     },
+     {
+      "notice_id": "598094-2022",
+      "day": "2022-10-25",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Cialfo Pte Ltd",
+      "company_country": "MY",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 19.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/598094-2022"
+     },
+     {
+      "notice_id": "598094-2022",
+      "day": "2022-10-25",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": null,
+      "company_country": "MY",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 19.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/598094-2022"
+     },
+     {
+      "notice_id": "598094-2022",
+      "day": "2022-10-25",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": null,
+      "company_country": "IN",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 19.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/598094-2022"
+     },
+     {
+      "notice_id": "598094-2022",
+      "day": "2022-10-25",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Abroad Education Consultants",
+      "company_country": "IN",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 19.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/598094-2022"
+     },
+     {
+      "notice_id": "598094-2022",
+      "day": "2022-10-25",
+      "title": "Invitation to Tender for International Recruitment Services on behalf of NUI Galway",
+      "cpv": 79342200,
+      "company_name": "Envision Overseas Education Consultants LLP",
+      "company_country": "IN",
+      "size": "large",
+      "eur": 30000,
+      "value_check": "ok",
+      "bids": 19.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/598094-2022"
+     },
+     {
+      "notice_id": "319204-2022",
+      "day": "2022-06-09",
+      "title": "Media Placement Strategy, Media Planning and Media Buying Services for NUI Galway",
+      "cpv": 79340000,
+      "company_name": "Mammoth Design Consultants Ltd",
+      "company_country": "GB",
+      "size": "small",
+      "eur": null,
+      "value_check": "framework ceiling",
+      "bids": 1.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/319204-2022"
+     },
+     {
+      "notice_id": "251083-2022",
+      "day": "2022-05-06",
+      "title": "Invitation to Tender for Internationalisation Representative in Provision of International Student Recruitment Services in Malaysia, Indonesia, Vietnam, Singapore, Thailand & ROW",
+      "cpv": 79342200,
+      "company_name": "Orenda Consultancy & Services",
+      "company_country": "MY",
+      "size": "small",
+      "eur": 269040,
+      "value_check": "ok",
+      "bids": 5.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/251083-2022"
+     },
+     {
+      "notice_id": "251084-2022",
+      "day": "2022-05-06",
+      "title": "Invitation to Tender for Internationalisation Representative in Provision of International Student Recruitment Services in Territories: 13 India & 2 Pakistan & 18 Rest of World",
+      "cpv": 79342200,
+      "company_name": "Gresham Global Consultancy LLP",
+      "company_country": "IN",
+      "size": "small",
+      "eur": 325680,
+      "value_check": "ok",
+      "bids": 14.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/251084-2022"
+     },
+     {
+      "notice_id": "251085-2022",
+      "day": "2022-05-06",
+      "title": "Invitation to Tender for Internationalisation Representative in Provision of International Student Recruitment Services  in Territories: 16 Peoples Republic of China & 15 Hong Kong & 18 Rest of W",
+      "cpv": 79342200,
+      "company_name": "BEIJING CRANFIELD EDUCATION CONSULTANCY CO LTD",
+      "company_country": "CN",
+      "size": "small",
+      "eur": 260052,
+      "value_check": "ok",
+      "bids": 13.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/251085-2022"
+     }
+    ],
+    "home": [
+     {
+      "notice_id": "48913-2025",
+      "day": "2025-01-23",
+      "cpv": 79341400,
+      "label": "Advertising campaign services",
+      "bids": null,
+      "eur": null
+     }
+    ],
+    "open": [
+     {
+      "notice_id": "858277-2026",
+      "title": "CFT for the Provision of Student Attendance Records System and Associated Support and Maintenance Services for University of Galway",
+      "headline": "Ireland – System for recording attendance – CFT for the Provision of Student Attendance Records System and Associated Support and Maintenance Services for University of Galway",
+      "deadline": "2027-01-25",
+      "languages": [
+       "ENG"
+      ],
+      "eur": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/858277-2026",
+      "cpv": 31711310
+     },
+     {
+      "notice_id": "575100-2025",
+      "title": "Establishment of a Dynamic Purchasing System for International Student Recruitment Services across the a series of Regions",
+      "headline": "Ireland – Higher education services – Establishment of a Dynamic Purchasing System for International Student Recruitment Services across the a series of Regions",
+      "deadline": "2035-10-05",
+      "languages": [
+       "ENG"
+      ],
+      "eur": 60000000,
+      "url": "https://ted.europa.eu/en/notice/-/detail/575100-2025",
+      "cpv": 80300000
+     },
+     {
+      "notice_id": "232281-2026",
+      "title": "GALW/CMNHS1218/2025 - Clinical Trials Services Establishment of DPS for the delivery of Clinical Trial Service in 2 Lots",
+      "headline": "Ireland – Research and development services and related consultancy services – GALW/CMNHS1218/2025 - Clinical Trials Services Establishment of DPS for the delivery of Clinical Trial Service in 2 Lots",
+      "deadline": "2036-03-30",
+      "languages": [
+       "ENG"
+      ],
+      "eur": 5000000,
+      "url": "https://ted.europa.eu/en/notice/-/detail/232281-2026",
+      "cpv": 73000000
+     },
+     {
+      "notice_id": "269627-2026",
+      "title": "GALWCMNHS1173-2025 - Establishment of DPS for to appoint external Clinical Research Associates/study monitors that will deliver the monitoring element for the University of Galway",
+      "headline": "Ireland – Research and development services and related consultancy services – GALWCMNHS1173-2025 - Establishment of DPS for to appoint external Clinical Research Associates/study monitors that will deliver the monitoring element for the University of Galway",
+      "deadline": "2036-04-01",
+      "languages": [
+       "ENG"
+      ],
+      "eur": 2000000,
+      "url": "https://ted.europa.eu/en/notice/-/detail/269627-2026",
+      "cpv": 73000000
+     },
+     {
+      "notice_id": "158922-2026",
+      "title": "GALW/COSE1816/25 Establishment of Dynamic Purchasing Systems for the provision of 3D Printing Equipment and associated research services in 5 Lots.",
+      "headline": "Ireland – Printing machinery – GALW/COSE1816/25 Establishment of Dynamic Purchasing Systems for the provision of 3D Printing Equipment and associated research services in 5 Lots.",
+      "deadline": "2036-04-03",
+      "languages": [
+       "ENG"
+      ],
+      "eur": 10000000,
+      "url": "https://ted.europa.eu/en/notice/-/detail/158922-2026",
+      "cpv": 42991200
+     },
+     {
+      "notice_id": "743170-2026",
+      "title": "CMH1853-2026HealthTech for Commercialisation, Regulatory and Health Economics Advisory Services for the University of Galway, ARC Hub",
+      "headline": "Ireland – Research and development consultancy services – CMH1853-2026HealthTech for Commercialisation, Regulatory and Health Economics Advisory Services for the University of Galway, ARC Hub",
+      "deadline": "2036-10-23",
+      "languages": [
+       "ENG"
+      ],
+      "eur": 400000,
+      "url": "https://ted.europa.eu/en/notice/-/detail/743170-2026",
+      "cpv": 73200000
+     }
+    ]
+   }
+  },
+  "331": {
+   "buyers": {
+    "line": {
+     "stem": "331",
+     "label": "Medical equipments",
+     "tenders": 126219,
+     "wider": {
+      "stem": "33",
+      "label": "Medical equipments, pharmaceuticals and personal care products"
+     }
+    },
+    "rows": [
+     {
+      "buyer": 71570,
+      "country": "LU",
+      "eu_body": false,
+      "n": 11,
+      "f": 10,
+      "small": 6,
+      "bids": 3.0,
+      "last": "2026-11-30",
+      "priced": 6,
+      "eur": 770367.5,
+      "strip": [
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "score": 0.8094750275715692,
+      "name": "Fédération des Hôpitaux Luxembourgeois",
+      "town": "Bertrange",
+      "countries": [
+       "BE",
+       "FR"
+      ],
+      "open": 0,
+      "total": 874
+     },
+     {
+      "buyer": 23314,
+      "country": "DE",
+      "eu_body": false,
+      "n": 34,
+      "f": 25,
+      "small": 24,
+      "bids": 3.0,
+      "last": "2026-12-17",
+      "priced": 24,
+      "eur": 230080.5,
+      "strip": [
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       0
+      ],
+      "score": 0.679876707391489,
+      "name": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH",
+      "town": "Eschborn",
+      "countries": [
+       "AT",
+       "EG",
+       "NL",
+       "TN",
+       "TR"
+      ],
+      "open": 0,
+      "total": 874
+     },
+     {
+      "buyer": 62701,
+      "country": "IE",
+      "eu_body": false,
+      "n": 8,
+      "f": 6,
+      "small": 0,
+      "bids": 4.0,
+      "last": "2025-12-16",
+      "priced": 4,
+      "eur": 206000.0,
+      "strip": [
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1
+      ],
+      "score": 0.6498097650686803,
+      "name": "Mater Misericordiae University Hospital Ltd",
+      "town": "Dublin",
+      "countries": [
+       "GB",
+       "SE"
+      ],
+      "open": 0,
+      "total": 874
+     },
+     {
+      "buyer": 92092,
+      "country": "SI",
+      "eu_body": false,
+      "n": 34,
+      "f": 22,
+      "small": 11,
+      "bids": 1.0,
+      "last": "2026-12-16",
+      "priced": 29,
+      "eur": 277275.0,
+      "strip": [
+       0,
+       1,
+       0,
+       0,
+       0,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       1,
+       1,
+       0,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "score": 0.6035819101431504,
+      "name": "Zavod Republike Slovenije za transfuzijsko medicino",
+      "town": "Ljubljana",
+      "countries": [
+       "CH",
+       "AT",
+       "DE",
+       "CY",
+       "IE"
+      ],
+      "open": 0,
+      "total": 874
+     },
+     {
+      "buyer": 38823,
+      "country": "FI",
+      "eu_body": false,
+      "n": 11,
+      "f": 8,
+      "small": 3,
+      "bids": 2.0,
+      "last": "2026-09-28",
+      "priced": 5,
+      "eur": 290000.0,
+      "strip": [
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1
+      ],
+      "score": 0.5910844351051538,
+      "name": "Ålands Hälso- och Sjukvård",
+      "town": "Mariehamn",
+      "countries": [
+       "SE",
+       "DK"
+      ],
+      "open": 1,
+      "total": 874
+     },
+     {
+      "buyer": 62631,
+      "country": "IE",
+      "eu_body": false,
+      "n": 6,
+      "f": 4,
+      "small": 2,
+      "bids": 2.0,
+      "last": "2025-10-06",
+      "priced": 2,
+      "eur": 12523257.0,
+      "strip": [
+       1,
+       0,
+       1,
+       0,
+       1,
+       1
+      ],
+      "score": 0.5719897128617204,
+      "name": "University College Cork",
+      "town": "Cork",
+      "countries": [
+       "GB"
+      ],
+      "open": 1,
+      "total": 874
+     },
+     {
+      "buyer": 43292,
+      "country": "FR",
+      "eu_body": false,
+      "n": 5,
+      "f": 4,
+      "small": 2,
+      "bids": 1.5,
+      "last": "2025-01-10",
+      "priced": 5,
+      "eur": 249079.0,
+      "strip": [
+       1,
+       1,
+       0,
+       1,
+       1
+      ],
+      "score": 0.5421896215129327,
+      "name": "Université Grenoble Alpes",
+      "town": "Grenoble Cedex 9",
+      "countries": [
+       "GB",
+       "CA",
+       "RO"
+      ],
+      "open": 0,
+      "total": 874
+     },
+     {
+      "buyer": 1425,
+      "country": "AT",
+      "eu_body": false,
+      "n": 9,
+      "f": 6,
+      "small": 1,
+      "bids": 1.0,
+      "last": "2025-10-06",
+      "priced": 8,
+      "eur": 270381.5,
+      "strip": [
+       1,
+       1,
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      "score": 0.5369040883934121,
+      "name": "Johannes Kepler Universität Linz",
+      "town": "Linz",
+      "countries": [
+       "DE",
+       "US",
+       "CA",
+       "CZ"
+      ],
+      "open": 0,
+      "total": 874
+     },
+     {
+      "buyer": 62949,
+      "country": "IE",
+      "eu_body": false,
+      "n": 13,
+      "f": 7,
+      "small": 1,
+      "bids": 2.0,
+      "last": "2026-12-17",
+      "priced": 8,
+      "eur": 454290.0,
+      "strip": [
+       0,
+       0,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "score": 0.5092442134847177,
+      "name": "St Vincent's University Hospital",
+      "town": "Dublin",
+      "countries": [
+       "GB",
+       "DE"
+      ],
+      "open": 0,
+      "total": 874
+     },
+     {
+      "buyer": 11959,
+      "country": "CZ",
+      "eu_body": false,
+      "n": 25,
+      "f": 14,
+      "small": 11,
+      "bids": 2.0,
+      "last": "2026-10-02",
+      "priced": 20,
+      "eur": 26753.0,
+      "strip": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "score": 0.5019783001338948,
+      "name": "Ministerstvo práce a sociálních věcí",
+      "town": "Praha",
+      "countries": [
+       "SK",
+       "EE"
+      ],
+      "open": 0,
+      "total": 874
+     },
+     {
+      "buyer": 71889,
+      "country": "LV",
+      "eu_body": false,
+      "n": 8,
+      "f": 5,
+      "small": 5,
+      "bids": 1.0,
+      "last": "2026-10-16",
+      "priced": 8,
+      "eur": 6303.0,
+      "strip": [
+       0,
+       1,
+       1,
+       1,
+       0,
+       1,
+       0,
+       1
+      ],
+      "score": 0.48898680238627173,
+      "name": "Sociālās integrācijas valsts aģentūra",
+      "town": "Jūrmala",
+      "countries": [
+       "LT"
+      ],
+      "open": 0,
+      "total": 874
+     },
+     {
+      "buyer": 62700,
+      "country": "IE",
+      "eu_body": false,
+      "n": 14,
+      "f": 7,
+      "small": 6,
+      "bids": 1.5,
+      "last": "2026-09-02",
+      "priced": 14,
+      "eur": 77825.0,
+      "strip": [
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       1,
+       1,
+       0,
+       1,
+       1,
+       1
+      ],
+      "score": 0.4792886715150284,
+      "name": "Trinity College Dublin the University of Dublin",
+      "town": "Dublin",
+      "countries": [
+       "GB",
+       "DE",
+       "NL",
+       "RS"
+      ],
+      "open": 0,
+      "total": 874
+     }
+    ],
+    "all": {
+     "tenders": 126137,
+     "abroad": 5474,
+     "buyers": 6400
+    },
+    "places": [
+     {
+      "country": "AT",
+      "n": 19
+     },
+     {
+      "country": "BE",
+      "n": 38
+     },
+     {
+      "country": "BG",
+      "n": 5
+     },
+     {
+      "country": "CH",
+      "n": 4
+     },
+     {
+      "country": "CY",
+      "n": 4
+     },
+     {
+      "country": "CZ",
+      "n": 46
+     },
+     {
+      "country": "DE",
+      "n": 48
+     },
+     {
+      "country": "DK",
+      "n": 5
+     },
+     {
+      "country": "EE",
+      "n": 15
+     },
+     {
+      "country": "ES",
+      "n": 64
+     },
+     {
+      "country": "FI",
+      "n": 17
+     },
+     {
+      "country": "FR",
+      "n": 61
+     },
+     {
+      "country": "GR",
+      "n": 3
+     },
+     {
+      "country": "HR",
+      "n": 18
+     },
+     {
+      "country": "HU",
+      "n": 19
+     },
+     {
+      "country": "IE",
+      "n": 10
+     },
+     {
+      "country": "IS",
+      "n": 2
+     },
+     {
+      "country": "IT",
+      "n": 65
+     },
+     {
+      "country": "LT",
+      "n": 28
+     },
+     {
+      "country": "LU",
+      "n": 1
+     },
+     {
+      "country": "LV",
+      "n": 25
+     },
+     {
+      "country": "MT",
+      "n": 1
+     },
+     {
+      "country": "NL",
+      "n": 11
+     },
+     {
+      "country": "NO",
+      "n": 7
+     },
+     {
+      "country": "PL",
+      "n": 246
+     },
+     {
+      "country": "PT",
+      "n": 22
+     },
+     {
+      "country": "RO",
+      "n": 13
+     },
+     {
+      "country": "SE",
+      "n": 31
+     },
+     {
+      "country": "SI",
+      "n": 19
+     },
+     {
+      "country": "SK",
+      "n": 27
+     }
+    ],
+    "home": {
+     "n": 0,
+     "buyers": 0,
+     "ever": 9
+    },
+    "open": 1946
+   },
+   "open": {
+    "line": {
+     "stem": "331",
+     "label": "Medical equipments",
+     "tenders": 126219,
+     "wider": {
+      "stem": "33",
+      "label": "Medical equipments, pharmaceuticals and personal care products"
+     }
+    },
+    "rows": [
+     {
+      "notice_id": "866968-2026",
+      "title": "Contract related to the acquisition of a Magnetic Resonance Imaging (MRI) system for rodents and its maintenance during 4 years for the Animal facility of the Luxembourg Institute of Health",
+      "headline": "Luxembourg – Magnetic resonance imaging equipment – Contract related to the acquisition of a Magnetic Resonance Imaging (MRI) system for rodents and its maintenance during 4 years for the Animal facility of the Luxembourg Institute of Health",
+      "buyer": 71512,
+      "buyer_name": "Luxembourg Institute of Health",
+      "country": "LU",
+      "town": "Strassen",
+      "deadline": "2026-12-31",
+      "languages": [
+       "FRA"
+      ],
+      "eur": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/866968-2026",
+      "n": 4,
+      "f": 4,
+      "score": 0.7618071980002813,
+      "total": 1946
+     },
+     {
+      "notice_id": "898494-2026",
+      "title": "Upphandling av Dialysmaskiner och förbrukningsmaterial",
+      "headline": "Finland – Renal support devices – Upphandling av Dialysmaskiner och förbrukningsmaterial",
+      "buyer": 38823,
+      "buyer_name": "Ålands Hälso- och Sjukvård",
+      "country": "FI",
+      "town": "Mariehamn",
+      "deadline": "2027-01-30",
+      "languages": [
+       "SWE"
+      ],
+      "eur": 135000,
+      "url": "https://ted.europa.eu/en/notice/-/detail/898494-2026",
+      "n": 11,
+      "f": 8,
+      "score": 0.5910844351051538,
+      "total": 1946
+     },
+     {
+      "notice_id": "828197-2026",
+      "title": "Establishment of a single party framework for the supply of Dental Articulators and associated parts to Cork University Dental Hospital",
+      "headline": "Ireland – Dental and subspecialty instruments and devices – Establishment of a single party framework for the supply of Dental Articulators and associated parts to Cork University Dental Hospital",
+      "buyer": 62631,
+      "buyer_name": "University College Cork",
+      "country": "IE",
+      "town": "Cork",
+      "deadline": "2027-01-14",
+      "languages": [
+       "ENG"
+      ],
+      "eur": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/828197-2026",
+      "n": 6,
+      "f": 4,
+      "score": 0.5719897128617204,
+      "total": 1946
+     },
+     {
+      "notice_id": "830471-2026",
+      "title": "MSG-1 Zytostatika_VE6200-2 Materialiendurchreichen",
+      "headline": "Luxembourg – Sterilisation, disinfection and hygiene devices – MSG-1 Zytostatika_VE6200-2 Materialiendurchreichen",
+      "buyer": 71715,
+      "buyer_name": "Hôpitaux Robert Schuman S.A.",
+      "country": "LU",
+      "town": "Luxembourg",
+      "deadline": "2027-01-05",
+      "languages": [
+       "DEU"
+      ],
+      "eur": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/830471-2026",
+      "n": 2,
+      "f": 1,
+      "score": 0.4665300772003939,
+      "total": 1946
+     },
+     {
+      "notice_id": "895761-2026",
+      "title": "Inkontinenzprodukte",
+      "headline": "Austria – Medical consumables – Inkontinenzprodukte",
+      "buyer": 1113,
+      "buyer_name": "Auftraggeber sind die Republik Österreich (Bund), die Bundesbeschaffung GmbH sowie alle weiteren Auftraggeber gemäß der den Ausschreibungsunterlagen beiliegenden Kundenliste.",
+      "country": "AT",
+      "town": "Wien",
+      "deadline": "2027-02-09",
+      "languages": [
+       "DEU"
+      ],
+      "eur": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/895761-2026",
+      "n": 13,
+      "f": 7,
+      "score": 0.46517806629505903,
+      "total": 1946
+     },
+     {
+      "notice_id": "589469-2024",
+      "title": "Dynamiskt inköpssystem för undersökningsmöbler för ögonsjukvård.",
+      "headline": "Sweden – Medical furniture – Dynamiskt inköpssystem för undersökningsmöbler för ögonsjukvård.",
+      "buyer": 89942,
+      "buyer_name": "S:t Eriks Ögonsjukhus AB",
+      "country": "SE",
+      "town": "SOLNA",
+      "deadline": "2034-09-29",
+      "languages": [
+       "SWE"
+      ],
+      "eur": 8838216,
+      "url": "https://ted.europa.eu/en/notice/-/detail/589469-2024",
+      "n": 3,
+      "f": 2,
+      "score": 0.39083936945842074,
+      "total": 1946
+     },
+     {
+      "notice_id": "842855-2026",
+      "title": "Ght_BIO_2026-177_AOO_Acquisition De Laveurs De Sterilisation_CHAN",
+      "headline": "France – Sterilisation, disinfection and hygiene devices – Ght_BIO_2026-177_AOO_Acquisition De Laveurs De Sterilisation_CHAN",
+      "buyer": 49190,
+      "buyer_name": "CHU Saint-Étienne",
+      "country": "FR",
+      "town": "Saint Etienne",
+      "deadline": "2027-01-05",
+      "languages": [
+       "FRA"
+      ],
+      "eur": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/842855-2026",
+      "n": 32,
+      "f": 13,
+      "score": 0.3810719134886703,
+      "total": 1946
+     },
+     {
+      "notice_id": "775651-2026",
+      "title": "Long-Axial-Field-of-View-(LAFOV-)PET/CT-System",
+      "headline": "Germany – CT scanners – Long-Axial-Field-of-View-(LAFOV-)PET/CT-System",
+      "buyer": 25747,
+      "buyer_name": "Helmholtz-Zentrum Dresden-Rossendorf e.V.",
+      "country": "DE",
+      "town": "Dresden",
+      "deadline": "2027-01-26",
+      "languages": [
+       "DEU",
+       "ENG"
+      ],
+      "eur": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/775651-2026",
+      "n": 3,
+      "f": 2,
+      "score": 0.3592396955808485,
+      "total": 1946
+     }
+    ],
+    "as_of": "2026-12-25"
+   },
+   "buyer": {
+    "buyer": {
+     "id": 71570,
+     "name": "Fédération des Hôpitaux Luxembourgeois",
+     "country": "LU",
+     "town": "Bertrange",
+     "eu_body": false,
+     "spellings": 9
+    },
+    "line": {
+     "stem": "331",
+     "label": "Medical equipments",
+     "tenders": 126219,
+     "wider": {
+      "stem": "33",
+      "label": "Medical equipments, pharmaceuticals and personal care products"
+     }
+    },
+    "sum": {
+     "n": 11,
+     "f": 10,
+     "small": 6,
+     "bids": 3.0,
+     "eur": 770367.5,
+     "first": "2022-01-28",
+     "last": "2026-11-30",
+     "strip": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "every": {
+     "n": 48,
+     "f": 42
+    },
+    "abroad": [
+     {
+      "notice_id": "829984-2026",
+      "day": "2026-11-30",
+      "title": "Centrale d'achat FHL: fourniture de médicaments dérivés du plasma humain (DPLASM25).",
+      "cpv": 33141520,
+      "company_name": "OCTAPHARMA BENELUX",
+      "company_country": "BE",
+      "size": "small",
+      "eur": null,
+      "value_check": "missing",
+      "bids": 2.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/829984-2026"
+     },
+     {
+      "notice_id": "829984-2026",
+      "day": "2026-11-30",
+      "title": "Centrale d'achat FHL: fourniture de médicaments dérivés du plasma humain (DPLASM25).",
+      "cpv": 33141520,
+      "company_name": "CSL Behring NV",
+      "company_country": "BE",
+      "size": "large",
+      "eur": null,
+      "value_check": "missing",
+      "bids": 2.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/829984-2026"
+     },
+     {
+      "notice_id": "756840-2026",
+      "day": "2026-11-02",
+      "title": "Centrale d'achat FHL : Fourniture de dispositifs médicaux.",
+      "cpv": 33140000,
+      "company_name": null,
+      "company_country": "BE",
+      "size": "large",
+      "eur": null,
+      "value_check": "missing",
+      "bids": 3.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/756840-2026"
+     },
+     {
+      "notice_id": "756840-2026",
+      "day": "2026-11-02",
+      "title": "Centrale d'achat FHL : Fourniture de dispositifs médicaux.",
+      "cpv": 33140000,
+      "company_name": null,
+      "company_country": "BE",
+      "size": "large",
+      "eur": null,
+      "value_check": "missing",
+      "bids": 3.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/756840-2026"
+     },
+     {
+      "notice_id": "760070-2026",
+      "day": "2026-11-02",
+      "title": "Centrale d'achat FHL: fourniture de système clos pour préparation",
+      "cpv": 33140000,
+      "company_name": "Arega Pharma BV",
+      "company_country": "BE",
+      "size": "large",
+      "eur": 1467964,
+      "value_check": "ok",
+      "bids": 5.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/760070-2026"
+     },
+     {
+      "notice_id": "651988-2024",
+      "day": "2024-10-28",
+      "title": "Centrale d'achat FHL: fourniture de dispositifs médicaux divers.",
+      "cpv": 33140000,
+      "company_name": "N.V. PAUL HARTMANN S.A.",
+      "company_country": "BE",
+      "size": "small",
+      "eur": null,
+      "value_check": "missing",
+      "bids": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/651988-2024"
+     },
+     {
+      "notice_id": "651988-2024",
+      "day": "2024-10-28",
+      "title": "Centrale d'achat FHL: fourniture de dispositifs médicaux divers.",
+      "cpv": 33140000,
+      "company_name": null,
+      "company_country": "BE",
+      "size": "small",
+      "eur": null,
+      "value_check": "missing",
+      "bids": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/651988-2024"
+     },
+     {
+      "notice_id": "651988-2024",
+      "day": "2024-10-28",
+      "title": "Centrale d'achat FHL: fourniture de dispositifs médicaux divers.",
+      "cpv": 33140000,
+      "company_name": null,
+      "company_country": "BE",
+      "size": "small",
+      "eur": null,
+      "value_check": "missing",
+      "bids": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/651988-2024"
+     },
+     {
+      "notice_id": "652470-2024",
+      "day": "2024-10-28",
+      "title": "Fourniture de dispositifs médicaux divers à 6 établissements membres de la Fédération des Hôpitaux Luxembourgeois.",
+      "cpv": 33140000,
+      "company_name": "Nootens H. Nv",
+      "company_country": "BE",
+      "size": "small",
+      "eur": null,
+      "value_check": "missing",
+      "bids": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/652470-2024"
+     },
+     {
+      "notice_id": "652470-2024",
+      "day": "2024-10-28",
+      "title": "Fourniture de dispositifs médicaux divers à 6 établissements membres de la Fédération des Hôpitaux Luxembourgeois.",
+      "cpv": 33140000,
+      "company_name": "comepa",
+      "company_country": "FR",
+      "size": "small",
+      "eur": null,
+      "value_check": "missing",
+      "bids": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/652470-2024"
+     },
+     {
+      "notice_id": "652470-2024",
+      "day": "2024-10-28",
+      "title": "Fourniture de dispositifs médicaux divers à 6 établissements membres de la Fédération des Hôpitaux Luxembourgeois.",
+      "cpv": 33140000,
+      "company_name": null,
+      "company_country": "BE",
+      "size": "small",
+      "eur": null,
+      "value_check": "missing",
+      "bids": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/652470-2024"
+     },
+     {
+      "notice_id": "652470-2024",
+      "day": "2024-10-28",
+      "title": "Fourniture de dispositifs médicaux divers à 6 établissements membres de la Fédération des Hôpitaux Luxembourgeois.",
+      "cpv": 33140000,
+      "company_name": null,
+      "company_country": "BE",
+      "size": "large",
+      "eur": null,
+      "value_check": "missing",
+      "bids": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/652470-2024"
+     },
+     {
+      "notice_id": "652470-2024",
+      "day": "2024-10-28",
+      "title": "Fourniture de dispositifs médicaux divers à 6 établissements membres de la Fédération des Hôpitaux Luxembourgeois.",
+      "cpv": 33140000,
+      "company_name": null,
+      "company_country": "BE",
+      "size": "large",
+      "eur": null,
+      "value_check": "missing",
+      "bids": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/652470-2024"
+     },
+     {
+      "notice_id": "652470-2024",
+      "day": "2024-10-28",
+      "title": "Fourniture de dispositifs médicaux divers à 6 établissements membres de la Fédération des Hôpitaux Luxembourgeois.",
+      "cpv": 33140000,
+      "company_name": "Medline International Belgium",
+      "company_country": "BE",
+      "size": "small",
+      "eur": null,
+      "value_check": "missing",
+      "bids": null,
+      "url": "https://ted.europa.eu/en/notice/-/detail/652470-2024"
+     },
+     {
+      "notice_id": "629748-2023",
+      "day": "2023-10-13",
+      "title": "Fourniture de mammographes à 4 établissements membres de la Fédération des Hôpitaux Luxembourgeois",
+      "cpv": 33111650,
+      "company_name": "GE HEALTHCARE",
+      "company_country": "BE",
+      "size": "large",
+      "eur": 3401008,
+      "value_check": "ok",
+      "bids": 3.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/629748-2023"
+     },
+     {
+      "notice_id": "521651-2023",
+      "day": "2023-08-24",
+      "title": "Alèse absorbante pulpe",
+      "cpv": 33140000,
+      "company_name": "Lagae & Fils SRL",
+      "company_country": "BE",
+      "size": "small",
+      "eur": 242283,
+      "value_check": "ok",
+      "bids": 6.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/521651-2023"
+     },
+     {
+      "notice_id": "521651-2023",
+      "day": "2023-08-24",
+      "title": "Alèse absorbante pulpe",
+      "cpv": 33140000,
+      "company_name": "N.V. PAUL HARTMANN S.A.",
+      "company_country": "BE",
+      "size": "small",
+      "eur": 126269,
+      "value_check": "ok",
+      "bids": 5.5,
+      "url": "https://ted.europa.eu/en/notice/-/detail/521651-2023"
+     },
+     {
+      "notice_id": "521651-2023",
+      "day": "2023-08-24",
+      "title": "Alèse absorbante pulpe",
+      "cpv": 33140000,
+      "company_name": null,
+      "company_country": "BE",
+      "size": "small",
+      "eur": 380546,
+      "value_check": "ok",
+      "bids": 6.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/521651-2023"
+     },
+     {
+      "notice_id": "146375-2023",
+      "day": "2023-03-06",
+      "title": "Filtre antibactérien/antiviral échangeur chaleur humidité avec prise de capnométrie",
+      "cpv": 33140000,
+      "company_name": "Medline International Belgium S.P.R.L.",
+      "company_country": "BE",
+      "size": "small",
+      "eur": 49504,
+      "value_check": "ok",
+      "bids": 4.5,
+      "url": "https://ted.europa.eu/en/notice/-/detail/146375-2023"
+     },
+     {
+      "notice_id": "146375-2023",
+      "day": "2023-03-06",
+      "title": "Filtre antibactérien/antiviral échangeur chaleur humidité avec prise de capnométrie",
+      "cpv": 33140000,
+      "company_name": "Teleflex Medical bvba",
+      "company_country": "BE",
+      "size": "large",
+      "eur": 146937,
+      "value_check": "ok",
+      "bids": 3.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/146375-2023"
+     },
+     {
+      "notice_id": "146375-2023",
+      "day": "2023-03-06",
+      "title": "Filtre antibactérien/antiviral échangeur chaleur humidité avec prise de capnométrie",
+      "cpv": 33140000,
+      "company_name": "N.V. PAUL HARTMANN S.A.",
+      "company_country": "BE",
+      "size": "small",
+      "eur": 141890,
+      "value_check": "ok",
+      "bids": 4.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/146375-2023"
+     },
+     {
+      "notice_id": "146375-2023",
+      "day": "2023-03-06",
+      "title": "Filtre antibactérien/antiviral échangeur chaleur humidité avec prise de capnométrie",
+      "cpv": 33140000,
+      "company_name": null,
+      "company_country": "BE",
+      "size": "small",
+      "eur": 341572,
+      "value_check": "ok",
+      "bids": 1.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/146375-2023"
+     },
+     {
+      "notice_id": "146375-2023",
+      "day": "2023-03-06",
+      "title": "Filtre antibactérien/antiviral échangeur chaleur humidité avec prise de capnométrie",
+      "cpv": 33140000,
+      "company_name": "Hospithera",
+      "company_country": "BE",
+      "size": "small",
+      "eur": 401160,
+      "value_check": "ok",
+      "bids": 6.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/146375-2023"
+     },
+     {
+      "notice_id": "146375-2023",
+      "day": "2023-03-06",
+      "title": "Filtre antibactérien/antiviral échangeur chaleur humidité avec prise de capnométrie",
+      "cpv": 33140000,
+      "company_name": "Comepa Industries",
+      "company_country": "FR",
+      "size": "small",
+      "eur": 146301,
+      "value_check": "ok",
+      "bids": 2.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/146375-2023"
+     },
+     {
+      "notice_id": "146375-2023",
+      "day": "2023-03-06",
+      "title": "Filtre antibactérien/antiviral échangeur chaleur humidité avec prise de capnométrie",
+      "cpv": 33140000,
+      "company_name": null,
+      "company_country": "BE",
+      "size": "large",
+      "eur": 94029,
+      "value_check": "ok",
+      "bids": 4.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/146375-2023"
+     },
+     {
+      "notice_id": "148695-2023",
+      "day": "2023-03-06",
+      "title": "Fourniture de médicaments dérivés du plasma humain (albumines et immunoglobulines polyvalentes intraveineuses)",
+      "cpv": 33141520,
+      "company_name": "CSL Behring NV",
+      "company_country": "BE",
+      "size": "large",
+      "eur": null,
+      "value_check": "framework ceiling",
+      "bids": 2.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/148695-2023"
+     },
+     {
+      "notice_id": "57436-2022",
+      "day": "2022-01-28",
+      "title": "Aiguille hypodermique",
+      "cpv": 33140000,
+      "company_name": "Lagae & Fils SRL",
+      "company_country": "BE",
+      "size": "small",
+      "eur": 547842,
+      "value_check": "ok",
+      "bids": 5.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/57436-2022"
+     },
+     {
+      "notice_id": "57436-2022",
+      "day": "2022-01-28",
+      "title": "Aiguille hypodermique",
+      "cpv": 33140000,
+      "company_name": null,
+      "company_country": "BE",
+      "size": "small",
+      "eur": 506179,
+      "value_check": "ok",
+      "bids": 8.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/57436-2022"
+     },
+     {
+      "notice_id": "57436-2022",
+      "day": "2022-01-28",
+      "title": "Aiguille hypodermique",
+      "cpv": 33140000,
+      "company_name": "Teleflex Medical bvba",
+      "company_country": "BE",
+      "size": "large",
+      "eur": 40323,
+      "value_check": "ok",
+      "bids": 7.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/57436-2022"
+     },
+     {
+      "notice_id": "57436-2022",
+      "day": "2022-01-28",
+      "title": "Aiguille hypodermique",
+      "cpv": 33140000,
+      "company_name": "CairBelgium",
+      "company_country": "BE",
+      "size": "large",
+      "eur": 144873,
+      "value_check": "ok",
+      "bids": 6.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/57436-2022"
+     },
+     {
+      "notice_id": "57436-2022",
+      "day": "2022-01-28",
+      "title": "Aiguille hypodermique",
+      "cpv": 33140000,
+      "company_name": "LABORATOIRES LOHMANN RAUSCHER s.a.",
+      "company_country": "BE",
+      "size": "small",
+      "eur": 113127,
+      "value_check": "ok",
+      "bids": 4.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/57436-2022"
+     },
+     {
+      "notice_id": "57436-2022",
+      "day": "2022-01-28",
+      "title": "Aiguille hypodermique",
+      "cpv": 33140000,
+      "company_name": "Medline International Belgium S.P.R.L.",
+      "company_country": "BE",
+      "size": "small",
+      "eur": 2812119,
+      "value_check": "ok",
+      "bids": 5.0,
+      "url": "https://ted.europa.eu/en/notice/-/detail/57436-2022"
+     }
+    ],
+    "home": [
+     {
+      "notice_id": "756763-2026",
+      "day": "2026-11-02",
+      "cpv": 33162100,
+      "label": "Operating-theatre devices",
+      "bids": 3.0,
+      "eur": 1229320
+     }
+    ],
+    "open": []
+   }
+  }
+ },
+ "won_from_kosovo": {
+  "rows": [
+   {
+    "notice_id": "687528-2025",
+    "buyer": 90226,
+    "day": "2025-10-20",
+    "cpv": 79000000,
+    "title": "Experts in Delivering Impact in Peace, Security, and Development",
+    "company": "W-XK-11958890501512635423",
+    "company_name": "POLCON L.L.C.",
+    "company_country": "XK",
+    "size": "large",
+    "eur": null,
+    "value_check": "missing",
+    "bids": 61.0,
+    "linked": "xml",
+    "url": "https://ted.europa.eu/en/notice/-/detail/687528-2025",
+    "buyer_name": "Folke Bernadotteakademin",
+    "country": "SE",
+    "town": "Sandöverken",
+    "total": 9
+   },
+   {
+    "notice_id": "49026-2025",
+    "buyer": 31243,
+    "day": "2025-01-23",
+    "cpv": 72000000,
+    "title": "EEA/DIS/R0/24/009 - Corine Land Cover 2024",
+    "company": "W-XK-1407707237227734346",
+    "company_name": "Kosovo Environment Protection Agency",
+    "company_country": "XK",
+    "size": null,
+    "eur": 10000,
+    "value_check": "ok",
+    "bids": null,
+    "linked": "single",
+    "url": "https://ted.europa.eu/en/notice/-/detail/49026-2025",
+    "buyer_name": "European Environment Agency (EEA)",
+    "country": "DK",
+    "town": "Copenhagen",
+    "total": 9
+   },
+   {
+    "notice_id": "795828-2024",
+    "buyer": 72533,
+    "day": "2024-12-27",
+    "cpv": 72000000,
+    "title": "Establishment of Law Enforcement Record Management System",
+    "company": "W-XK-16943522505892770323",
+    "company_name": "KOSOVO LEGAL SERVICES COMPANY LLC",
+    "company_country": "XK",
+    "size": null,
+    "eur": null,
+    "value_check": "missing",
+    "bids": null,
+    "linked": "xml",
+    "url": "https://ted.europa.eu/en/notice/-/detail/795828-2024",
+    "buyer_name": "European Union, represented by the European Commission on behalf of and for the account of North Macedonia",
+    "country": "MK",
+    "town": "Skopje",
+    "total": 9
+   },
+   {
+    "notice_id": "117929-2024",
+    "buyer": 59546,
+    "day": "2024-02-26",
+    "cpv": 45211000,
+    "title": "Radovi nekonstrukcijske obnove s energetskom obnovom 201 obiteljske kuće oštećenih u potresu, Projekt Obnova obiteljskih kuća u vlasništvu RH na potresom pogođenim područjima, KK.12.1.1.01.0001",
+    "company": "W-XK-9686142085881199434",
+    "company_name": "\"PE-VLA-KU\" SH.P.K Dega ne Kosove",
+    "company_country": "XK",
+    "size": null,
+    "eur": null,
+    "value_check": "missing",
+    "bids": 4.0,
+    "linked": "xml",
+    "url": "https://ted.europa.eu/en/notice/-/detail/117929-2024",
+    "buyer_name": "MINISTARSTVO PROSTORNOGA UREĐENJA, GRADITELJSTVA I DRŽAVNE IMOVINE",
+    "country": "HR",
+    "town": "Grad Zagreb",
+    "total": 9
+   },
+   {
+    "notice_id": "29859-2023",
+    "buyer": 59368,
+    "day": "2023-01-12",
+    "cpv": 45000000,
+    "title": "Rekonstrukcija postojećeg objekta - nastavni centar Borongaj",
+    "company": "W-XK-9686142085881199434",
+    "company_name": "\"PE-VLA-KU\" SH.P.K Dega ne Kosove",
+    "company_country": "XK",
+    "size": "large",
+    "eur": 1858003,
+    "value_check": "ok",
+    "bids": 10.0,
+    "linked": "given",
+    "url": "https://ted.europa.eu/en/notice/-/detail/29859-2023",
+    "buyer_name": "Tehničko veleučilište u Zagrebu",
+    "country": "HR",
+    "town": "Zagreb",
+    "total": 9
+   },
+   {
+    "notice_id": "31371-2023",
+    "buyer": 61380,
+    "day": "2023-01-10",
+    "cpv": 32420000,
+    "title": "Supply of Network Equipment for AFRIPOL in Algiers",
+    "company": "W-XK-10551165948157043027",
+    "company_name": "NOVUS SH.P.K",
+    "company_country": "XK",
+    "size": "small",
+    "eur": 548863,
+    "value_check": "ok",
+    "bids": 4.0,
+    "linked": "given",
+    "url": "https://ted.europa.eu/en/notice/-/detail/31371-2023",
+    "buyer_name": "European Union Agency For Law Enforcement Training",
+    "country": "HU",
+    "town": "Budapest",
+    "total": 9
+   },
+   {
+    "notice_id": "516552-2022",
+    "buyer": 72497,
+    "day": "2022-09-16",
+    "cpv": 45000000,
+    "title": "Repairs and Rehabilitation of State Roads",
+    "company": "W-XK-14757562998651299299",
+    "company_name": "KOMPANIJA ESKAVATORI",
+    "company_country": "XK",
+    "size": "large",
+    "eur": null,
+    "value_check": "framework ceiling",
+    "bids": 5.0,
+    "linked": "given",
+    "url": "https://ted.europa.eu/en/notice/-/detail/516552-2022",
+    "buyer_name": "Public Entreprise for State Roads — Skopje",
+    "country": "MK",
+    "town": "Skopje",
+    "total": 9
+   },
+   {
+    "notice_id": "393164-2022",
+    "buyer": 72560,
+    "day": "2022-07-14",
+    "cpv": 50000000,
+    "title": "UPGRADE OF VEHICLE FOR ADJUSTMENT OF TURNOUTS",
+    "company": "W-XK-16440436784252070721",
+    "company_name": "DDP Systems Sh.P.K.",
+    "company_country": "XK",
+    "size": "large",
+    "eur": 486729,
+    "value_check": "ok",
+    "bids": 1.0,
+    "linked": "given",
+    "url": "https://ted.europa.eu/en/notice/-/detail/393164-2022",
+    "buyer_name": "Public Enterprise for Railway Infrastructure Railways of Republic of Norh Macedonia-Skopje",
+    "country": "MK",
+    "town": "Skopje",
+    "total": 9
+   },
+   {
+    "notice_id": "288097-2021",
+    "buyer": 3816,
+    "day": "2021-06-04",
+    "cpv": 71356200,
+    "title": "Support to Basic and Upper Secondary Education",
+    "company": "W-XK-16943522505892770323",
+    "company_name": "KOSOVO LEGAL SERVICES COMPANY LLC",
+    "company_country": "XK",
+    "size": "large",
+    "eur": 2901300,
+    "value_check": "ok",
+    "bids": 6.0,
+    "linked": "given",
+    "url": "https://ted.europa.eu/en/notice/-/detail/288097-2021",
+    "buyer_name": "European Union, represented by the European Commission",
+    "country": "BE",
+    "town": "Brussels",
+    "total": 9
+   }
+  ]
+ },
+ "backtest": {
+  "prior": 3,
+  "all_2026_tenders": {
+   "abroad": 11780,
+   "tenders": 325772,
+   "share": 0.03616025932247093
+  },
+  "any buyer in the trade": {
+   "buyers": 882,
+   "bought_abroad_again": 95,
+   "abroad": 236,
+   "tenders": 4228,
+   "share": 0.0558,
+   "range": [
+    0.0435,
+    0.0695
+   ]
+  },
+  "biggest buyers in the trade": {
+   "buyers": 882,
+   "bought_abroad_again": 205,
+   "abroad": 1142,
+   "tenders": 32540,
+   "share": 0.0351,
+   "range": [
+    0.0267,
+    0.0447
+   ]
+  },
+  "best country in the trade": {
+   "buyers": 882,
+   "bought_abroad_again": 300,
+   "abroad": 1064,
+   "tenders": 4864,
+   "share": 0.2188,
+   "range": [
+    0.1857,
+    0.2553
+   ]
+  },
+  "raw share abroad": {
+   "buyers": 882,
+   "bought_abroad_again": 408,
+   "abroad": 1191,
+   "tenders": 4388,
+   "share": 0.2714,
+   "range": [
+    0.2255,
+    0.3184
+   ]
+  },
+  "our ranking": {
+   "buyers": 882,
+   "bought_abroad_again": 420,
+   "abroad": 1405,
+   "tenders": 3881,
+   "share": 0.362,
+   "range": [
+    0.3243,
+    0.3994
+   ]
+  }
+ },
+ "finding": {
+  "buyers": 85061,
+  "tenders": 1827375,
+  "abroad": 62487,
+  "share_abroad": 0.03419495177508722,
+  "never": 73067,
+  "never_share": 0.8589953092486569,
+  "half_comes_from": 649,
+  "half_share_of_buyers": 0.00762981860076886,
+  "those_buyers_share_of_all_tenders": 0.17390245570832477,
+  "buyers_with_100_tenders": 3623,
+  "of_those_never": 1031
+ },
+ "matching_test": {
+  "buyers": {
+   "pairs": 150,
+   "not_found": 0,
+   "same spelling": {
+    "precision": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "recall": [
+     0.291,
+     0.153,
+     0.425
+    ],
+    "f1": [
+     0.45,
+     0.265,
+     0.597
+    ]
+   },
+   "same spelling or number": {
+    "precision": [
+     0.929,
+     0.848,
+     0.985
+    ],
+    "recall": [
+     0.473,
+     0.339,
+     0.596
+    ],
+    "f1": [
+     0.627,
+     0.491,
+     0.733
+    ]
+   },
+   "ours": {
+    "precision": [
+     0.903,
+     0.817,
+     0.97
+    ],
+    "recall": [
+     0.749,
+     0.633,
+     0.86
+    ],
+    "f1": [
+     0.819,
+     0.732,
+     0.89
+    ]
+   },
+   "mistakes": [
+    "missed: High Speed Two (HS2) Ltd [birmingham] / High Speed Two (HS2) Limited (and in addition the Contracting Bodies listed in VI.3 below) [birmingham]",
+    "joined wrongly: KYSTERI [kuopio] / Pohjois-Savon sairaanhoitopiirin kuntayhtymä [kuopio]",
+    "joined wrongly: Azienda Ospedaliero Universitaria di Parma in qualità di Azienda Capofila dell’Unione d’Acquisto fra le Aziende dell’Area Vasta Emilia Nord e Area Vasta Emilia Centro [parma] / Azienda USL di Parma in qualità di Azienda Capofila dell’Unione d’Acquisto fra le Aziende dell’Area Vasta Emilia Nord [parma]",
+    "joined wrongly: Stadtwerke Bad Oldesloe, Eigenbetrieb der Stadt Bad Oldesloe [bad oldesloe] / Stadtwerke Bad Oldesloe Grundstücks-GmbH & Co.KG [bad oldesloe]",
+    "missed: La Région de Bruxelles-Capitale [bruxelles] / Région de Bruxelles-Capitale, Service public régional de Bruxelles, Bruxelles Mobilité, direction stratégie [bruxelles]",
+    "joined wrongly: Centrum Informatyki Statystycznej [warszawa] / Główny Urząd Statystyczny, al. Niepodległości 208, 00-925 Warszawa, w imieniu i na rzecz którego działa: Centrum Informatyki Statystycznej [warszawa]",
+    "missed: MRMP-I/A - Algemene Directie Material Resources - Divisie Overheidsopdrachten - Sectie Infrastructuur - Ondersectie Verwerving [evere] / MRMP-C/A - Algemene Directie Material Resources - Divisie Overheidsopdrachten - Sectie CIS - Ondersectie Verwerving [evere]",
+    "missed: Commune de Doué-en-Anjou [doue en anjou] / Ville de Doué-en-Anjou [doue en anjou]",
+    "missed: KKomenda Wojewódzka Państwowej Straży Pożarnej w Białymstoku [bialystok] / Komenda Wojewódzka Państwowej Straży Pożarnej w Białymstoku [bialystok]",
+    "missed: EFSA [parma] / EFSA — Autorité européenne de sécurité des aliments [parme]",
+    "missed: Klinikum St. Marien Amberg Anstalt des öffentlichen Rechts der Stadt Amberg [amberg] / Klinikum St. Marien Anstalt des öffentlichen Rechts der Stadt Amberg [amberg]",
+    "missed: Ředitelství silnic a dálnic ČR [hradec kralove] / Ředitelství silnic a dálnic ČR [praha]",
+    "missed: Personal Injuries Assessment Board [dublin] / Personal Injuries Assessment Board [tallaght]",
+    "missed: Große Kreisstadt Giengen an der Brenz [giengen an der brenz] / Stadt Giengen an der Brenz [giengen]",
+    "joined wrongly: Miasto Józefów – Miejskie Przedszkole nr 1 [jozefow] / Miasto Józefów – Szkoła Podstawowa nr 1 [jozefow]",
+    "missed: ZWT Accelerator GmbH, Auenbruggerplatz 2, 8036 Graz vertreten durch die Bundesimmobiliengesellschaft mbH. [graz] / ZWT Accellerator GmbH [graz]",
+    "missed: Stadt Lörrach [lorrach] / Stadt Lörrach, Stadtwerke [lorrach]",
+    "missed: CCAS de Lomme [lomme] / centre communal d''action sociale (Ccas) de Lomme [lomme]",
+    "missed: Direção-Geral da Política da Justiça [lisboa] / Direção-Geral da Política de Justiça [lisboa]",
+    "joined wrongly: Magistrat der Stadt Flörsheim am Main [florsheim am main] / Stadt Florstadt [florstadt]",
+    "missed: ccas de Châtillon [chatillon] / centre Communal d''action Social (Ccas) de Châtillon [chatillon]",
+    "missed: Eksploatator Sp. z o. o. [rotmanka] / \"Eksploatator\" Sp. z o.o. [rotmanka]",
+    "joined wrongly: Gemeente Dordrecht | Bedrijfsvoering Drechtsteden [dordrecht] / De gemeenten Alblasserdam, Dordrecht, Hardinxveld-Giessendam, Hendrik-Ido-Ambacht, Papendrecht, Sliedrecht en Zwijndrecht. [dordrecht]",
+    "joined wrongly: Blackpool Borough Council [blackpool] / Blackpool Coastal Housing [blackpool]",
+    "missed: EESC HEC Paris [jouy en josas] / HEC [jouy en josas]",
+    "missed: Regierungspräsidium Tübingen, Referat 42 [tubingen] / Regierungspräsidium Tübingen, Referat 44 [tubingen]",
+    "missed: CNRS Délégation Alpes [grenoble] / CNRS — Délégation Occitanie Ouest [toulouse]",
+    "missed: Stadt Brühl [bruhl] / Stadt Brühl - Zentrale Vergabestelle [bruhl]"
+   ]
+  },
+  "wins": {
+   "pairs": 150,
+   "not_found": 0,
+   "same spelling": {
+    "precision": [
+     0.8,
+     0.5,
+     1.0
+    ],
+    "recall": [
+     0.352,
+     0.167,
+     0.503
+    ],
+    "f1": [
+     0.489,
+     0.255,
+     0.646
+    ]
+   },
+   "same spelling or number": {
+    "precision": [
+     0.733,
+     0.505,
+     0.897
+    ],
+    "recall": [
+     0.436,
+     0.261,
+     0.58
+    ],
+    "f1": [
+     0.547,
+     0.351,
+     0.682
+    ]
+   },
+   "ours": {
+    "precision": [
+     0.899,
+     0.818,
+     0.955
+    ],
+    "recall": [
+     0.644,
+     0.497,
+     0.794
+    ],
+    "f1": [
+     0.751,
+     0.629,
+     0.849
+    ]
+   },
+   "mistakes": [
+    "joined wrongly: Bialmed Sp. z o.o. [lublin] / FULL-MED Jakub Sidorowicz [lublin]",
+    "missed: EP-P Sp. z o. o., Sp. k., ul. Lipowa 1c, 55-200 Oława [olawa] / EP-P Sp. z o.o. S. k., adres: Lipowa 1c, 55-200 Oława [olawa]",
+    "missed: BIO EEL S.R.L. [bucuresti] / BIOEEL [bucuresti]",
+    "joined wrongly: Merck Sharp & Dohme, Lda. [] / Merck Sharp & Dohme de España, S. A. []",
+    "joined wrongly: GUY LOSSEAU FERME DU CHATEAU [rochefort] / Sotraplant Travaux Routiers S.A. [rochefort]",
+    "missed: INSIDE ΙΑΤΡΙΚΕΣ ΤΕΧΝΟΛΟΓΙΕΣ Μ.ΙΚΕ [athina] / Inside Μονοπρόσωπη Ι.Κ.Ε. [athina]",
+    "joined wrongly: Caraivan Bogdan-Cornel Expert Evaluator [zarnesti] / S.C. Citadelle Expert S.R.L. [zarnesti]",
+    "missed: Livanova France SAS [clamart] / Livanova France SAS — Microport [clamart]",
+    "missed: BIOMERIEUX ΕΛΛΑΣ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ ΕΙΣΑΓΩΓΗΣ ΕΜΠΟΡΙΑΣ ΚΑΙ ΔΙΑΝΟΜΗΣ ΙΑΤΡΙΚΩΝ ΚΑΙ ΔΙΑΓΝΩΣΤΙΚΩΝ ΠΡΟΪΟΝΤΩΝ [chalandri attikis] / Biomerieux Ελλάς Α.Ε. Εισαγωγή Εμπορία και Διανομή Ιατρικών και Διαγνωστικών Προϊόντων [chalandri attikis]",
+    "missed: EHTP [saint leonard] / EHTP [sautron]",
+    "missed: PLURIELS NORMANDIE [mont saint aignan] / pluriels normandie [dieppe]",
+    "joined wrongly: Maxto sp. z o.o. [modlniczka] / Maxto Spółka z ograniczoną odpowiedzialnością S.K.A. [modlniczka]",
+    "missed: Dussmann Service srl (82 % — mandatario RTI) con sede in via San Gregorio 55, 20124 Milano — CF e.P. IVA: 00124140211 [milano] / Dussmann Service srl – PI: 00124140211 [milano]",
+    "missed: \"DIASORIN Poland sp. z o.o. 02-231 Warszawa ul. Jutrzenki 137a\" [warszawa] / DiaSorin Poland sp. z o.o. Ul. Jutrzenki 137 02-231 Warszawa [warszawa]",
+    "missed: smed [carnoux en provence] / SMED étanchéité [carnoux en provence]",
+    "missed: Sancilio [molfetta] / SANCILIO di SANCILIO FRANCESCO, sede legale in Molfetta (BA), Piazza M. di Savoia 26 [molfetta ba]",
+    "joined wrongly: GSF PLUTON [valenciennes] / VITASERVICES [valenciennes]",
+    "missed: BET BOULARD [bretteville sur odon] / Bet Boulard [le mans]",
+    "joined wrongly: DIMMS control s.r.l. [vimodrone mi] / SOCOTEC ITALIA S.r.l. (impresa singola) [lainate mi]",
+    "joined wrongly: BECONCEPT Sp. z o.o. [gdynia] / Smartco, Wojciech Orlik [gdynia]",
+    "missed: Konsorcjum firm: OPA-ROW Sp. z o.o.- lider [rybnik] / OPA-ROW Sp. z o.o. uczesnik [rybnik]",
+    "missed: cabinet De Courtage Frand Et Associes / Monceau [strasbourg] / Monceau via Cabinet Frand et associés [strasbourg]",
+    "joined wrongly: EURAS [pitesti] / NOMA ROOF EXPERT [pitesti]",
+    "joined wrongly: Expertkyl AB [goteborg] / Hansson & Jakobsson Storkök AB [goteborg]",
+    "missed: ARCUS Bauplanungsgesellschaft GmbH [cottbus] / Arcus Planung- und Beratungsgesellschaft mbH [de]",
+    "missed: Caldic France [cournon d auvergne] / CALDIC FRANCE [roissy charles de gaulle]",
+    "missed: CAP TP [saint martin du bois] / CAP TP [st martin du bois]",
+    "joined wrongly: MV-Jäähdytys Oy [vantaa] / Vakkakylmä Oy [vantaa]",
+    "missed: Lider Konsorcjum: Trakt Sp. z o.o. [gliwice] / Partner konsorcjum – Trakt Sp. z o.o. [katowice]",
+    "joined wrongly: Televic NV [izegem] / TELEVIC EDUCATION SA [izegem]",
+    "joined wrongly: Talenter [utrecht] / Wyzer BV [utrecht]",
+    "missed: 360 Maker [villeurbanne] / 360maker [villeurbanne]"
+   ]
+  }
+ }
+}

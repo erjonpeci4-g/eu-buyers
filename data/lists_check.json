@@ -1,0 +1,26 @@
+{
+ "2023": {
+  "checked": 255,
+  "countries_right": 255,
+  "wrong": 0,
+  "unclear": 45
+ },
+ "2024": {
+  "checked": 297,
+  "countries_right": 297,
+  "wrong": 0,
+  "unclear": 3
+ },
+ "2025": {
+  "checked": 300,
+  "countries_right": 300,
+  "wrong": 0,
+  "unclear": 0
+ },
+ "2026": {
+  "checked": 300,
+  "countries_right": 300,
+  "wrong": 0,
+  "unclear": 0
+ }
+}

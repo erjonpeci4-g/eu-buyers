@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EU Buyers</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23bfdcef'/><path stroke='%2314264a' stroke-width='3' d='M6 14v11M12 14v11M24 14v11'/><path stroke='%23d3135f' stroke-width='4' d='M18 5v20'/></svg>">
+<style>
+@font-face{font-family:Familjen;src:url(fonts/FamiljenGrotesk.ttf);font-weight:400 700;font-display:block}
+:root{--sheet:#bfdcef;--fold:#a9cce4;--paper:#f4f9fc;--ink:#14264a;--soft:#4b5d7e;--line:#cbdbe7;--abroad:#d3135f}
+*{box-sizing:border-box;margin:0}
+body{background:var(--paper);color:var(--ink);font:17px/1.5 Familjen,"Segoe UI",system-ui,sans-serif}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0;text-align:left}
+a{color:inherit;text-underline-offset:3px}
+h1,h2,h3{font-weight:600;line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.link{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.link:hover,a:hover{text-decoration-thickness:3px}
+.abroad{color:var(--abroad);font-weight:700}
+.soft{color:var(--soft)}
+.main{background:var(--ink);color:#fff;padding:15px 28px;font-size:20px;font-weight:600;border-radius:3px}
+.main:hover{background:#0a1733}
+.wrap{padding:0 clamp(18px,5vw,76px)}
+nav{display:flex;gap:10px 28px;align-items:baseline;padding:18px clamp(18px,5vw,76px);flex-wrap:wrap}
+nav b{font-size:24px;letter-spacing:-.02em;margin-right:auto}
+
+/* one mark for every tender, like the sorting code printed on a letter: tall and pink when the contract went abroad */
+.marks{display:flex;align-items:flex-end;gap:var(--g,3px);height:var(--h,30px);overflow:hidden;flex-direction:row-reverse;justify-content:flex-end}
+.marks i{flex:0 0 var(--w,3px);height:45%;background:var(--ink)}
+.marks i.a{height:100%;background:var(--abroad)}
+
+#start{background:var(--sheet);min-height:100vh;display:flex;flex-direction:column}
+#start .mid{flex:1;display:grid;align-content:center;padding-top:2vh;padding-bottom:5vh}
+#start h1{font-size:clamp(42px,6.7vw,112px);max-width:12.5em;margin-bottom:clamp(26px,4.4vh,52px)}
+.say{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;position:relative;max-width:1180px}
+.say label{display:grid;gap:6px;font-size:18px}
+.say label:first-child{flex:1 1 380px;position:relative}
+.say input,.say select{height:62px;border:0;border-radius:3px;background:#fff;padding:0 18px;font-size:22px;width:100%}
+.say .main{height:62px;font-size:22px}
+.finds{position:absolute;top:100%;left:0;right:0;background:#fff;z-index:5;box-shadow:0 18px 40px #14264a40;border-radius:0 0 3px 3px}
+.finds button{display:flex;justify-content:space-between;gap:18px;width:100%;padding:11px 18px;font-size:18px}
+.finds button:hover,.finds .on{background:#e3eff7}
+.finds span{color:var(--soft);white-space:nowrap}
+.finds p{padding:12px 18px;font-size:17px}
+.other{display:flex;flex-wrap:wrap;gap:12px 30px;margin-top:22px;font-size:19px}
+.demo{display:block;width:100%;border-top:2px dashed var(--fold);padding-top:22px;padding-bottom:30px;--h:64px;--w:6px;--g:6px}
+.demo span{display:block;margin-top:14px;font-size:19px}
+
+.head{background:var(--sheet);padding-top:20px;padding-bottom:30px}
+.head h1{font-size:clamp(32px,4.4vw,66px);max-width:17em;margin:12px 0 12px}
+.head p{font-size:19px;max-width:44em}
+.tools{display:flex;flex-wrap:wrap;gap:12px 26px;padding-top:22px;padding-bottom:12px;align-items:center}
+.tools select{border:1px solid var(--soft);background:#fff;padding:8px 10px;border-radius:3px}
+.tools label{display:flex;gap:9px;align-items:center}
+.tools input{width:19px;height:19px;accent-color:var(--ink)}
+.row{display:grid;grid-template-columns:minmax(230px,1.25fr) minmax(0,1.5fr) 128px 150px 118px;gap:4px 28px;align-items:center;width:100%;padding:15px 0;border-top:1px solid var(--line)}
+.row .name{font-size:19px;line-height:1.22;font-weight:600;overflow-wrap:anywhere}
+.row:hover .name{text-decoration:underline;text-underline-offset:4px}
+.row small,.small{font-size:15px;color:var(--soft);font-weight:400;display:block}
+.row big{font-size:25px;font-weight:600;white-space:nowrap;line-height:1.1}
+.top{border:0;padding:0 0 6px;color:var(--soft);font-size:15px}
+.big{display:flex;flex-wrap:wrap;gap:18px 58px;margin:22px 0 4px}
+.big div{font-size:16px;color:var(--soft)}
+.big b{display:block;font-size:clamp(28px,3.1vw,44px);line-height:1.1;color:var(--ink)}
+.big .abroad{color:var(--abroad)}
+section{padding-top:36px}
+h2{font-size:30px;margin-bottom:12px}
+.item{display:grid;grid-template-columns:112px minmax(0,1fr) 190px 128px;gap:4px 26px;padding:13px 0;border-top:1px solid var(--line);align-items:baseline}
+.item .r{text-align:right}
+.item strong{font-weight:600}
+.item a{white-space:nowrap}
+.note{border-left:0;background:#e3eff7;padding:16px 20px;max-width:62em;margin-top:24px;border-radius:3px}
+.end{height:80px}
+table{border-collapse:collapse;width:100%;max-width:1100px}
+td,th{padding:10px 18px 10px 0;border-top:1px solid var(--line);text-align:left;vertical-align:top;font-weight:400}
+th{color:var(--soft);font-size:15px;border:0}
+.text{max-width:46em}.text p{margin-bottom:12px}
+@media(max-width:900px){
+ .row{grid-template-columns:1fr auto;padding:16px 0}.row .marks{grid-column:1/-1;grid-row:2;margin:6px 0}.row .far{grid-column:1}.row .r2{grid-row:1;grid-column:2;text-align:right}
+ .row.top{display:none}.item{grid-template-columns:1fr auto}.item>:nth-child(2){grid-column:1/-1;grid-row:1}.item .r{text-align:left}
+ .demo{--h:44px;--w:3px;--g:3px}.say .main,.say label{width:100%;flex-basis:100%}.say label:first-child{flex-basis:auto}
+ .scroll{overflow-x:auto}
+}
+</style>
+</head>
+<body><div id="page"></div>
+<script>
+const $=s=>document.querySelector(s), esc=x=>String(x??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';')
+const get=(p,q={})=>fetch('/api/'+p+'?'+new URLSearchParams(q)).then(async r=>{const x=await r.json();if(!r.ok)throw Error(x.error);return x})
+const names=new Intl.DisplayNames('en',{type:'region'}), land=c=>{if(c=='XK')return'Kosovo';try{return c?names.of(c):'unknown country'}catch{return c}}
+const num=x=>Number(x).toLocaleString('en'), many=(n,w)=>`${num(n)} ${w}${n==1?'':'s'}`
+const eur=x=>x==null?'':x>=1e9?`€${(x/1e9).toFixed(1)} bn`:x>=1e6?`€${(x/1e6).toFixed(1)} m`:x>=1e4?`€${Math.round(x/1e3)}k`:`€${num(Math.round(x))}`
+const day=d=>new Date(d+'T12:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})
+const left=d=>{const n=Math.round((new Date(d+'T12:00')-new Date().setHours(12,0,0,0))/864e5);return n<1?'today':n==1?'1 day left':`${n} days left`}
+const marks=(s,n)=>`<div class="marks" role="img" aria-label="${s.filter(x=>x).length} of the newest ${s.length} tenders went abroad">${s.slice(0,n||999).map(x=>x?'<i class="a"></i>':'<i></i>').join('')}</div>`
+const lang=new Intl.DisplayNames('en',{type:'language'}), three={BUL:'bg',CES:'cs',DAN:'da',DEU:'de',ELL:'el',ENG:'en',EST:'et',FIN:'fi',FRA:'fr',GLE:'ga',HRV:'hr',HUN:'hu',ITA:'it',LAV:'lv',LIT:'lt',MLT:'mt',NLD:'nl',NOR:'no',NOB:'nb',POL:'pl',POR:'pt',RON:'ro',SLK:'sk',SLV:'sl',SPA:'es',SWE:'sv',ISL:'is'}
+const tongues=l=>(l||[]).map(x=>{const c=three[String(x).toUpperCase()];return c?lang.of(c):x}).slice(0,4).join(', ')+((l||[]).length>4?' and more':'')
+const HOMES=['XK','AL','MK','BA','ME','RS','MD','UA','TR','GB','CH','HR','SI','BG','RO','GR','EE','LV','LT','MT','CY','LU','IE','PT','SK','CZ','HU','DK','FI','SE','NO','IS','AT','BE','NL','PL','ES','IT','FR','DE']
+const RIGHTS={XK:['Companies from Kosovo have the right to bid in EU tenders on equal terms, under Article 79 of the agreement between Kosovo and the EU. Utilities such as energy and water are the exception until Kosovo adopts EU rules.','https://edit.wti.org/document/show/pdf/1dd2e157-2482-4651-952e-83cf88186f6c'],
+ MK:['North Macedonia has been in the world trade agreement on public contracts since 30 October 2023, which opens larger EU tenders to its companies.','https://www.wto.org/english/tratop_e/gproc_e/memobs_e.htm'],
+ AL:['The European Commission says the EU and Albania have opened public contracts to each other through their association agreement. Check the tender for limits.','https://single-market-economy.ec.europa.eu/single-market/public-procurement/international-public-procurement/enlargement-and-european-neighborhood-policy_en']}
+let from=localStorage.eubFrom||'XK', eu=0, place=''
+
+const bar=`<nav><b>EU Buyers</b><button class="link" data-go="#/">Start over</button><button class="link" data-go="#/check">Check a buyer</button><button class="link" data-go="#/about">About the data</button></nav>`
+const go=h=>{location.hash=h}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)go(b.dataset.go)})
+const show=h=>{$('#page').innerHTML=h;scrollTo(0,0)}
+
+function search(box,list,api,row,pick){ // type, see matches, choose with mouse or arrows
+  let got=[],on=-1,t,last=0
+  const close=()=>{list.hidden=true}
+  const draw=()=>{list.hidden=false;list.innerHTML=got.length?got.map((x,i)=>`<button type="button" data-i="${i}" class="${i==on?'on':''}">${row(x)}</button>`).join(''):'<p>Nothing found. Try a simpler English word.</p>'}
+  box.addEventListener('input',()=>{clearTimeout(t);box.dataset.stem='';const q=box.value.trim();if(q.length<2)return close()
+    t=setTimeout(async()=>{const me=++last,x=await get(api,{q});if(me==last&&box.value.trim()==q){got=x;on=-1;draw()}},140)})
+  box.addEventListener('keydown',e=>{if(list.hidden)return
+    if(e.key=='ArrowDown'||e.key=='ArrowUp'){e.preventDefault();on=(on+(e.key=='ArrowDown'?1:-1)+got.length)%(got.length||1);draw()}
+    else if(e.key=='Enter'&&on>=0){e.preventDefault();close();pick(got[on])}else if(e.key=='Escape')close()})
+  list.addEventListener('mousedown',e=>{const b=e.target.closest('[data-i]');if(b){e.preventDefault();close();pick(got[b.dataset.i])}})
+  box.addEventListener('blur',()=>setTimeout(close,120))
+}
+
+async function start(){
+  show(`<div id="start">${bar.replace(/<button class="link" data-go="#\/">.*?<\/button>/,'')}<div class="mid wrap">
+  <h1>Find the public buyers in Europe that really buy from abroad</h1>
+  <form class="say"><label>I sell<input id="sell" placeholder="cleaning, software, furniture" autocomplete="off"><div class="finds" hidden></div></label>
+  <label>My company is in<select id="from">${HOMES.map(c=>`<option value="${c}" ${c==from?'selected':''}>${land(c)}</option>`).join('')}</select></label>
+  <button class="main">Find buyers</button></form>
+  <div class="other"><span>Use an example:</span>${[['7953','translation'],['331','medical equipment'],['48','software']].map(([s,n])=>`<button class="link" data-go="#/sell/${s}">${n}</button>`).join('')}</div></div><div id="demo"></div></div>`)
+  const box=$('#sell')
+  search(box,$('.finds'),'lines',x=>`${esc(x.label)}<span>${num(x.tenders)} tenders</span>`,x=>{box.value=x.label;box.dataset.stem=x.stem})
+  $('#from').onchange=e=>{from=localStorage.eubFrom=e.target.value}
+  $('form').onsubmit=async e=>{e.preventDefault();let s=box.dataset.stem
+    if(!s&&box.value.trim()){const x=await get('lines',{q:box.value});s=x[0]?.stem;if(!s){box.focus();$('.finds').hidden=false;$('.finds').innerHTML='<p>Nothing found. Try a simpler English word.</p>'}}
+    if(s)go('#/sell/'+s);else box.focus()}
+  const d=(await get('buyers',{stem:'7953',from})).rows.find(x=>x.n>=25)
+  if(d&&$('#demo'))$('#demo').innerHTML=`<button class="demo wrap" data-go="#/buyer/${d.buyer}/7953">${marks(d.strip)}<span><b>${esc(d.name)}</b>, ${land(d.country)}: <b class="abroad">${d.f}</b> of its ${d.n} translation tenders went to a company in another country.</span></button>`
+}
+
+async function sell(stem){
+  const x=await get('buyers',{stem,from,eu,in:place}), l=x.line.label.toLowerCase()
+  const r=RIGHTS[from]
+  show(`${bar}<div class="head wrap"><h1>${x.rows.length?`${num(x.rows[0].total)} buyers of ${esc(l)} that gave contracts abroad`:`No buyer of ${esc(l)} stands out`}</h1>
+  <p>Since 2020, <b class="abroad">${num(x.all.abroad)}</b> of ${num(x.all.tenders)} tenders for ${esc(l)} went to a company in another country.${x.home.n?` ${many(x.home.n,'contract')} went to companies in ${land(from)}.`:` None that we can see went to a company in ${land(from)}.`}</p>
+  <div class="other">${x.open?`<button class="main" data-go="#/open/${stem}">See ${many(x.open,'open tender')}</button>`:''}</div></div>
+  <div class="wrap"><div class="tools"><label>Buyer in<select id="in"><option value="">any country</option>${x.places.map(p=>`<option value="${p.country}" ${p.country==place?'selected':''}>${land(p.country)} (${p.n})</option>`).join('')}</select></label>
+  <label><input type="checkbox" id="eu" ${eu?'checked':''}>Include EU institutions</label>
+  ${x.line.wider?`<button class="link" data-go="#/sell/${x.line.wider.stem}">Wider: ${esc(x.line.wider.label.toLowerCase())}</button>`:''}</div>
+  ${x.rows.length?`<div class="row top"><span>Buyer</span><span>One mark per tender, newest on the right. <span class="abroad">Tall: went abroad</span></span><span>Went abroad</span><span>Usual value and bids</span><span>Open now</span></div>`:'<p>Try the wider line of business, or another country.</p>'}
+  ${x.rows.map(b=>`<button class="row" data-go="#/buyer/${b.buyer}/${stem}"><span class="name">${esc(b.name)}<small>${esc([b.town,land(b.country)].filter(Boolean).join(', '))}</small></span>
+   ${marks(b.strip)}<span class="r2"><big><span class="abroad">${b.f}</span> of ${b.n}</big><small>${(b.countries||[]).slice(0,3).map(land).join(', ')}</small></span>
+   <span class="far"><big>${b.eur?eur(b.eur):'not given'}</big><small>${b.bids?many(Math.round(b.bids),'bid'):'bids not given'}</small></span><span class="far"><big>${b.open||''}</big></span></button>`).join('')}
+  ${x.rows.length&&x.rows[0].total>x.rows.length?`<p class="soft" style="margin-top:14px">The first ${x.rows.length} of ${num(x.rows[0].total)}. Choose a country to see others.</p>`:''}
+  ${r?`<p class="note">${r[0]} <a href="${r[1]}" target="_blank" rel="noopener">Source</a></p>`:''}
+  <p class="note">Only companies that bid from abroad under their own address are counted. A foreign company that bids through a local branch looks like a home company here.</p><div class="end"></div></div>`)
+  $('#in').onchange=e=>{place=e.target.value;sell(stem)}
+  $('#eu').onchange=e=>{eu=+e.target.checked;sell(stem)}
+}
+
+const CHECK={missing:'value not given','framework ceiling':'ceiling, not a price',placeholder:'not a real price','too large':'typing error in the notice'}
+async function buyer(id,stem){
+  const x=await get('buyer',stem?{id,stem}:{id}), b=x.buyer, s=x.sum, l=x.line?.label.toLowerCase()
+  show(`${bar}<div class="head wrap">${stem?`<button class="link" data-go="#/sell/${stem}">Back to buyers of ${esc(l)}</button>`:'<button class="link" data-go="#/check">Back to search</button>'}
+  <h1>${esc(b.name)}</h1><p>${esc([b.town,land(b.country)].filter(Boolean).join(', '))}${b.eu_body?'. An EU or international body, so most of its suppliers count as foreign':''}</p>
+  <div style="--h:70px;--w:5px;--g:4px;margin-top:22px">${marks(s.strip)}</div>
+  <div class="big"><div><b><span class="abroad">${s.f}</span> of ${s.n}</b>${stem?esc(l):'tenders'} went abroad</div>
+  <div><b>${s.small}</b>went to small companies abroad</div><div><b>${s.bids?Math.round(s.bids):'?'}</b>bids in a usual tender</div>${s.eur?`<div><b>${eur(s.eur)}</b>usual value per winner</div>`:''}</div>
+  ${stem&&x.every.n>s.n?`<p style="margin-top:14px"><button class="link" data-go="#/buyer/${id}">See everything it bought: ${num(x.every.f)} of ${num(x.every.n)} went abroad</button></p>`:''}</div>
+  <div class="wrap">${x.open.length?`<section><h2>Open now</h2>${x.open.map(tender).join('')}</section>`:''}
+  <section><h2>${x.abroad.length?'Contracts that went abroad':'Nothing went abroad'}</h2>${x.abroad.length?'':`<p>None of these ${s.n} tenders went to a company in another country.</p>`}${x.abroad.map(w=>`<div class="item"><span class="soft">${day(w.day)}</span><span><strong>${esc(w.title||'No title')}</strong><small class="small">${esc(w.company_name||'Name left out, it may be a private person')}, <span class="abroad">${land(w.company_country)}</span>${w.size=='small'?', small company':''}</small></span><span>${w.eur!=null?eur(w.eur):CHECK[w.value_check]||''}<small class="small">${w.bids?many(Math.round(w.bids),'bid'):''}</small></span><a class="r" href="${w.url}" target="_blank" rel="noopener">See the notice</a></div>`).join('')}</section>
+  ${x.home.length?`<section><h2>Contracts that stayed at home</h2>${x.home.map(w=>`<div class="item"><span class="soft">${day(w.day)}</span><span>${esc(w.label)}</span><span>${w.eur!=null?eur(w.eur):''}<small class="small">${w.bids?many(Math.round(w.bids),'bid'):''}</small></span><a class="r" href="https://ted.europa.eu/en/notice/-/detail/${w.notice_id}" target="_blank" rel="noopener">See the notice</a></div>`).join('')}${s.n-s.f>200?'<p class="soft">The newest 200.</p>':''}</section>`:''}
+  <p class="note">${many(b.spellings,'spelling')} of this name were joined into one record. Joining is right most of the time, not always: the notice is the proof.</p><div class="end"></div></div>`)
+}
+const tender=o=>`<div class="item"><span>${left(o.deadline)}<small class="small">${day(o.deadline)}</small></span><span><strong>${esc(o.title||o.headline||'No title')}</strong><small class="small">${o.buyer_name?`${o.buyer?`<button class="link" data-go="#/buyer/${o.buyer}">${esc(o.buyer_name)}</button>`:esc(o.buyer_name)}, ${land(o.country)}. `:''}Bids in ${esc(tongues(o.languages)||'a language not given')}</small></span><span>${o.eur?eur(o.eur):''}${o.f!=null?`<small class="small"><span class="abroad">${o.f}</span> of ${o.n} went abroad</small>`:''}</span><a class="r" href="${o.url}" target="_blank" rel="noopener">See the tender</a></div>`
+
+async function open_(stem){
+  const x=await get('open',{stem}), l=x.line.label.toLowerCase()
+  show(`${bar}<div class="head wrap"><button class="link" data-go="#/sell/${stem}">Back to buyers of ${esc(l)}</button><h1>${num(x.rows[0]?.total||0)} open tenders for ${esc(l)}</h1><p>Buyers with the best record abroad come first.</p></div>
+  <div class="wrap" style="padding-top:22px">${x.rows.map(tender).join('')||'<p>None right now.</p>'}${x.rows.length>=100?'<p class="soft">The first 100.</p>':''}<div class="end"></div></div>`)
+}
+
+function check(){
+  show(`<div id="start">${bar}<div class="mid wrap"><h1>Does this buyer ever choose a foreign company?</h1><form class="say"><label>Name of the public buyer<input id="who" placeholder="Stadt Wien, Trafikverket" autocomplete="off"><div class="finds" hidden></div></label></form>
+  <div class="other"><span>Use an example:</span><button class="link" data-try="Trafikverket">Trafikverket</button><button class="link" data-try="Universitetet i Oslo">Universitetet i Oslo</button></div></div></div>`)
+  const box=$('#who');search(box,$('.finds'),'find',x=>`${esc(x.name)}, ${land(x.country)}<span>${x.f} of ${x.n}</span>`,x=>go('#/buyer/'+x.id))
+  $('form').onsubmit=async e=>{e.preventDefault();const x=await get('find',{q:box.value});if(x[0])go('#/buyer/'+x[0].id)}
+  document.querySelectorAll('[data-try]').forEach(b=>b.onclick=async()=>{const x=await get('find',{q:b.dataset.try});if(x[0])go('#/buyer/'+x[0].id)})
+  box.focus()
+}
+
+async function about(){
+  const x=await get('about'), f=x.facts[0], c=x.checks, b=c.backtest, m=c.matching, p=v=>(100*v).toFixed(1)+'%'
+  show(`${bar}<div class="head wrap"><h1>Where the numbers come from</h1><p>${num(f.notices_all_years)} award notices from TED, the EU's journal of public tenders. The app counts the ${num(f.tenders)} tenders since 2020 where the winner's country is stated.</p></div><div class="wrap">
+  <section><h2>How fresh and complete</h2><div class="scroll"><table><tr><th>Source<th>Newest<th>Rows<th>Winner's country known</tr>${x.source_health.map(s=>`<tr><td>${esc(s.source)}<td>${day(s.newest.slice(0,10))}<td>${num(s.notices)}<td>${s.winner_country_known==null?'':p(s.winner_country_known)}</tr>`).join('')}</table></div></section>
+  <section class="text"><h2>What is missing</h2>${c.limits.map(t=>`<p>${esc(t)}</p>`).join('')}</section>
+  <section class="text"><h2>Does the ranking help?</h2><p>We ranked buyers with data up to 2025, then looked at 2026. In the listed buyers' tenders, <b class="abroad">${p(b['our ranking'].share)}</b> went abroad. For the biggest buyers it was ${p(b['biggest buyers in the trade'].share)}, and for all buyers ${p(b.all_2026_tenders.share)}. A good record does not mean your bid will win.</p></section>
+  <section class="text"><h2>Is it really the same buyer?</h2><p>One buyer is written in many ways, so names are joined by a model. On ${m.buyers.pairs} test pairs of buyers it joined ${p(m.buyers.ours.recall[0])} of the true pairs, and ${p(m.buyers.ours.precision[0])} of its joins were right. The same spelling alone finds ${p(m.buyers['same spelling'].recall[0])}. The test pairs were labelled by an AI, Claude, not by a person.</p></section>
+  <section class="text"><h2>Sources</h2><p>Tender notices: <a href="https://ted.europa.eu">TED, Tenders Electronic Daily</a>, © European Union, free to reuse. Older notices: <a href="https://data.europa.eu/data/datasets/ted-csv">TED CSV</a>, CC BY 4.0. Exchange rates: <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html">European Central Bank</a>. We changed the data: names joined, values turned into euros, errors left out. This is not an official EU service and not legal advice.</p></section><div class="end"></div></div>`)
+}
+
+async function route(){
+  const [,a,b,c]=location.hash.split('/')
+  try{await ({sell:()=>sell(b),buyer:()=>buyer(b,c),open:()=>open_(b),check,about}[a]||start)()}
+  catch(e){show(`${bar}<div class="wrap" style="padding-top:60px"><h2>That page could not be opened</h2><p>${esc(e.message)}</p></div>`)}
+}
+addEventListener('hashchange',()=>{if(!location.hash.startsWith('#/sell'))place='';route()});route()
+</script></body></html>
